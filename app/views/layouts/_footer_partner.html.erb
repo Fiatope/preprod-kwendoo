@@ -1,0 +1,109 @@
+<div class="footer text-center">
+	<div class="secure">
+		<div class="container">
+			<div class="row">
+				<div class="col-md-4">
+					<div class="pay-title">
+            <%= t('.payment_sec') %>
+					</div>
+					<div class="pay-icon">
+						<%= image_tag 'mangopay.png' %>
+					</div>
+					<div class="pay-icon-small">
+						<%= image_tag 'arkea.png' %>
+						<%= image_tag 'payline.png' %>
+					</div>
+				</div>
+				<div class="col-md-4">
+					<div class="crowdfunding">
+						<%= image_tag	'plateforme.png' %>
+					</div>
+				</div>
+				<div class="col-md-4">
+					<div class="pay-title">
+						<%= t('.payment_aut') %>
+					</div>
+					<div class="pay-icon-small">
+						<%= image_tag 'visa.png' %>
+					</div>
+					<div class="secure-title">
+						<%= t('.encrypt') %>
+
+					</div>
+					<div class="pay-icon-small">
+						<%= image_tag 'logo-geotrust-3.png' %>
+					</div>
+
+				</div>
+
+			</div>
+		</div>
+	</div>
+	<div class="main-footer">
+		<div class="container">
+			<div class="row">
+				<div class="social-link text-center">
+					<div class="facebook">
+						<%= link_to "https://www.facebook.com/Kwendoo-1556025521336892/", :target => "_blank" do %>
+						<%= image_tag 'facebook_rounded.svg' %>
+						<% end %>
+					</div>
+					<div class="twitter">
+						<%= link_to "https://twitter.com/kwendoo_", :target => "_blank" do %>
+						<%= image_tag 'twitter_rounded.svg' %>
+						<% end %>
+					</div>
+
+					<div class="newsletter">
+						<%= render 'layouts/newsletter_partner' %>
+					</div>
+				</div>
+			</div>
+			<div class="row">
+				<div class="col-sm-4">
+					<div class="upp">
+						<%= t('.about') %>
+					</div>
+					<ul>
+						<li><%= link_to t('.contact'), main_app.new_message_path  %></li>
+						<li><%= link_to t('.kwendoo_origin'), main_app.kwendoo_origin_path %></li>
+						<li><%= link_to t('.why_kwendoo'), main_app.why_kwendoo_path %></li>
+						<li><%= link_to t('.values_ethics'), main_app.values_ethics_path %></li>
+						<li><%= link_to t('.faq'), main_app.faq_path %></li>
+                        <li><%= link_to t('.about'), main_app.about_path %></li>
+					</ul>
+				</div>
+				<div class="col-sm-4">
+					<div class="upp">
+						<%= t('.quick_links') %>
+					</div>
+					<ul>
+						<li><%= link_to t('.how_it_works'), main_app.how_it_works_path %></li>
+						<li><%= link_to t('.new'), main_app.new_project_path %></li>
+						<li><%=  link_to t('.successful'), main_app.successful_path %></li>
+						<li><%= link_to t('.examples'), main_app.examples_path %></li>
+
+					</ul>
+				</div>
+				<div class="col-sm-4">
+					<div class="upp">
+						<%= t('.terms') %>
+					</div>
+					<ul>
+						<li><%=  link_to t('.legal'), main_app.privacy_path%></li>
+						<li><%=  link_to t('.CGU'), image_path('CGUKwendoo-revues.pdf') %>   </li>  
+						<li> <a href="https://www.mangopay.com/wp-content/blogs.dir/10/files/2013/06/EN-Terms-and-conditions-of-Mangopay-September-2013.pdf" > Mangopay CGU </a>
+							<li><%=  link_to t('.how_does_it_cost'), main_app.price_path %></li>
+							<li><%=  link_to t('.sitemap'), main_app.sitemap_path %></li>
+						</ul>
+					</div>
+				</div>
+			</div>
+			<div class="row designed-by">
+				<%= link_to "https://www.hopwork.fr/profile/florianmaneyrol", :target => "_blank" do %>
+					<p>Designed by Florian M.</p>
+				<% end %>
+			</div>
+		</div>
+	</div>
+</div>

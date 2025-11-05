@@ -1,0 +1,32 @@
+en:
+  users:
+    edit:
+      tabs:
+        edit: "Profile"
+        my_campaigns: "My Campaigns"
+        ive_contributed: "Campaigns I've Contributed To"
+        credits: 'Credits'
+        payments: 'Payment Info'
+        settings: 'Settings'
+        mangopay_authentications: 'Mangopay Authorization'
+      mangopay:
+        required: 'Required by Mangopay'
+        birthday: 'birthday'
+        nationality: 'nationality'
+        residence_country: 'country of residence'
+        name: 'fullname (firstname lastname)'
+        address_city: 'city'
+        address_state: 'country'
+        address_street: 'street'
+        address_zip_code: 'zip code'
+        organization_name: 'organization name'
+      mangopay_authentication:
+        official_document: Official Document (ID card)
+        official_document2: Secondary official document (back of ID card, if need be)
+        official_document3: Les statuts
+        official_document4: La preuve d'enregistrement (récépissé de déclaration, Kbis...)
+        validated: Official document validated by MangoPay
+        proof_of_registration: Proof of registration (PDF)
+        status: Status (PDF)
+        validated_status: Validated status by MangoPay
+        validated_proof_of_registration: Validated proof of registration by MangoPay

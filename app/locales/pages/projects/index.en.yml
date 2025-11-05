@@ -1,0 +1,108 @@
+en:
+  projects:
+    index:
+      title: 'Free Online Pot'
+      recommended: 'Recommended'
+      near: 'Pots Near'
+      channels: 'We were there'
+      ending_soon: 'Ending Soon'
+      successful: 'Successful'
+      coming_soon: 'Coming Soon'
+      evt: "Event"
+      hum: "Humanitarian"
+      cult: "Cultural"
+      dur: "Sustainability"
+
+      parts:
+        prime:
+          event: "Event"
+          cult: "Cultural"
+          dur: "sustainable"
+          hum: "humanitarian"
+        first:
+          titla: "THE ONLINE PLATFORM FOR YOUR GIFTS AND PROJECTS"
+          titlb: "Anniversary, travel, wedding, gift, solidarity..."
+          create_c: "Create a Money Pot"
+          create_u: "Create a Money Pot"
+        second:
+          title: "CONTRIBUTE FROM EVERYWHERE SAFELY, THEN SPEND OR TRANSFER"
+          titla: "1. create"
+          titladesc: "Create a free and easy money pot."
+          titlb: "2. share"
+          titlbdesc: "Share the pot with friends and family  "
+          titlc: "3. Collect "
+          titlcdesc: "Collect participants money by their credit card."
+          titld: "4. Spend "
+          titlddesc: "Spend or transfer funds anywhere in the world. "
+          getstarted: "Get Started"
+          knowmuch: "Learn More"
+          pottype_1: "Anniversary"
+          pottype_2: "Wedding"
+          pottype_3: "Humanitarian"
+          pottype_4: "Others"
+        third:
+          title: "WHY CHOOSE KWENDOO?"
+          titla: "Security"
+          titladesc: "Secure browsing with https encryption. Payment information, contributions and pots secured by Mangopay."
+          titlb: "Reliability"
+          titlbdesc: "Kwendoo is managed by a French non profit (FIATOPE) registered in the Registre des Associations. Approved via Mangopay a financial intermediary."
+          titlc: "International"
+          titlcdesc: "Possibility of making pots in EUR, USD, GBP CAD. Holders of pots or beneficiaries may withdraw funds in as many as 100+ countries. "
+          titld: "Beneficial"
+          titlddesc: "Kwendoo contributes to the development of Africa through the promotion of youth entrepreneurship. The revenue we get is re-invested into FIATOPE operations"
+        fourth:
+          title: "PUBLIC MONEY POTS "
+          discover: "Discover other public pots"
+          title_u: "CROWDFUNDING CAMPAIGNS"
+          uncover: "Discover other crowdfundings"
+          titlepartners: "OUR PARTNERS."
+          press: "IN THE PRESS"
+        five:
+          title: "Easy to use"
+          desc: "Create and customize your pots easily in few seconds. Then share it with your loved ones to carry out your projects."
+
+      join:
+        join_the_neighborhood: 'Join Kwendoo'
+        already_joined: 'Already joined? Sign in.'
+        sign_in: 'Sign in'
+      hero:
+        title: 'We make possible joint action and impact<strong></strong>.'
+        subtitle: "Fiatope is the best way to earn golden impressions while doing good to communities and people."
+        email_placeholder: 'My email'
+        submit: 'Join the Newsletter'
+      how-it-works:
+        one:
+          headline: 'Pots'
+          text: 'You can create a pot to fund actions for local communities in Africa. As a remote member of such a community or as a sympathizer, you can contribute to such a pot.'
+          button: 'Pot space'
+        two:
+          headline: 'Projects'
+          text: "If you have an original and ambitious project in need of new funding sources, if you would like to make impact by helping such projects happen, you've come to the right place."
+          button: 'Project space'
+        three:
+          headline: 'For Citizens'
+          text: 'Want to earn perks while enhancing projects? What you do matters. Welcome to Fiatope.'
+          button: 'Find Projects'
+      start-one:
+        title: 'Have a project in need of funding?'
+        button: 'Start one'
+         
+        four:
+          button: 'How does it work?'
+      how-it-works-bis:
+        five:
+          headline: 'How does it work?'
+      why-fiatope:
+        six:
+          headline: 'Why should i use Fiatope?'
+          button: 'Why should i use Fiatope?'
+      start-one:
+        seven:
+          headline: ' Un projet à financer?'
+          button: 'Démarrer votre campagne'
+      mission:
+        height:
+          headline: 'Our mission'
+      channels:
+        there: 'We where there'
+

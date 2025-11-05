@@ -1,0 +1,11 @@
+en:
+  facebook_locale: 'en_US'
+  site:
+    title: "cagnotte en ligne"
+    meta_title:  "%{title} · %{company_name}"
+    description: "Kwendoo c'est la cagnotte des communautés éparpillées dans le Monde. Cotisez à plusieurs pour d'où que vous soyez, dépensez ou transférez"
+    keywords: "cagnotte, fundraising, diaspora, projects, events, communities "
+    email:
+      contact: 'contact@kwendoo.com'
+    ograph:
+      description: "Kwendoo provides you with the means to participate in events, actions and projects that matter for you."

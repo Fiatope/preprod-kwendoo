@@ -1,0 +1,8 @@
+
+        title: "Par le Crowdfunding"
+      how-it-works:
+        title: "Comment ça Marche?"
+        one:
+          headline:  'Cagnottes'
+          text: "Créer une cagnotte pour une action vers une communauté dans un pays d'Afrique. Contribuer à une telle cagnotte."
+          button: "Espace cagnotte

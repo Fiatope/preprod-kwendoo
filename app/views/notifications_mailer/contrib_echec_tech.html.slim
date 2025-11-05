@@ -1,0 +1,16 @@
+p= 'Bonjour ' + @project.user.name
+p= "Vous avez essayé de faire une contribution à la cagnotte " + @project.name + " sans succès."
+p
+    | L’échec de cette contribution est vraisemblablement dû à un problème technique chez notre prestataire, qui a impacté la validation des paiements sur notre plateforme
+    br
+    | La situation est à présent régularisée et vous pouvez à nouveau participer à votre cagnotte.
+    span.label.label-warning = link_to 'lien du projet', mangopay_authentications_user_url(@project.name), target: '_blank'
+    br
+    | Nous sommes sincèrement navrés pour ce désagrément.
+    br 
+    | N’hésitez pas à nous contacter au besoin.
+    br
+    | Belle journée!
+    br
+    br
+    | L'équipe Kwendoo.

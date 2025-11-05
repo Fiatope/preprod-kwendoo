@@ -1,0 +1,39 @@
+<%= content_for :title, "Cagnottes pour la cérémonie de remise des diplômes de l'ENSAM" %>
+
+<% channel = controller.channel %>
+<div class="jumbo ensam">
+	<div class="filter-black flex-container">
+		<div class="flex-item text-center">
+			<h1><%= "Kwendoo la cagnotte en ligne de vos projets..." %></h1>  <h3><%= "Cagnottes pour les uniformes des étudiants de l'ENSAM" %></h3> <br>
+		</div>
+	</div>
+</div>
+
+<div class="discover text-center">
+	<div class="container">
+		<div class="row">
+			<div class="why-text">
+				Sal’s à toi !
+			</div>
+			<p style="padding:0 2rem; color:#142f57;margin-top:-1rem;">
+				Cette année, nous innovons. Nous savons que les Zags sont loin d’être boüfam’s, et que les .onscrits ne sont pas mille brousoufs, c’est pourquoi nous mettons en place cette plateforme de cagnottes en ligne. Tu peux donc maintenant participer à cette acquisition si symbolique et si importante aux yeux d’un futur Gadz’Arts : celle de son Zag, qu’il portera fièrement le jour des Fignos.
+			</p>
+			<p style="margin-bottom:2rem;font-size:1.33rem;color:#a70d0d;font-weight:bold;">
+				On compte sur toi et ta fam’s toute entière !
+			</p>
+		</div>
+		<div class="row" style="margin-bottom:4rem;">
+			<div style="width:30rem;margin:auto;max-width:80%;">
+				<label>Rechercher un gadzar</label>
+				<input class="search-input" id="gadzar-search" name="search" placeholder="#, Nom, Prénom..." type="text">
+			</div>
+		</div>
+	</div>
+	<div class="container">
+		<div class="row">
+			<% for project in @featured %>
+				<%= render 'partner_project', project: project %>
+			<% end %>
+		</div>
+	</div>
+</div>

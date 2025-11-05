@@ -1,0 +1,192 @@
+<%= content_for :title, t('.title') %> 
+<%= content_for :meta_tags do %> 
+  <meta name="description" content="<%= t(".meta_description") %>" />
+<% end %>
+<div class="background-full text-center">
+	<div class="filter-black-title flex-container">
+		<div class="background-title flex-item">
+			<h1 class="banner-text-color">Comment ça marche ?</h1>
+		</div>
+	</div>
+</div>
+<div>
+  <!--<div class="row">
+    <h2 class="main-title"><%= image_tag 'undraw_a_propos.png' %> COMMENT ÇA MARCHE</h2>
+  </div>
+</div>-->
+
+<div class="discover text-center">
+	
+	<div class="howitworks">
+		<div class="container discover-item">
+			<div class="row">
+				<div class="col-sm-6 col-lg-3 ">
+					<div class="discover-icon ">
+						<%= image_tag	"circle.svg" %>
+					</div>
+					<div class="discover-title-item yellowyellow">	
+						1. Créez		
+					</div>
+					<div class="discover-description-item">
+						Créez gratuitement et facilement une cagnotte.
+					</div>
+				</div>
+				<div class="col-sm-6 col-lg-3 ">
+					<div class="discover-icon">
+						<%= image_tag	"up-arrow.svg" %>
+					</div>
+					<div class="discover-title-item redred">
+						2. Partagez			
+					</div>
+					<div class="discover-description-item">		
+						Partagez la cagnotte avec vos amis, vos proches etc. 
+					</div>
+				</div>
+				<div class="col-sm-6 col-lg-3 ">
+					<div class="discover-icon">
+						<%= image_tag	"money.svg" %>
+					</div>
+					<div class="discover-title-item greengreen">
+						3. Collectez 
+					</div>
+					<div class="discover-description-item">
+						Collectez l’argent des participants par carte bancaire. 
+					</div>
+				</div>
+				<div class="col-sm-6 col-lg-3 ">
+					<div class="discover-icon">
+						<%= image_tag	"present.svg" %>
+					</div>
+					<div class="discover-title-item purplepurple">
+						4. Dépensez 
+					</div>
+					<div class="discover-description-item">
+						Dépensez ou transférez les fonds partout dans le monde. 
+					</div>
+				</div>
+			</div>
+		</div>
+		<div class="see-more">
+			<%= link_to link_to t(".call_to_action", default: "Commencer"), main_app.new_project_path, class: 'btn-medium-black-border' %>
+			<%= link_to 'Tarifs', main_app.price_path, class: 'btn-medium-black-border' %>
+		</div>
+	</div>
+
+
+<!-- 	<div class="who">
+		<div class="discover-title">
+			Qui peut créer une cagnotte ?
+		</div>
+		<div class="container discover-item">
+			<div class="row">
+				<div class="col-sm-6">
+					<div class="discover-title-item">
+						Association
+					</div>
+				</div>
+				<div class="col-sm-6">	
+					<div class="discover-title-item">
+						Particulier
+					</div>
+				</div>
+			</div>
+		</div>
+	</div> -->
+
+	<div class="occasion">
+		<div class="discover-title">
+			Exemples d'occasions
+		</div>
+		<div class="container discover-item">
+			<div class="row">
+				<div class="col-sm-2 purplepurple">
+					<div class="why-icon">
+						<%= image_tag	"ballon.svg" %>
+					</div>
+					<div class="discover-title-item">
+						Humanitaire
+					</div>
+				</div>
+				<div class="col-sm-2 yellowyellow">
+					<div class="why-icon">
+						<%= image_tag	"cake.svg" %>
+					</div>
+					<div class="discover-title-item">
+						Anniversaire
+					</div>
+				</div>
+				<div class="col-sm-2 redred">
+					<div class="why-icon">
+						<%= image_tag	"summer.svg" %>
+					</div>
+					<div class="discover-title-item">
+						Voyage
+					</div>
+				</div>
+				<div class="col-sm-2 greengreen">
+					<div class="why-icon">
+						<%= image_tag	"associatif.svg" %>
+					</div>
+					<div class="discover-title-item">
+						Associatif
+					</div>
+				</div>
+				<div class="col-sm-2 purplepurple">
+					<div class="why-icon">
+						<%= image_tag	"mariage.svg" %>
+					</div>
+					<div class="discover-title-item">
+						Mariage
+					</div>
+				</div>
+				<div class="col-sm-2 yellowyellow">
+					<div class="why-icon">
+						<%= image_tag	"fam.svg" %>
+					</div>
+					<div class="discover-title-item">
+						Familiale
+					</div>
+				</div>
+			</div>
+		</div>
+		<div class="see-more">
+			<%= link_to 'Voir des exemples', main_app.examples_path, class: 'btn-medium-black-border' %>
+		</div>
+	</div>
+
+	<div class="success">
+		<div class="container">
+			<div class="discover-title">
+				Réussir sa cagnotte
+			</div>
+			<div class="discover-title-item-black">
+				<p>Nous vous accompagnons dans la réussite de votre cagnotte. </p>
+				<p>Retrouvez nos conseils et astuces dans notre guide</p>
+			</div>
+
+			<div class="see-more">
+				<%= link_to 'Acceder au guide', main_app.successful_path, class: 'btn-medium-black-border' %>
+				<%= link_to 'Acceder au FAQ', main_app.faq_path, class: 'btn-medium-black-border' %>
+			</div>
+		</div>
+	</div>
+
+	<div class="start">
+		<div class="container">
+			<div class="row">
+				<div class="col-xs-12">
+					<%= link_to main_app.new_project_path do %>
+					<div class="discover-title-red">
+						LANCEZ-VOUS
+					</div>
+					<div class="discover-icon">
+						<%= image_tag	"rocket.svg" %>
+
+					</div>
+					<%end%>
+				</div>
+			</div>
+		</div>
+	</div>
+
+</div>

@@ -1,0 +1,4 @@
+fr:
+  notification_mailer:
+    non_lisible_ID:
+      subject: Carte d'identité non lisible

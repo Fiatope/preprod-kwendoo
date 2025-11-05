@@ -1,0 +1,4 @@
+fr:
+  notification_mailer:
+    project_created_user:
+      subject: Votre cagnotte est maintenant en ligne !

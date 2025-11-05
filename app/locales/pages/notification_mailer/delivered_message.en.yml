@@ -1,0 +1,7 @@
+en:
+  notification_mailer:
+    delivered_message:
+      subject: Delivered message!
+      content: Your message has been delivered.
+      content2: For any other question, write to us
+      cotent3: 'or access to our '

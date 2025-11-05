@@ -1,0 +1,53 @@
+- project = @notification.project
+
+p
+  | Cher(e) #{project.user.display_name},
+
+p
+  | Nous vous remercions de votre confiance à #{Configuration[:company_name]}.
+
+p
+  | La cagnotte "#{project.name}" est désormais en ligne sur www.kwendoo.com.
+  br
+  | Vous pouvez d'ores et déjà envoyer le lien ci-après à vos contributeurs :
+  br
+  = link_to project.name, project_url(project)
+
+p
+  | Voici quelques astuces pour réussir votre cagnotte :
+
+p
+  strong J'explique clairement les objectifs
+  br
+  | Il est important pour vos contributeurs de comprendre la cause pour laquelle ils sont amenés à participer.
+
+p
+  strong Je précise l’usage des fonds
+  br
+  | Dire comment vous allez dépenser la collecte est primordial.
+
+p
+  strong Je relance mes contributeurs
+  br
+  | Renvoyer des rappels à ceux qui n'ont pas encore contribué permet de maximiser sa collecte.
+
+p
+  strong J’embarque un widget sur mon site
+  br
+  | Vous obtiendrez sur la page de votre cagnotte le code à copier-coller pour intégrer la cagnotte sur votre propre site.
+
+p
+  strong Je fais un partage sur les réseaux sociaux
+  br
+  | Utilisez les boutons de partage Facebook et Twitter sur votre page kwendoo et encouragez vos soutiens à faire de même.
+
+p
+  strong J’agrémente la page de la cagnotte
+  br
+  | Ajouter une photo ou une vidéo rend votre page plus attractive. Rendez-vous sur votre cagnotte pour effectuer ces modifications.
+
+p
+  | Maintenant c’est à vous ! Bonne chance !
+
+p
+  | L'équipe #{Configuration[:company_name]}

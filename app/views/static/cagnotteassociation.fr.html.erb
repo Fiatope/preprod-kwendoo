@@ -1,0 +1,37 @@
+<%= content_for :title, t('.title') %>
+
+<%= content_for :meta_tags do %>
+  <meta name="description" content="Cagnotte en ligne Association" />
+<% end %>
+
+<div class="cagnotteassociation text-center">
+	<div class="filter-black-title flex-container">
+		<div class="background-title flex-item">
+			<h2>Cagnotte en ligne Association</h2></br>
+<%= link_to t('Créer une cagnotte en ligne'), main_app.new_project_path, class: 'btn-medium-green' %>
+		</div>
+	</div>
+</div>
+
+<div class="white">
+	<div class="container values">
+		<div class="info-large"><br>
+                   </br> 
+                   <div class="why-icon" align="center">
+				<%= image_tag 'Wedding.png'%>
+			</div>
+                        </br>
+
+			<h4></h4>
+			<p align="justify">
+                L’impact des associations n’est plus à démonter, surtout en temps de crise. La crise du Covid 19 qui secoue la planète toute entière en est une illustration. Des bénévoles, des volontaires, des bienfaiteurs à travers le monde se sont investis pour venir en renforts aux autorités, pour soutenir des personnes vulnérables, pour œuvrer à des causes qui leur sont chères. Ainsi des milliers d’euros ont été collectés sur Kwendoo, la plateforme de cagnotte en ligne gratuite. Notre équipe vous accompagne dans toutes les étapes : de la création de votre compte à la promotion de votre cagnotte.
+			</p>
+		
+			<h4>Témoignage de Raïssa</h4>
+			<p align="justify">
+                Avec la crise du Covid, notre association a voulu partager des cache-nez à des populations vulnérables pour les protéger et freiner la propagation du virus. Pour respecter les mesures de distanciation, il fallait communiquer et mobiliser en ligne. Kwendoo nous a apparus comme la solution. Avec l’aide de l’équipe, nous avons édité une belle page de campagne et mis sur pied une stratégie de communication online. Nous avons diffusé notre message et mobilisé les âmes de bonne volonté principalement via les réseaux sociaux. Des bienfaiteurs ont contribué et nous avons pu mettre ces masques à disposition des bénéficiaires. Ce que c’est bien de se sentir utile ! Ce que c’est gratifiant de pouvoir aider ! 
+			</p>	
+			
+			
+	</div>
+</div>

@@ -1,0 +1,18 @@
+- resource = @notification.contribution
+- project = resource.project
+- ty = project.thank_you_messages.last
+
+|Dear #{resource.user.display_name},
+br
+|#{project.user.display_name} has finalized the #{link_to(resource.project.name, project_url(resource.project))} project on Kwendoo.
+br
+|He wants to send you the following message:
+br
+|#{ty.body}
+br
+hr
+|Thanks again for your contribution on #{Configuration[:company_name]}
+br
+|Yours sincerely,
+br
+|The #{Configuration[:company_name]} team

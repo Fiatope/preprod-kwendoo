@@ -1,0 +1,14 @@
+<div class="row form">
+  <div class="col-md-6 col-md-offset-3">
+    <h3>Envoyer vos remerciements à vos contributeurs</h3>
+    <h5>En utilisant le formulaire ci-dessous, vous pouvez envoyer un email de remerciement à tous vos contributeurs.</h5>
+    <%= form_for [@project, @thank_you_message] do |f| %>
+
+    <%= f.label :body, "Votre message de remerciement", class: 'strong-label' %>
+    <%= f.text_area :body %>
+
+    <%= f.submit "Envoyer", class: 'btn btn-medium-green btn-block' %>
+
+    <% end %>
+  </div> 
+</div>

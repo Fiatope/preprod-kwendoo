@@ -1,0 +1,124 @@
+en:
+  static:
+    about:
+      title: 'About us'
+      meta_description: 'Discover the Kwendoo team and all their projects, what we are working on and what we believe in.'
+      title_1: 'OUR KNOW-HOW'
+      p_1: "Major french multi-nationals have entrusted us with the creation of their money pots as part of social responsibility initiatives involving their employees. In addition, we are partners of numerous consortia of international aid associations, whose members use Kwendoo for their money gathering activities."  
+      title_2: 'OUR IMPACT'
+      p_2: "Kwendoo has financed more than 600 events, projects, causes or 'emergencies' [urgences] in France and in twenty-some other countries in Africa, Latin America or Southeast Asia, for a total of more than 300,000 euros."
+      title_3: 'WHAT MAKES US DIFFERENT'
+      p_3: "Kwendoo allows users to create money pots in euros or US dollars and to contribute by credit card or bank transfers in more than 60 countries. It's also possible to donate in CFA francs using Mobile Monday in 8 countries: Mali, Cameroon, Burkina Faso, Ivory Coast, Benin, Togo, Rwanda, Niger, and soon in Senegal and Madagascar as well."
+      title_4: 'Our team'
+      title_5: 'Who we are'
+      p_5: "KWENDOO is an international online money pot platform which allows groups, associations and communities to collect funds from people scattered all over the world. Money pots can be used to aid family, friends or colleagues in difficulty or to mobilize for environmental, social or cultural causes…"
+    faq:
+      title: "Frequently asked questions"
+      meta_description: "Wondering how our online kitty platform works? Discover the most frequently asked questions or contact us"
+    privacy:
+      title: "Privacy Policy"
+      meta_description: "Kwendoo makes every effort to secure your data and give you a perfect user experience."
+    price:
+      title: "Price"
+      meta_description: "Do you want to create an international money pot for an event or support a good cause? Find out everything you need to know to launch a money pot online at no cost"
+    terms:
+      title: "Terms of use"
+      meta_description: "You must be aware of the general conditions and terms of use of our online kitty platform to make the most of its features."
+    how_it_works:
+      title: 'How it works'
+      meta_description: "The Kwendoo online money pot is easy to use: create, share, collect and then make your dreams come true."
+    why_kwendoo:
+      title: "Why Choose Kwendoo?"
+      meta_description: "Do you want to launch a money pot online for birthday, birth or marriage? Kwendoo guarantees you: security, reliability, professionalism and transparency."
+    values_ethics:
+      title: "Kwendoo Values ​​and Ethics"
+      meta_description: "Kwendoo advocates strong values ​​of social and united development. The income generated is donated to the Kwendoo association."
+    examples:
+      title: 'Examples of online money pot'
+      meta_description: "Our online and international money pot helps you to realize all your projects: gift, wedding, birthday, travel, solidarity ... Do not hesitate to consult money pot made successfully"
+    kwendoo_origin:
+      title: 'Origin of the word Kwendoo'
+      meta_description: "Where does Kwendoo come from? Discover the meaning behind this name. An Online Money Pot that makes sense."
+    definition:
+      title: 'What is an online money pot?'
+      meta_description: "Have you never heard of a money pot online? Read this article to learn all about it and how it works."
+    successful:
+      title: 'Successful online money pot'
+      meta_description: "Find all our advice and tips to make your money pot a success and that all your projects come to fruition."
+    compteentreamis:
+      title: 'Online Money Pot with friends'
+      meta_description: "For all your common gifts for project like buy camera or camping car, choose the Kwendoo online money pot."
+      parts:
+        first:
+          create_c: 'Create a money pot'
+
+    cagnottebabyshower:
+      title: 'Online Money Pot baby shower'
+      meta_description: "The Kwendoo online money pot allows you to raise funds with friends for the purchase of a gift or the organization of a baby shower."
+      parts:
+        first:
+          create_c: 'Create a money pot'
+    cadeaucommun:
+      title: 'Online Money Pot common gift'
+      meta_description: "Do you want to offer something special to one of your friends? Create a money pot and contribute to several."
+      parts:
+        first:
+          create_c: 'Create a money pot'
+    potdedepart:
+      title: 'Online Money Pot for departure'
+      meta_description: "A start in your business is celebrated. Create your online money pot for a departure and collect enough money to make your new former colleague happy."
+      parts:
+        first:
+          create_c: 'Create a money pot'
+    cagnottehumanitaire:
+      title: 'Online money pot for humanitarian travel'
+      meta_description: "If you are planning to take off for a humanitarian project, do not hesitate to ask for help from those around you via the online humanitarian money pot."
+      parts:
+        first:
+          create_c: 'Create a money pot'
+    cagnottemariage:
+      title: 'Online Money Pot wedding'
+      meta_description: "You are about to get married or want to help someone around you in their marriage: think of the kwendoo special online money pot for weddings."
+      parts:
+        first:
+          create_c: 'Create a money pot'
+    cagnotteannive:
+      title: 'Online Money Pot birthday'
+      meta_description: "To celebrate a birthday it's simple. Open a birthday money pot online and allow your loved ones to contribute to this event.."
+      parts:
+        first:
+          create_c: 'Create a money pot'
+    cagnotteetrangers:
+      title: 'Online Money Pot from aboard: USA and CANADA'
+      meta_description: "Want to create an online money pot in Canadian or US dollars? Look no further and discover our secure international money pot."
+      parts:
+        first:
+          create_c: 'Create a money pot'
+    cagnotteafrique:
+      title: 'Online Money Pot birthday'
+      meta_description: "No more searching in Europe or the USA to find an online money pot. Kwendoo offers you a secure and user-friendly platform for your events and projects"
+      parts:
+        first:
+          create_c: 'Create a money pot'
+    job:
+      title: 'Jobs and internships'
+      meta_description: 'Kwendoo opens its doors to anyone wishing to discover or work on social issues through secure online money pots in Africa.'
+    start_terms:
+      title: 'Terms'
+      explore_curious: "Just looking around!"
+      explore_projects: "I want to explore the projects."
+      submit: "Next step!"
+      send_project: "I want to submit my project."
+    base:
+      title: This is the base of a static page
+    partenaires:
+      title: Partner pots
+    presse:
+      title: 'Press'
+      main_title: 'IN THE PRESS'
+      title_monde: "Le monde"
+      text_monde : "Le Lorem Ipsum est simplement du faux texte employé dans la composition et la mise en page avant impression. Le Lorem Ipsum est le faux texte standard de l'imprimerie depuis les années 1500, quand un imprimeur anonyme assembla ensemble des morceaux de texte pour réaliser un livre spécimen de polices de texte. Il n'a pas fait que survivre cinq siècles, mais s'est aussi adapté à la bureautique informatique, sans que son contenu n'en soit modifié. Il a été popularisé dans les années 1960 grâce à la vente de feuilles Letraset contenant des passages du Lorem Ipsum, et, plus récemment, par son inclusion dans des applications de mise en page de texte, comme Aldus PageMaker."
+    dons:
+      main_title: "WHERE DO MY DONATIONS GO"
+      title_dons_1: "Title"
+      text_dons_1: "text ..."

@@ -1,0 +1,55 @@
+fr:
+  projects:
+    new:
+      missing_mobile_phone_for_new_project: "Vous devez renseigner votre numéro de téléphone pour créer une cagnotte"
+      not_mangopay_ready: 'Nous avons besoin des informations ci-dessous avant la création de votre cagnotte'
+      titles:
+        site: Créer une cagnotte
+        header: 'Ma Cagnotte'
+        sub: ''
+        my_cagnotte: 'Ma Cagnotte'
+        modify: 'Modifier ma cagnotte'
+        info_pro: 'Information générale'
+        det_info: 'informations_détaillées'
+        local: 'localisation'
+        communi: 'communication'
+        budget_plan: 'Budget et Planning'
+      joyride:
+        next: 'Next'
+        done: 'Done'
+        start:
+          title: 'Vous êtes à la phase de soumission.'
+          description: 'Les informations fournies ici peuvent être changées plus tard.'
+        category:
+          title: 'Choisissez une catégorie'
+          description: Quelle catégorie décrit le mieux votre cagnotte ? Vous pourrez la changer plus tard.
+        name:
+          title: 'Nom de la cagnotte'
+          description: 'Comment souhaitez-vous appeler votre cagnotte? un titre court et parlant est toujours mieux!'
+        campaign_type:
+          title: 'Type de financement'
+          description: "Quel modèle de financement choisissez-vous? <BR><STRONG>Tout Compte:</STRONG> Le projet est financé que l'objectif soit atteint ou pas. <BR><STRONG>Tout ou Rien:</STRONG> Vous devez avoir atteint votre objectif à la fin du projet pour recevoir les fonds."
+        goal:
+          title: "Montant visé (0€ si pas d'objectif"
+          description: 'Combien devez-vous collecter pour réaliser votre projet ou votre évènement? Veuillez entrer un nombre sans virgules.'
+        address:
+          title: 'Ville, Pays'
+          description: 'Dans quelle ville est basée votre projet?'
+        duration:
+          title: 'durée (en jours)'
+          description: 'le temps que votre cagnotte sera visible sur la plateforme'
+        headline:
+          title: "Nom bu bénéficiaire"
+          description: 'Pour le retrait de la collecte.'
+        partner: Partenaire
+        about:
+          title: 'Détaillez les objectifs de votre collecte.'
+          description: "Ces détails serviront à ceux qui contribueront"
+        code_partenaire:
+          title: 'Code Partenaire'
+        organization_type:
+          title: "Type d'organisation"
+          description: "Veuillez choisir le type d'organisation qui recevra la collecte."
+        submit:
+          button: "Passer à l'étape suivante" 
+      accept_terms_html: 'En soumettant, vous acceptez les %{link}.'

@@ -1,0 +1,110 @@
+/- content_for :page_content do
+  /= initjs_tag app_name: 'Neighborly', partial: true if request.xhr?
+
+.background-full.text-center
+
+  .filter-black-title.flex-container
+    .background-title.flex-item
+      h2 = t('words.modify')
+
+.edit-project-page
+  .row
+    .col-md-offset-1.col-md-10
+      .new-project-box
+        .row
+          .large-10.small-11.columns.large-centered.small-centered
+          = simple_form_for @project do |form|
+              - if current_user.admin
+                .admin-fields
+                  .section-header =t('words.project_info')
+                  = form.input :user_id, required: true
+                  = form.input :campaign_type, as: :select, collection: [['All or None', 'all_or_none'], ['Flexible', 'flexible']], include_blank: false
+                  = form.input :foundation_widget, as: :boolean
+                  = form.input :donation_can_issue_tax_receipt, as: :boolean
+                  hr
+              .section-header =t('words.det_info')
+              - if policy(@project).permitted_for?(:name, :update)
+                = form.input :name, as: :string
+
+              = form.input :country, collection: ["Andorra", "United Arab Emirates (the)", "Afghanistan", "Antigua and Barbuda", "Anguilla", "Albania", "Armenia", "Netherlands Antilles", "Angola", "Antarctica", "Argentina", "American Samoa", "Austria", "Australia", "Aruba", "Åland Islands", "Azerbaijan", "Bosnia and Herzegovina", "Barbados", "Bangladesh", "Belgium", "Burkina Faso", "Bulgaria", "Bahrain", "Burundi", "Benin", "Saint Barthélemy", "Bermuda", "Brunei Darussalam", "Bolivia (Plurinational State of)", "Bonaire, Sint Eustatius and Saba", "Brazil", "Bahamas (the)", "Bhutan", "Bouvet Island", "Botswana", "Belarus", "Belize", "Canada", "Cocos (Keeling) Islands (the)", "Congo (the Democratic Republic of the)", "Central African Republic (the)", "Congo (the)", "Switzerland", "Côte d'Ivoire", "Cook Islands (the)", "Chile", "Cameroon", "China", "Colombia", "Costa Rica", "Cuba", "Cabo Verde", "Curaçao", "Christmas Island", "Cyprus", "Czechia", "Germany", "Djibouti", "Denmark", "Dominica", "Dominican Republic (the)", "Algeria", "Ecuador", "Estonia", "Egypt", "Western Sahara", "Eritrea", "Spain", "Ethiopia", "Finland", "Fiji", "Falkland Islands (the) [Malvinas]", "Micronesia (Federated States of)", "Faroe Islands (the)", "France", "Gabon", "United Kingdom of Great Britain and Northern Ireland (the)", "Grenada", "Georgia", "French Guiana", "Guernsey", "Ghana", "Gibraltar", "Greenland", "Gambia (the)", "Guinea", "Guadeloupe", "Equatorial Guinea", "Greece", "South Georgia and the South Sandwich Islands", "Guatemala", "Guam", "Guinea-Bissau", "Guyana", "Hong Kong", "Heard Island and McDonald Islands", "Honduras", "Croatia", "Haiti", "Hungary", "Indonesia", "Ireland", "Israel", "Isle of Man", "India", "British Indian Ocean Territory (the)", "Iraq", "Iran (Islamic Republic of)", "Iceland", "Italy", "Jersey", "Jamaica", "Jordan", "Japan", "Kenya", "Kyrgyzstan", "Cambodia", "Kiribati", "Comoros (the)", "Saint Kitts and Nevis", "Korea (the Democratic People's Republic of)", "Korea (the Republic of)", "Kuwait", "Cayman Islands (the)", "Kazakhstan", "Lao People's Democratic Republic (the)", "Lebanon", "Saint Lucia", "Liechtenstein", "Sri Lanka", "Liberia", "Lesotho", "Lithuania", "Luxembourg", "Latvia", "Libya", "Morocco", "Monaco", "Moldova (the Republic of)", "Montenegro", "Saint Martin (French part)", "Madagascar", "Marshall Islands (the)", "North Macedonia", "Mali", "Myanmar", "Mongolia", "Macao", "Northern Mariana Islands (the)", "Martinique", "Mauritania", "Montserrat", "Malta", "Mauritius", "Maldives", "Malawi", "Mexico", "Malaysia", "Mozambique", "Namibia", "New Caledonia", "Niger (the)", "Norfolk Island", "Nigeria", "Nicaragua", "Netherlands (the)", "Norway", "Nepal", "Nauru", "Niue", "New Zealand", "Oman", "Panama", "Peru", "French Polynesia", "Papua New Guinea", "Philippines (the)", "Pakistan", "Poland", "Saint Pierre and Miquelon", "Pitcairn", "Puerto Rico", "Palestine, State of", "Portugal", "Palau", "Paraguay", "Qatar", "Réunion", "Romania", "Serbia", "Russian Federation (the)", "Rwanda", "Saudi Arabia", "Solomon Islands", "Seychelles", "Sudan (the)", "Sweden", "Singapore", "Saint Helena, Ascension and Tristan da Cunha", "Slovenia", "Svalbard and Jan Mayen", "Slovakia", "Sierra Leone", "San Marino", "Senegal", "Somalia", "Suriname", "South Sudan", "Sao Tome and Principe", "El Salvador", "Sint Maarten (Dutch part)", "Syrian Arab Republic (the)", "Eswatini", "Turks and Caicos Islands (the)", "Chad", "French Southern Territories (the)", "Togo", "Thailand", "Tajikistan", "Tokelau", "Timor-Leste", "Turkmenistan", "Tunisia", "Tonga", "Turkey", "Trinidad and Tobago", "Tuvalu", "Taiwan (Province of China)", "Tanzania, the United Republic of", "Ukraine", "Uganda", "United States Minor Outlying Islands (the)", "United States of America (the)", "Uruguay", "Uzbekistan", "Holy See (the)", "Saint Vincent and the Grenadines", "Venezuela (Bolivarian Republic of)", "Virgin Islands (British)", "Virgin Islands (U.S.)", "Viet Nam", "Vanuatu", "Wallis and Futuna", "Saint Lucia (specific)", "Samoa", "Kosovo", "Yemen", "Mayotte", "Yugoslavia", "South Africa", "Zambia", "Zimbabwe"].sort, prompt: "Sélectionner le pays", label: "Pays", required: true, input_html: { style: 'margin-bottom: 15px;' }
+
+              - if policy(@project).permitted_for?(:category, :update)
+                = form.association :category, include_blank: false
+              - if policy(@project).permitted_for?(:name, :update)
+                = form.label :permalink
+                div= request.env['HTTP_HOST'] + '/cagnottes/' + @project.permalink
+                br
+              - if policy(@project).permitted_for?(:headline, :update)
+                = form.input :headline, as: :string
+                = form.input :goal, as: :integer 
+                = form.input :online_days, as: :integer
+              - if policy(@project).permitted_for?(:about, :update)
+                = form.input :about
+              - if policy(@project).permitted_for?(:tag_list, :update)
+                .tags-path[data-url=tags_path]
+                = form.input :tag_list, as: :string
+              hr
+
+              .section-header =t('words.localization')
+              - if policy(@project).permitted_for?(:location, :update)
+                .location
+                  .location-coordinates.pin-img[data-longitude=@project.longitude data-latitude=@project.latitude data-url=image_url('pin.png')]
+                  = form.input :location, required: false, input_html: { class: 'search-cities-with-google' }, autocomplete: :off
+                  .map-canvas
+              - if policy(@project).permitted_for?(:address_neighborhood, :update)
+                = form.input :address_neighborhood
+              hr
+              .section-header =t('words.communication')
+              - if policy(@project).permitted_for?(:video_url, :update)
+                = form.input :video_url, as: :string
+              .row
+                - if policy(@project).permitted_for?(:uploaded_image, :update)
+                  .col-md-12.image-uploader
+                    = form.input :uploaded_image, as: :file
+                    - if @project.uploaded_image.present?
+                      .image-preview
+                        = image_tag(@project.uploaded_image.project_thumb.url, size: '220x172')
+                - if policy(@project).permitted_for?(:hero_image, :update)
+                  .col-md-12.image-uploader
+                    = form.input :hero_image, as: :file
+                    - if @project.hero_image.present?
+                      .image-preview
+                        = image_tag(@project.hero_image_url(:blur), size: '220')
+              - if policy(@project).permitted_for?(:site, :update)
+                = form.input :site
+              - if policy(@project).permitted_for?(:site, :update)
+                = form.input :hash_tag
+              hr
+              .section-header =t('words.budget_plan')
+
+              - if policy(@project).permitted_for?(:budget, :update)
+                = form.input :budget
+              / - if policy(@project).permitted_for?(:terms, :update)
+              /  = form.input :terms
+              hr
+              hr
+              .section-header =t('words.english_translation')
+
+              - if policy(@project).permitted_for?(:english, :update)
+                = form.input :english
+              hr
+
+              .section-header =t('.spanish')
+
+              - if policy(@project).permitted_for?(:spanish, :update)
+                = form.input :spanish
+              hr
+
+              .section-header =t('.german')
+
+              - if policy(@project).permitted_for?(:german, :update)
+                = form.input :german
+              hr
+
+
+              = form.button :submit, class:'btn btn-block btn-medium-red'
+
+              /- if request.xhr?
+                = yield :page_content
+              /- else
+                = render template: 'projects/show'

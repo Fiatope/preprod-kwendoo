@@ -1,0 +1,4 @@
+fr:
+  notification_mailer:
+    contrib_echec:
+      subject: Votre avis nous intéresse!!!

@@ -1,0 +1,16 @@
+fr:
+  projects:
+    admin:
+      title: Gestion des cagnottes
+      total_projects: cagnottes
+      no_projects: Pas de cagnotte
+      name: Nom
+      user_email: "Email de l'utilisateur"
+      category: Catégorie
+      goal: Objectif
+      pledged: Promesses
+      total_contributions: Contributions totales
+      recommended: Recommandée
+      online_date: Date de mise en ligne
+      state: Etat
+      state_partener: Public

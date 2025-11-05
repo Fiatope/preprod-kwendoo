@@ -1,0 +1,36 @@
+fr:
+  projects:
+    contributions:
+      new:
+        title: "Contribuer à cette campagne"
+        minimum_value: ''
+        subtitle: "Sélectionner votre montant."
+        contribute: "Contribuer à <strong>%{project_name}</strong>"
+        submit: 'Confirmer'
+        not_mangopay_ready: "Renseignez vos informations complémentaires et validez"
+      receipt:
+        pdf:
+          slim:
+            receipt:
+              address_html: "www.kwendoo.com est un service de <br>Fiatope Digital Services"
+              print_cta: "Imprimer le reçu"
+              heading: "Facture"
+              info: "Le paiement de votre contribution a été confirmé. Veuillez trouver votre facture ci-dessous:"
+              card_info: "Cette contribution a été payée avec une carte de crédit %{card_type}"
+              card_last4_info: " se terminant par %{last4}"
+              transaction_reference_label: "Référence de la contribution"
+              confirmed_at_label: "Date de la transaction"
+              terms:
+                display_name: "Nom"
+                address_city: "Ville"
+                address_state: "Région"
+                address_zip_code: "Code Postal"
+              table:
+                quantity_heading: "Quantité"
+                code_heading: "Code"
+                project_heading: "Projet"
+                description_heading: "Description"
+                unit_heading: "Prix Unitaire"
+                total_heading: "Prix Total"
+                total_caption: "TOTAL"
+

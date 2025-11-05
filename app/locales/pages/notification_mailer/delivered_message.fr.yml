@@ -1,0 +1,7 @@
+fr:
+  notification_mailer:
+    delivered_message:
+      subject: Message envoyé !
+      content: Votre message a bien été envoyé.
+      content2: 'Pour toute autre question, écrivez nous '
+      cotent3: 'ou accédez à nos '

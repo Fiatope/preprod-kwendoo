@@ -1,0 +1,130 @@
+
+
+<div class="why text-center">
+	<div class="container padded-top why-item">
+		<div class="row">
+			<div class="col-sm-6 col-lg-6 ">
+				<div class="why-icon">
+					<%= image_tag	"tool.svg" %>
+				</div>
+				<div class="why-title-item-page yellowyellow">
+					Sécurité
+				</div>
+				<div class="why-description-page">
+					Navigation sécurisé par chiffrement https. Informations de paiement, contributions et cagnottes sécurisées par Mangopay, Credit Mutuel Arkea et Payline.
+				</div>
+			</div>
+			<div class="col-sm-6 col-lg-6 ">
+				<div class="why-icon">
+					<%= image_tag	"interface.svg" %>
+				</div>
+				<div class="why-title-item-page redred">
+					Fiabilité
+				</div>
+				<div class="why-description-page">
+					Kwendoo est géré par une association française de loi 1901 (FIATOPE) enregistrée au registre des associations. Agréé via Mangopay comme agent de financement participatif. <br>
+				</div>
+			</div>
+			<div class="col-sm-6 col-lg-6 ">
+				<div class="why-icon">
+					<%= image_tag	"travel.svg" %>
+				</div>
+				<div class="why-title-item-page greengreen">
+					International
+				</div>
+				<div class="why-description-page">
+					Possibilité de faire des cagnottes en EUR, USD, CAD et de retirer les fonds sur des comptes en Zone Euro, aux Etats-Unis, au Canada et dans une quarantaine de pays de part le Monde.
+				</div>
+			</div>
+			<div class="col-sm-6 col-lg-6 ">
+				<div class="why-icon">
+					<%= image_tag	"favorite.svg" %>
+				</div>
+				<div class="why-title-item-page purplepurple">
+					Solidaire
+				</div>
+				<div class="why-description-page">
+					Kwendoo contribue au développement de l'Afrique par la promotion de l'entrepreneuriat des jeunes. La commission prélevée sur les cagnottes est ré-intégrée au budget de FIATOPE, qui sert cette cause.
+				</div>
+
+                            
+			</div>
+		</div>
+	</div>
+</div>
+
+
+-----------------------------------------
+
+
+
+
+
+<div class="container">
+  <div class="row">
+  
+  </div>
+
+  <div class="row">
+    <div class="col-lg-12">
+      <h4 class="second-title text-center"><%= t('.title_5').upcase %></h4>
+      <p class="text-about">
+        <%= t('.p_5') %>
+      </p>
+    </div>  
+  </div>
+
+  <div class="row">
+    <div class="col-lg-12">
+      <h4 class="second-title text-center"><%= t('.title_2').upcase %></h4>
+      <p class="text-about">
+        <%= t('.p_2') %>
+      </p>
+    </div>
+  </div>
+
+  <div class="row">
+    <div class="col-lg-12">
+      <h4 class="second-title text-center"><%= t('.title_3').upcase %></h4>
+      <p class="text-about">
+        <%= t('.p_3') %>
+      </p>
+    </div>  
+    
+    
+  </div>
+
+  <div class="row"> 
+    <div class="col-lg-12">
+      <h4 class="second-title text-center"><%= t('.title_1').upcase %></h4>
+      <p class="text-about">
+        <%= t('.p_1') %>
+      </p>
+    </div>    
+  </div>
+  
+  <div class="row">
+    <div class="col-lg-12 text-center">
+      <h4 class="second-title text-center"><%= t('.title_4').upcase %></h4>
+    </div>  
+  </div>
+  <div class="row text-center mb4">
+    <div class="col-lg-4">
+      <%= image_tag 'eric.jpg' %>
+      <p><strong>Éric</strong></p>
+      <p>Founder and Manager</p>
+    </div>
+    <div class="col-lg-4">
+       <%= image_tag 'hugues.jpg' %> 
+      <p><strong>Hugues</strong></p>
+      <p>IT, DevOps and Customer Experience</p>
+    </div>
+    <div class="col-lg-4">
+      <%= image_tag 'dominique.jpg' %>
+      <p><strong>Dominique</strong></p>
+      <p>Payments and Customer RelationShip</p>
+    </div>  
+    
+  </div>
+
+</div>

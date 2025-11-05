@@ -1,0 +1,66 @@
+fr:
+  layouts:
+    footer:
+      quick_links: 'Bon à savoir'
+      cagnottes_en_ligne: 'Cagnottes en ligne'
+      more_quick_links: 'Encore plus...'
+      new: 'Créer une cagnotte' 
+      follow: 'Suivez-nous'
+      about: 'A propos'
+      secured-site: "Site sécurisé"
+      secured-payments: "Paiements sécurisés"
+      discover: 'Cagnottes Publiques'
+      uncover: 'Crowdfundings'
+      start_campaign: 'Démarrer une campagne'
+      how_it_works: 'Comment ça marche'
+      dons: 'Où vont mes dons'
+      how_does_it_cost: 'Tarifs'
+      contact: 'Nous contacter'
+      faq: 'FAQ / Aide'
+      statistics: 'Statistiques'
+      examples: 'Exemples de cagnotte'
+      definition: "La cagnotte en ligne"
+      legal: 'Notice légale et confidentialité'
+      terms: "CGU Kwendoo"
+      why_kwendoo: 'Pourquoi choisir Kwendoo'
+      successful: 'Réussir sa cagnotte'
+      csr_partners: 'Entreprises devenez partenaires'
+      org_partners: 'Organisations devenez partenaires'
+      outlet: 'Plaquette Kwendoo'
+      opportunities: "Un monde d'opportunités"
+      sitemap: 'Plan du site'
+      jobs: 'Kwendoo Jobs'
+      pourquoi: 'Pourquoi choisir une cagnotte en ligne'
+      link: 'CGU MangoPay'
+      ambassadors: 'Ambassadeurs'
+      values_ethics: 'Nos valeurs et notre éthique'
+      presse: 'La presse en parle'
+      kwendoo_origin: "D'où vient Kwendoo"
+      stay_in_touch: 'Suivez-nous'
+      built_with_love: ''
+      now_accepting_proposals: 'Propostions bienvenues à présent!'
+      now_accepting_proposals_text: "Vous êtes un groupe d'amis éparpillés en Europe et vous souhaitez faire une tontine. Vous organisez votre mariage et souhaitez faire participer votre tribu aux quatre coins du monde. Vous voulez vous mettre à plusieurs pour aider un proche... "
+      we_want_to_help: 'lancez-vous'
+      payment_sec: 'Paiement securisé via :'
+      payment_aut: 'site securisé par chiffrement https :'
+      encrypt: 'Site securisé par chiffrement https :'
+      cadeaucommun: 'Cadeau commun'
+      cagnottebabyshower: 'Baby shower' 
+      potdedepart: 'Pot de depart'
+      compteentreamis: 'Cagnotte entre amis'
+      cagnottehumanitaire: 'Voyage humanitaire'
+      cagnottemariage: 'Mariage'
+      cagnotteannive: 'Anniversaire'
+      cagnottesoir: 'Soirée' 
+      cagnotteetrangers: 'Etats-Unis et Canada'
+      cagnotteafrique: 'Afrique' 
+      cookies-content: "En cliquant sur le bouton « J'accepte », vous acceptez que Kwendoo et ses partenaires utilisent des cookies et traitent vos données à caractère personnel afin de réaliser des mesures d’audience et vous permettre de partager les contenus proposés sur vos réseaux sociaux.
+	                      En cliquant sur « Je refuse », vous indiquez votre refus et seuls les cookies strictement nécessaires au fonctionnement du site (adresse email, nom d'utilisateur, coordonnées bancaires...) seront déposés. 
+	                      Pour plus d'infos, consultez nos"
+      article_financement: "Article sur le financement"
+      label: "Nos produits"
+      pourquoi-cagnotte: "Pourquoi choisir une cagnotte en ligne ?"
+      noel: "Noël"
+      latin_america: "Latine America"
+      suisse: "Suisse"
+  

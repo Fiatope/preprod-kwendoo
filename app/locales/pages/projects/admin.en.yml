@@ -1,0 +1,15 @@
+en:
+  projects:
+    admin:
+      title: Project management
+      total_projects: total projects
+      no_projects: No projects
+      name: Name
+      user_email: User email
+      category: Category
+      goal: Goal
+      pledged: Pledged
+      total_contributions: Total contributions
+      recommended: Recommended
+      online_date: Online date
+      state: State

@@ -1,0 +1,54 @@
+<%= content_for :title, t('.title') %>
+
+<%= content_for :meta_tags do %>
+  <meta name="description" content="<%= t(".meta_description") %>" />
+<% end %>
+
+<div class="cagnottesuisse text-center">
+	<div class="filter-black-title flex-container">
+		<div class="background-title flex-item">
+			<h2>Switzerland online kitty</h2></br>
+			<%= link_to 'Create an Online Fundraiser', main_app.new_project_path, class: 'btn-medium-green' %>
+		</div>
+	</div>
+</div>
+
+<div class="white">
+	<div class="container values">
+		<div class="info-large">
+			</br>
+
+      <!-- <div class="why-icon" align="center">
+				<%= image_tag 'up-arrow.svg'%>
+			</div> -->
+
+			<div>
+				<h4 class="text-center">
+					Switzerland
+					<br>
+					Create an online money pot in Switzerland
+				</h4>
+			</div>	
+
+			</br>
+
+			<p align="justify">
+				Break down currency barriers with KWENDOO, the free online money pot platform. Wherever you are in the world, create a free pot in Euro, Dollar and receive de the funds in your Swiss bank account.
+			</p>
+
+       </br> 
+
+			<div align="center">
+				<%= image_tag 'new_article_images/Suisse-en.jpg'%>
+			</div>
+
+			</br> 
+			
+			<h4>Testimony of Maxime</h4>
+			<p align="justify">
+				I am a resident cultural developer in Bale. To launch the first edition of the art festival of which I am the promoter, I used an online money pot. Mobilizing art lovers living in my canton seemed easy; but not those living outside my canton and even outside Switzerland. Fortunately, I used Kwendoo, a free online money pot. So, the contributions could be made from everywhere. The plurality of currencies (the Euro, the Swiss Franc and even the Dollar) was not a drag. Kwendoo automatically converted the currencies and the money pot was given to me. Today the festival is in its 3rd edition.
+			</p>
+		
+		</div>
+	</div>
+</div>

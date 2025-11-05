@@ -1,0 +1,53 @@
+<%= content_for :title, t('.title') %>
+<%= content_for :meta_tags do %>
+  <meta name="description" content="<%= t(".meta_description") %>" />
+<% end %>
+<div class="comptedepart flex-container text-center">
+	<div class="filter-black-title flex-container">
+		<div class="background-title flex-item">
+			<h2>Pot de départ/retraite</h2>
+		</br>
+			<%= link_to t('.parts.first.create_c'), main_app.new_project_path, class: 'btn-medium-green' %>
+		</div>
+	</div>
+</div>
+
+<div class="white">
+	<div class="container values">
+		<div class="info-large">
+      </br>
+
+      <!-- <div class="why-icon" align="center">
+				<%= image_tag 'up-arrow.svg'%>
+			</div> -->
+
+			<div>
+				<h4 class="text-center">
+					Pot de départ/retraite
+					<br>
+					Organisez un pot de départ/retraite inoubliable avec KWENDOO - La plateforme de cagnotte en ligne gratuite
+				</h4>
+			</div>	
+
+			</br>
+
+			<p align="justify">
+				Kwendoo est la solution idéale pour organiser un cadeau de départ ou de retraite pour un collègue. En quelques clics, réunissez vos efforts et rendez hommage à ces moments merveilleux passés à ses côtés grâce à un pot de départ sur KWENDOO, votre plateforme de cagnotte en ligne gratuite. Récoltez la somme que vous souhaitez sous la forme de dons pour son départ.
+			</p>
+
+       </br> 
+
+			<div align="center">
+				<%= image_tag 'new_article_images/Le_pot_de_départ-fr.png'%>
+			</div>
+
+			</br> 
+			
+			<h4>Témoignage d’Antonin</h4>
+			<p align="justify">
+				Ca y est, Thomas s’en va ! Après 25 ans de bons et loyaux services et surtout de toutes ses blagues qui vont terriblement nous manquer, nous avons décidé de lui offrir un voyage avec sa femme en Egypte. C’est son grand rêve. Il n’arrêtait pas de dire qu’il irait mais il n’en a jamais eu l’occasion. Son pot de départ pour sa retraite est l’occasion idéale. Les collègues se sont réunis pour lui offrir un voyage de 10 jours, ceci grâce à la plateforme de cagnotte en ligne gratuite, Kwendoo. Nous avons hâte de voir sa réaction lorsqu’il découvrira les billets d’avion. Sa fille est également dans la confidence et participe à cette belle surprise.
+			</p>
+
+		</div>
+	</div>
+</div>

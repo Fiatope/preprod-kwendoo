@@ -1,0 +1,4 @@
+fr:
+  notification_mailer:
+    pot_payed:
+      subject: Paiement de votre cagnotte

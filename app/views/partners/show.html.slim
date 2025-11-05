@@ -1,0 +1,82 @@
+- content_for :title, "#{[@partner.name, @partner.headline].join(' - ')}"
+
+- content_for :page_content do
+  .row
+    /- if @partner.featured_projects.present?
+    /  = render @partner.featured_projects
+    /- else
+    /  p = t('.empty')
+
+    - if @featured_projects.present?
+      = render @featured_projects
+    - else
+      p = t('.empty')
+
+- if request.xhr?
+  = yield :page_content
+- else
+  .discover-page[data-path=discover_path show-all-projects=true]
+    section.filters.
+      - if @partner.hero_image.present?
+        .jumbo[style="background-image:url(#{@partner.hero_image.url});"]
+          .filter-black.flex-container
+            .flex-item.text-center
+              -if @partner.permalink == 'smallbizz'
+                h1
+              -else 
+                h1 = @partner.headline
+              h3
+              br
+      - else 
+        .jumbo
+          .filter-black.flex-container
+            .flex-item.text-center
+              h1 = @partner.headline
+              h3
+              br
+.discover.text-center
+  .container
+    .row
+      .why-text
+        = "#{@partner.name}"
+      
+      p[style="padding:0 2rem; color:#142f57;margin-top:-1rem;"]
+        -if @partner.permalink == 'smallbizz'
+          p[style="text-align: justify"] Parce que KWENDOO accompagne les initiatives sociales depuis 2015, nous avons décidé de renforcer l'axe entrepreneuriat sur cette plateforme en lançant KWENDOO SMALLBIZZ qui vise le financement de très petits projets ayant besoin d'un petit capital ( entre 500 Euros et 1000 Euros) pour démarrer, faire rebondir ou développer leur activité. 
+          h3[style="text-align: center; margin-top:50px"] Le concept 
+          p[style="text-align: justify"] 
+            | Il s'agit d'un programme qui va permettre aux personnes en situation de diaspora, d'identifier un.e proche ou une connaissance dans un des pays du programme et lui demander de réfléchir à une idée (travaillée un minimum) de petit business. 
+            br
+            br
+            | Lorsque après des échanges avec l’ entrepreneur dans le pays, le projet prend forme, la personne en diaspora va créer une cagnotte sur KWENDOO et soumettre par la même occasion un plan d'affaire succinct (2 pages). L'équipe KWENDOO va alors avoir accès au projet et va valider ce plan d'affaires dans un délai d’une semaine. La personne en diaspora va alors pouvoir effectuer un paiement minimum correspondant à la moitié du projet à financer sur la plateforme KWENDOO.
+            br
+            br
+            | Une fois le paiement effectué sur le projet, celui-ci deviendra visible sur www.kwendoo.com/smallbizz et sera ouverte à d’autres contributions. La personne en diaspora va mobiliser son entourage pour apporter le reste des fonds nécessaires à boucler le financement du projet dans la limite des 1000 Euros. Une fois l’objectif atteint, KWENDOO signe avec la personne en diaspora et l'entrepreneur local, une convention de réalisation qui stipule que les deux s'engagent à dépenser l'argent suivant le plan de financement établi et validé.
+            br
+            br
+            | Les fonds sont alors transférés par KWENDOO à un distributeur d’équipement dans le pays via son compte en zone SEPA. Aussi, les plans de financement ne devront inclure que des dépenses en matériel, en immobilisation.
+          h3[style="text-align: center; margin-top:50px"] Pays ciblés
+          p[style="text-align: justify"] 
+            | Nous démarrons avec 6 pays. Il s'agit de pays où nous avons des équipes ou des partenaires KWENDOO. Il s'agit du Cameroun, Bénin, Sénégal, Mali, Burkina Faso et Côte d’Ivoire
+            br
+            | A mesure que nous recruterons de nouveaux partenaires, nous ouvrirons d'autres pays.
+            br
+            br
+          = link_to 'Soumettre un small bizz',  main_app.new_project_path(partner: @partner, category: @category ), class: 'btn-medium-green'
+
+        -else 
+          p.text-center.text-justify
+            = @partner.about_html
+
+          = link_to 'Soumettre une cagnotte',  main_app.new_project_path(partner: @partner), class: 'btn-medium-green'
+          
+      p[style="margin-bottom:2rem;font-size:1.33rem;color:#a70d0d;font-weight:bold;"]
+
+      .row[style="margin-bottom:4rem;"]
+        div[style="width:30rem;margin:auto;max-width:80%;"]
+          label
+            = "Rechercher une campagne"
+          input.search-input#gadzar-search[name="search" placeholder="Rechercher.." type="text"]
+
+    section#projects.content.projects
+      = yield :page_content

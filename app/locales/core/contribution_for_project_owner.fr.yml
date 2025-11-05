@@ -1,0 +1,20 @@
+fr:
+  models:
+    contribution_for_project_owner:
+      address_city: 'Ville'
+      address_neighborhood: 'Quartier'
+      address_state: 'Etat'
+      address_street: 'Rue'
+      address_zip_code: 'Code postal'
+      anonymous: 'Anonyme'
+      confirmed_at: 'Contribution confirmée'
+      created_at: 'Contribution faite'
+      minimum_value: 'Niveau de récompense'
+      payment_method: 'Méthode de paiement'
+      project_id: 'Projet'
+      reward_description: 'Description de la récompense'
+      service_fee: 'Frais de Fiatope.com'
+      short_note: 'Message'
+      user_email: 'Email'
+      user_name: 'Contributeur'
+      value: 'Montant de la contribution'

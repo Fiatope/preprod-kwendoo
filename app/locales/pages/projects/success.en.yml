@@ -1,0 +1,9 @@
+en:
+  projects:
+    success:
+      titles:
+        site: Successfully Submitted!
+        header: Successfully Submitted!
+      text1: 'Congratulations, your first step is complete! Your Money Pot is online. You will shortly receive and email with success tips. <br /><br /> From your mail box or from your Money Pot page on Kwendoo, share the link to contributors.'
+      text2: "<br /><br /> We invite you nonetheless to complete the description and presentation of your Pot, so as to make it the most friendly possible to contributors."
+      continue: Continue

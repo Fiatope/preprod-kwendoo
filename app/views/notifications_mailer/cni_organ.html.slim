@@ -1,0 +1,22 @@
+p= 'Bonjour ' + @project.user.name
+
+p 
+    |Nous vous remercions d’avoir fait confiance à Kwendoo.
+
+
+p = 'Pour le paiement de votre cagnotte ' + @project.name + ' nous aurons besoin des pièces suivantes :'
+
+p
+    | - La preuve d’enregistrement auprès des autorités compétentes ;
+    br
+    | - Les statuts de l’association ;
+    br
+    | - Le RIB (Relevé d’Identité Bancaire) ;
+    br
+    | - Une copie de la pièce d’identité d’un représentant légal.
+    br
+    |Vous pouvez les envoyer par mail à contact@kwendoo.com ou 
+    span.label.label-warning = link_to 'en cliquant ici.', mangopay_authentications_user_url(@project.user), target: '_blank'
+    br
+    br
+    | L'équipe Kwendoo.

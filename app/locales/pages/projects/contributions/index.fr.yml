@@ -1,0 +1,13 @@
+fr:
+  recu_fiscal: 'reçu fiscal'
+  projects:
+    contributions:
+      index:
+        empty: "Pas encore de contribution. Soyez le premier!"
+        anonymous: 'anonyme'
+      contribution:
+        anonymous_contribution: "Contributeur anonyme"
+        no_reward: "Ce contributeur n'a pas choisi de reward"
+        anonymous: 'anonyme'
+      row:
+        anonymous_contribution: "Contributeur anonyme"

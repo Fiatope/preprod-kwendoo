@@ -1,0 +1,114 @@
+fr:
+  projects:
+    index:
+      title: "Cagnotte en ligne gratuite et internationale"
+      subtitle: "Collecter et financer tous vos projets communs grâce à la cagnotte en ligne gratuite et sécurisée : anniversaire, mariage, éthique, …"
+      get-started: "Créer"
+      evt: "Événements"
+      hum: "Humanitaire"
+      cult: "Culturel"
+      dur: "Durable"
+      parts:
+        prime:
+          event: "Evenement"
+          cult: "Culture"
+          dur: "Durable"
+          hum: "Humanitaire"
+        first:
+          titla: "CAGNOTTE EN LIGNE INTERNATIONALE ET GRATUITE..."
+          titlb: "Projets solidaires, cadeaux communs, mariages..."
+          create_c: "Créer une cagnotte"
+          create_u: "Créer une cagnotte"
+        second:
+          title: "COTISEZ EN TOUTE SECURITE A TRAVERS LE MONDE ENTIER PUIS DEPENSEZ"
+          titla: "1. Créez"
+          titladesc: "Créez gratuitement et facilement une cagnotte."
+          titlb: "2. Partagez"
+          titlbdesc: "Partagez la cagnotte avec vos amis, vos proches etc. "
+          titlc: "3. Collectez "
+          titlcdesc: "Collectez l’argent des participants par carte bancaire. "
+          titld: "4. Dépensez "
+          titlddesc: "Dépensez ou transférez les fonds partout dans le monde. "
+          getstarted: "Commencer"
+          knowmuch: "En savoir plus"
+          pottype_1: "Personnel"
+          pottype_2: "Culturel"
+          pottype_3: "Solidaire"
+          pottype_4: "Autres"
+        third:
+          title: "POURQUOI CHOISIR KWENDOO ?"
+          titla: "Sécurité"
+          titladesc: "Navigation sécurisée par chiffrement https. Informations de paiement, contributions et cagnottes sécurisées par Mangopay."
+          titlb: "Fiabilité"
+          titlbdesc: "Kwendoo est géré par une association française de loi 1901 (FIATOPE) enregistrée au registre des associations. Agréé via Mangopay comme agent de financement participatif. "
+          titlc: "International"
+          titlcdesc: "Possibilité de faire des cagnottes en EUR, USD, GBP CAD et de retirer les fonds dans plus de 100 pays à travers le monde."
+          titld: "Bénéfique"
+          titlddesc: "Kwendoo contribue au développement de l'Afrique par la promotion de l'entrepreneuriat des jeunes. La commission prélevée sur les cagnottes est ré-intégrée au budget de FIATOPE, qui sert cette cause."
+        fourth:
+          title: "LES CAGNOTTES PUBLIQUES"
+          discover: "Découvrir d'autres cagnottes publiques"
+          title_u: "LES FINANCEMENTS PARTICIPATIFS"
+          uncover: "Découvrir d'autres crowdfundings"
+          titlepartners: "NOS PARTENAIRES."
+          press: "LA PRESSE EN PARLE"
+        five:
+          title: "Simple d'utilisation"
+          desc: "Créez et personnalisez votre cagnotte facilement en quelques secondes. Puis partagez-la auprès de vos proches pour réaliser vos projets."
+      steps:
+        first:
+          title: "1. Je crée la cagnotte et invite à contribuer"
+          description: "j'invite à contribuer"
+        second:
+          title: "2. Je collecte"
+          description: "je relance"
+        third:
+          title: "3. Je dépense ou transfère les fonds"
+          description: "je réalise l'objectif"
+      who:
+        title: "Qui peut faire une cagnotte?"
+        Association: "Une association"
+        Communities: "Une communauté"
+        People: "Un particulier"
+        button1: "Associations"
+        button2: "Je démarre une cagnotte" 
+        button0: "Je crée une cagnotte"
+      type:
+        title: "Exemples d'occasion"
+        birthday: "Événements"
+        wedding: "Humanitaire" 
+        project: "Culturel"
+        urgency: "Social"
+        help:    "Familial"
+        tontine: "Voyage"
+      public:
+        title: "Cagnottes publiques"
+        button1: "Découvrir"
+      work:
+        title: "Pour réussir ma cagnotte."
+        subtitle: " "
+        reason:
+          title: "J'explique les objectifs"
+          description: "L'objectif de la cagnotte doit être clairement présenté à ma cible"
+        detailed:
+          title: "Je précise l'usage des fonds"
+          description: "J'éclaire mes contributeurs sur la façon et le timing avec lesquels les fonds vont être utilisés."
+        engagement:
+          title: "Je relance mes contributeurs"
+          description: "Je reste connecté à mes contributeurs afin qu'ils m' aident à engager de nouveaux sponsors."
+        social:
+          title: "Je partage sur facebook"
+        picture:
+          title: "J'agrémente la page de la cagnotte"
+        widget:
+          title: "J'embarque un widget" 
+      actualités:
+        title: "Notre actualité"
+        description: "kwendoo fête le retrait de sa 100 ième cagnotte - Merci de votre confiance renouvelée!"
+        subtitle: "Kwendoo sera à la Foire africaine de Paris"
+      payments:
+        title: "Paiements et Sécurité"
+      partners:
+        title: "Nos partenaires"
+      presentation:
+        title: "Présentation"

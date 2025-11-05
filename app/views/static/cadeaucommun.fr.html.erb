@@ -1,0 +1,53 @@
+<%= content_for :title, t('.title') %>
+
+<%= content_for :meta_tags do %>
+  <meta name="description" content="<%= t(".meta_description") %>" />
+<% end %>
+
+<div class="background-cadeucommun flex-container text-center">
+	<div class="filter-black-title flex-container">
+		<div class="background-title flex-item">
+			<h1>Cadeau commun</h1>
+		</br>
+			<%= link_to t('.parts.first.create_c'), main_app.new_project_path, class: 'btn-medium-green' %>
+		</div>
+	</div>
+</div>
+
+<div class="white">
+	<div class="container values">
+		<div class="info-large">
+			</br>
+	       <!-- <div class="why-icon" align="center">
+					<%= image_tag 'present.svg'%>
+				</div> -->  
+
+				<div>
+					<h4 class="text-center">
+						Cadeau commun
+						<br>
+						Organisez un cadeau commun inoubliable avec KWENDOO - La plateforme de cagnotte en ligne gratuite
+					</h4>
+				</div>	
+                      
+         </br> 
+                                    
+			<p align="justify">
+				Pour l'anniversaire d'un de vos amis ou pour célébrer l'obtention de son diplôme, vous avez décidé de vous unir avec vos amis pour offrir un présent à une personne spéciale dans vos cœurs. KWENDOO, la plateforme de cagnotte en ligne, vous permet de réunir vos amis autour de ce projet de cadeau commun et facilite tout le processus. Il vous suffit de créer votre cagnotte participative sur le site et de la partager avec vos amis. Grâce à des dons collectifs, une fois la somme atteinte, vous recevrez directement l'argent sur votre compte pour pouvoir offrir le cadeau que vous souhaitez. Vous pouvez également transférer les fonds directement au bénéficiaire.
+			</p>
+
+			<p align="justify">
+				N’attendez plus pour surprendre votre ami(e) et inscrivez-vous sur Kwendoo comme Laura et bien d’autres.
+			</p>
+
+			<p>
+				<%= image_tag 'new_article_images/Cadeau_Commun-fr.png'%>
+			</p>
+
+	    <h4>Témoignage de Laura</h4>
+			<p align="justify">
+				J’ai connu Kwendoo grâce à une amie. Je voulais organiser un anniversaire surprise pour Sandra et je n’ai donc pas hésité à créer une cagnotte en ligne sur le site. A 25 personnes, c’était compliqué de demander à tout le monde de me transférer l’argent sur mon compte. Ainsi, chacun participait à sa manière avec tout de même un montant minimum à atteindre. Pour les 30 ans de Sandra, on a loué une salle et invité toute sa famille et ses proches. De plus, nous devions payer pour un gâteau et une caméra dernier cri. Au final, elle ne s’y attendait pas. Surtout qu’autant de ses amis se soient alliés derrière son dos pour lui organiser une fête mémorable et lui offrir un cadeau commun. Cela nous a tellement facilité la vie que nous sommes devenus des fidèles utilisateurs de Kwendoo, plateforme de cagnotte en ligne, pour nos cadeaux communs !
+			</p>	
+
+	</div>
+</div>

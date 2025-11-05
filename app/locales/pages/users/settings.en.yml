@@ -1,0 +1,36 @@
+en:
+  users:
+    settings:
+      change_password: "Change Password"
+      password_info: "We need your current password to confirm your changes."
+      save_password: 'Save my new password'
+      communication_preferences: 'Communication Preferences'
+      update_communication_preferences: 'Update Communication Preferences'
+      unsubscribes:
+        title: 'Notifications from Projects Updates'
+        updates: 'I want to receive project updates'
+        submit: 'Save my Notifications Preferences'
+      kyc:
+        proof_type: 'Document type'
+        type:
+          identity_proof: "Identity proof"
+          address_proof: "Address proof"
+      payments:
+        intro_text: "You only need to fill your bank information if your Pot has collected money. We shall send you the collected funds to these ban references. When in doubt, contact your bank about the requiredinformation."
+        owner_address: "Your Adress as known by your Bank"      
+        owner_city: "City"
+        owner_region: "Region"
+        owner_postal_code: "Postal Code"
+        fr_header: "Bank information (French account)"
+        us_header: "Bank information (American account)"
+        ca_header: "Bank information (Canadian account)"
+        us_account_number_label: "Account Number"
+        ca_account_number_label: "Account Number"
+        us_account_aba_label: "Account ABA"
+        ca_institution_number_label: "Institution Number"
+        ca_branch_code_label: "Branch Code"
+        ca_bank_name_label: "Bank Name"
+        other_header: "Bank Information (Other Countries)"
+        other_country_label: "Country"
+        other_account_number_label: "Account Number"
+        other_bic_label: "BIC Number"

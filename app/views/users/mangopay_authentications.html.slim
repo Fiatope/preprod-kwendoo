@@ -1,0 +1,121 @@
+- content_for :title, "Authentication Info: #{current_user.display_name}"
+
+- content_for :page_content do
+  .user-payments-content.row
+    .large-12.columns
+      .clearfix
+      - if @user.kycs_validated_elements.length == 0 || @user.organization.name.present?
+        = simple_form_for(@user, url: { action: :mangopay_upload_kyc_files, project: params[:project] }, html: { method: :put }) do |f|
+          - if @user.kycs_validated_elements.length == 0
+            .col-md-6.image-uploader[style="margin-bottom:20px;"]
+              = f.input :official_document, as: :file, label: t('users.edit.mangopay_authentication.official_document')
+              - if @user.official_document.present?
+                .image-preview
+                  = image_tag(@user.official_document_url(:thumb_official_document), size: '150')
+
+            .col-md-6.image-uploader[style="margin-bottom:20px;"]
+              = f.input :official_document2, as: :file, label: t('users.edit.mangopay_authentication.official_document2')
+              - if @user.official_document2.present?
+                .image-preview
+                  = image_tag(@user.official_document2_url(:thumb_official_document), size: '150')
+
+            .col-md-6.image-uploader[style="margin-bottom:20px;"]
+              = f.input :official_document3, as: :file, label: t('users.edit.mangopay_authentication.official_document3')
+              - if @user.official_document3.present?
+                .document-preview
+                  = link_to @user.official_document3.filename, @user.official_document3.url
+
+            .col-md-6.image-uploader[style="margin-bottom:20px;"]
+              = f.input :official_document4, as: :file, label: t('users.edit.mangopay_authentication.official_document4')
+              - if @user.official_document4.present?
+                .document-preview
+                  = link_to @user.official_document4.filename, @user.official_document4.url
+
+          - else
+            .col-md-12= t('users.edit.mangopay_authentication.validated') + ' : ' + @user.kycs_validated_elements.first.proof_type
+
+          - if @user.organization.name.present?
+            .col-md-6
+              - if @user.organization.status.present?
+                span= @user.organization.status.filename
+              - if @user.kycs_articles_of_association_elements.length > 0
+                - @user.kycs_articles_of_association_elements.each do |kyc|
+                  - status = ::RecursiveOpenStruct.new(MangoPay::KycDocument.fetch(@user.mangopay_contributor_by_type.key, kyc.document_key)).Status
+                  - if status != 'VALIDATED'
+                    div
+                      i= t('users.edit.mangopay_authentication.validated_status')
+                    br
+                  - else
+                    = f.fields_for :organization, include_id: true do |o|
+                      = o.input :status, as: :file, label: t('users.edit.mangopay_authentication.status')
+              - else
+                = f.fields_for :organization, include_id: true do |o|
+                  = o.input :status, as: :file, label: t('users.edit.mangopay_authentication.status')
+
+            .col-md-6
+              - if @user.organization.proof_of_registration.present?
+                span= @user.organization.proof_of_registration.filename
+              - if @user.kycs_registration_proof_elements.length > 0
+                - @user.kycs_registration_proof_elements.each do |kyc|
+                  - status = ::RecursiveOpenStruct.new(MangoPay::KycDocument.fetch(@user.mangopay_contributor_by_type.key, kyc.document_key)).Status
+                  - if status == 'VALIDATED'
+                    div
+                      i= t('users.edit.mangopay_authentication.validated_proof_of_registration')
+                    br
+                  - else
+                    = f.fields_for :organization, include_id: true do |o|
+                      = o.input :proof_of_registration, as: :file, label: t('users.edit.mangopay_authentication.proof_of_registration')
+              - else
+                = f.fields_for :organization, include_id: true do |o|
+                  = o.input :proof_of_registration, as: :file, label: t('users.edit.mangopay_authentication.proof_of_registration')
+
+          = f.button :submit, data: { disable_with: t('words.sending') }
+
+      - else
+        .col-md-6= t('users.edit.mangopay_authentication.validated') + ' : ' + @user.kycs_validated_elements.first.proof_type
+
+
+- if request.xhr?
+  = initjs_tag app_name: 'Neighborly', partial: true
+  = yield :page_content
+- else
+  = render template: 'users/edit'
+
+
+/ ORIGINAL MANGOPAY UPLOAD
+/-----------------------------------------------------
+/ - content_for :page_content do
+/   .user-payments-content.row
+/     .large-12.columns
+/       .existing_documents
+
+/         p= t('users.settings.kyc.intro_text')
+/         - @user.kycs_displayable_elements.each do |kyc_displayable|
+/           .existing_document
+/             .status_doc
+/               = kyc_translated_status(kyc_displayable.proof_type)
+/             .image_doc
+/               - if kyc_displayable.uploaded_image_url.include?('.pdf')
+/                 = image_tag 'pdf_icon.png'
+/               - else
+/                 = image_tag (kyc_displayable.uploaded_image_url(:thumb))
+/       .clearfix
+/       = simple_form_for(@user, url: { action: :mangopay_upload_kyc_files }, html: { method: :put }) do |f|
+
+/         div#kycs
+/           = f.simple_fields_for :kycs, @kycs do |k|
+
+/             - if !k.object.new_record?
+/               = image_tag k.object.uploaded_image_url(:thumb)
+
+/             = render 'kyc_fields', :f => k
+/           .links
+/             = link_to_add_association t('users.settings.add_document'), f, :kycs
+
+/         = f.button :submit, data: { disable_with: t('words.sending') }
+
+/ - if request.xhr?
+/   = initjs_tag app_name: 'Neighborly', partial: true
+/   = yield :page_content
+/ - else
+/   = render template: 'users/edit'

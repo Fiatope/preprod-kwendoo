@@ -1,0 +1,4 @@
+en:
+  notification_mailer:
+    project_success:
+      subject: Project successful!

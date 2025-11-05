@@ -1,0 +1,55 @@
+@import core/_settings
+@import core/_foundation
+@import font-icons-entypo-remapped
+@import font-icons-awesome
+
+@import core/_columnfix
+
+@import bootstrap-sprockets
+@import bootstrap
+// @import font-awesome-sprockets
+@import font-awesome
+
+$nprogress-color: $primary-color
+@import nprogress
+@import nprogress-bootstrap
+
+.lt-ie9
+  @include columnFix
+
+@import core/**/*
+@import modules/**/*
+@import pages/**/*
+@import neighborly-admin
+
+@import jquery.ui.datepicker
+
+body, html
+  height: 100%
+  margin: 0
+
+.banner-text-color
+    color: #ffffff
+
+
+.tailleInputPayment
+    height: 50px !important
+    font-size: 18px !important
+
+.tailleInputSelectPayment
+    height: 50px !important
+    font-size: 18px !important
+    width: 150px
+
+.termFontSize
+  font-size: 20px
+
+.confirmPaymentFontSizeInput
+    height: 50px !important
+    font-size: 20px
+
+.addMarginBottomToTerm
+  margin-bottom: -30px !important
+
+iframe
+  width: 100% !important;

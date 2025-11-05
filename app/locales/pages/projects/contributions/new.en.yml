@@ -1,0 +1,37 @@
+en:
+  projects:
+    contributions:
+      new:
+        title: "Contribute to this campaign"
+        minimum_value: 'Contribute any amount as little as €5'
+        cfa_equivalent_html: 'Equivalent: <span id="cfa-value">0</span> CFA Francs'
+        subtitle: "Select your amount or select your reward."
+        contribute: "Contribute to <strong>%{project_name}</strong>"
+        submit: 'Review & Proceed'
+        not_mangopay_ready: 'Please indicate your country of residence and submit'
+      receipt:
+        pdf:
+          slim:
+            receipt:
+              address_html: "www.kwendoo.com is a service of Fiatope Non Profit, registered in France"
+              print_cta: "Print the Invoice"
+              heading: "Invoice"
+              info: "Your contribution has been confirmed. Please find your invoice below:"
+              card_info: "This contribution has been paide with a %{card_type} credit card"
+              card_last4_info: " ending in %{last4}"
+              transaction_reference_label: "Contribution Reference"
+              confirmed_at_label: "Transaction date"
+              terms:
+                display_name: "Name"
+                address_city: "City"
+                address_state: "Region"
+                address_zip_code: "Post Code"
+              table:
+                quantity_heading: "Quantity"
+                code_heading: "Code"
+                project_heading: "Project"
+                description_heading: "Description"
+                unit_heading: "Unit Price"
+                total_heading: "Total Price"
+                total_caption: "TOTAL"
+

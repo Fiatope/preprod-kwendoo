@@ -1,0 +1,9 @@
+fr:
+  neighborly:
+    admin:
+      projects:
+        index:
+          wallet_id: Clé de wallet
+          user_key: Clé d'utilisateur
+          mailing: Mailing
+          refund: Rembourser toutes les contributions de %{name}

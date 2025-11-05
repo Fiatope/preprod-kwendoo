@@ -1,0 +1,66 @@
+- unless defined?(embed)
+  - embed = true
+.row.icon-reseaux.text-center.mb-4
+  / .col-md-12.text-center.mb-2
+  /   strong
+  /     |Partagez
+  .popoverer.mb-2.d-block
+    a#test  onclick="to_clipboard()"
+      span class="popovertext"
+        span#clip
+          |Copy to clipboard
+        i.fa.fa-check-circle.pl-2#fal
+      i.fa.fa-link.pl-2
+      |Link
+    = link_to image_tag('icon-facebook.png'), "http://www.facebook.com/sharer.php?s=100&p[title]=#{@project.name}&p[summary]=#{@project.headline}&p[url]=#{project_url(@project)}&p[images[0]=#{@project.display_image('project_thumb_facebook')}", title: 'facebook', class: ''
+    = link_to image_tag('icon-whatsapp.png'), "whatsapp://send?text=#{project_url(@project)}", title: 'whatsapp', class: ''
+    / = link_to image_tag('icon-twitter.png'), "https://twitter.com/intent/tweet?text=#{URI::encode_www_form_component(t('.twitter-text', name: @project.name, hash_tag: @project.hash_tag, project_url: project_url(@project)))}", title: 'twitter', class: ''
+  /- if embed
+
+  /.col-md-3
+  / - if user_signed_in?
+  /   = render 'invitations/form_email_contribute', :@invitation => Invitation.new(:email => current_user.email,:email => current_user.email, :subject => @project.name, :link => project_url(@project), :message => @project.short_url)
+
+  /.col-md-3
+  / - if user_signed_in?
+  /   = link_to t('.contribute'), new_project_contribution_url(@project), class: "btn btn-block btn-medium-green contribute"
+
+javascript:
+  function to_clipboard(){
+    var copyText = "#{project_url(@project)}";
+
+    var dummy = document.createElement("input");
+
+  // Add it to the document
+  document.body.appendChild(dummy);
+
+  // Set its ID
+  dummy.setAttribute("id", "dummy_id");
+
+  // Output the array into it
+  document.getElementById("dummy_id").value=copyText;
+
+  // Select it
+  dummy.select();
+
+  // Copy its contents
+  document.execCommand("copy");
+
+  var tooltip = document.getElementById("clip");
+  tooltip.innerHTML = "Copied";
+  tooltip.style.color= "green";
+
+  var fal =  document.getElementById("fal");
+  fal.style.visibility = "visible";
+  fal.style.color = "green";
+
+  document.getElementById("test").innerHTML="foo";
+
+
+
+  // Remove it as its not needed anymore
+  document.body.removeChild(dummy);
+
+
+    console.log(copyText);
+  }

@@ -1,0 +1,34 @@
+|Great news contributors gave to your campaign today for a total of
+br
+br
+table width="500" border="1" cellpadding="10" cellspacing="0" style='font-size: 13px;'
+  thead
+    tr
+      th width="100" Contributor
+      th width="100" Email
+      th width="100" Amount
+      th width="200" Selected Reward
+  tbody
+    - payouts_with_error.each do |payout|
+      tr
+        td= payout.id
+        td= payout.id
+        td= payout.id
+        td
+          - if payout.id
+            strong #{payout.id}
+            |  &mdash; #{payout.id}
+          - else
+            |  No reward selected. If this was in error, please email #{payout.id}
+
+br
+|You can view all contributors here:
+br
+br
+|You can even send an update to your contributors:
+
+br
+br
+|Keep on truckin',
+br
+|#{Configuration[:company_name]} Automated reports (Please do not reply to this email)

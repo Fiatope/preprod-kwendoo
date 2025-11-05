@@ -1,0 +1,51 @@
+- project = @notification.project
+- if project.accompanied?
+  - platform_fee = Configuration[:platform_fee_cagnotte_accompagnee] + '%'
+- else
+  - if project.currency == 'EUR'
+    - if project.pledged <= 3000.to_f
+      - platform_fee = Configuration[:platform_fee_eur_inferieure] + '%'
+    - else
+      - platform_fee = Configuration[:platform_fee_eur_superieure] + '%'
+  - elsif project.currency == 'USD'
+    - platform_fee = Configuration[:platform_fee_usd] + '%'
+  - elsif project.currency == 'CAD'
+    - platform_fee = Configuration[:platform_fee_cad] + '%'
+  - elsif project.currency == 'GBP'
+    - platform_fee = Configuration[:platform_fee_gbp] + '%'
+  - else
+    - platform_fee = Configuration[:platform_fee] + '%'
+|Cher(e) #{project.user.name},
+br
+br
+|Félicitations pour votre collecte!
+br
+|Vous avez demandé le retrait des fonds de votre cagnotte. 
+br
+|Nous allons traiter votre demande. Comptez 72 heures ouvrables pour que le paiement soit effectif sur le compte bancaire à créditer.
+br
+br
+|Voici le récapitulatif de votre cagnotte:
+br
+|Total collecté: <strong>#{project.pledged} #{project.currency_sym}</strong>
+br
+|Nombre de participants: <strong>#{project.total_contributions}</strong>
+br
+|Frais Appliqués: <strong>#{platform_fee}</strong> 
+br
+|Montant qui sera versé: <strong>#{project.net_amount} #{project.currency_sym}</strong>
+br
+br
+|Il y a deux choses que vous devriez faire:
+ol
+  li télécharger le rapport final de la cagnotte. Il contient les détails des contributions (nom, addresses, etc..). Vous le trouverez #{link_to "ici", reports_project_url(project)}. Vous devez pour cela être connecté sur votre compte de porteur de cagnotte.
+  li Contactez vos contributeurs pour les remercier.
+br
+|La commission que nous allons prélever sur votre cagnotte servira à financer Fiatope notre grande cause de promotionde l'entrepreneuriat. 
+|Vous avez donc indirectement effectué un acte de mécénat et vous en remercions. Avec votre accord nous allons vous inclure à la communauté Fiatope afin que vous puissiez suivre nos activités.
+br
+br
+|Bien à vous,
+br
+|L'équipe #{Configuration[:company_name]}
+

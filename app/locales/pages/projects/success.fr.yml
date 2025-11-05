@@ -1,0 +1,9 @@
+fr:
+  projects:
+    success:
+      titles:
+        site: Cagnotte créée avec succès !
+        header: Cagnotte créée avec succès !
+      text1: "Félicitations pour cette première étape ! Votre cagnotte est en ligne. Vous allez recevoir un email avec quelques conseils de réussite. Nous vous en recommandons la lecture. <br /><br /> Cliquez plus bas pour terminer la personalisation de votre cagnotte, de manière à la rendre conviviale à vos contributeurs."  
+      text2: "<br /><br />Le lien à partager avec vos contributeurs se trouve sur la page de votre cagnotte."
+      continue: Accédez à la page de votre cagnotte

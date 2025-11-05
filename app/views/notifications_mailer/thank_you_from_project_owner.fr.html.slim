@@ -1,0 +1,17 @@
+- resource = @notification.contribution
+- project = resource.project
+- ty = project.thank_you_messages.last
+
+|Chèr(e) #{resource.user.display_name},
+br
+|#{project.user.display_name} a finalisé la cagnotte #{link_to(resource.project.name, project_url(resource.project))} sur Kwendoo.
+br
+br
+|Il/Elle tient à vous adresser le message suivant:
+br
+|#{ty.body}
+br
+hr
+|Bien à vous,
+br
+|L'équipe #{Configuration[:company_name]}

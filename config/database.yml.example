@@ -1,0 +1,52 @@
+development:
+  adapter: postgresql
+  encoding: unicode
+  database: piggybank_development
+  host: localhost
+  pool: 5
+  username: alexandre
+  password:
+
+test:
+  adapter: postgresql
+  encoding: unicode
+  database: piggybank_test
+  host: localhost
+  pool: 5
+  username: alexandre
+  password:
+
+production:
+  adapter: postgresql
+  encoding: unicode
+  database: piggybank_production
+  host: localhost
+  pool: 5
+  username: alexandre
+  password:
+##############
+development:
+  adapter: postgresql
+  encoding: unicode
+  database: kwendoo
+  pool: 5
+  username: postgres
+  password: Psy_dip,14
+
+test:
+  adapter: postgresql
+  encoding: unicode
+  database: kwendoo
+  host: localhost
+  pool: 5
+  username:
+  password:
+
+production:
+  adapter: postgresql
+  encoding: unicode
+  database: kwendoo
+  host: localhost
+  pool: 5
+  username: postgres
+  password: Psy_dip,14

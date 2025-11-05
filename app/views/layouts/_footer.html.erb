@@ -1,0 +1,142 @@
+<div class="footer text-center">
+	
+	<div class="container-fluid" id="footer-lign-0">
+		<div class="row">
+			<div class="col-sm-6">
+				<div id="suivez-nous">
+					<%=  t('.follow') %> 
+					<%= link_to image_tag('social_new_logo/facebook-new.png'), " https://www.facebook.com/UserKwendoo" %>
+					<%= link_to image_tag('social_new_logo/twitter-new.png'), " https://twitter.com/kwendoo_" %>
+					<%= link_to image_tag('social_new_logo/instagram-new.png'), "https://www.instagram.com/kwendoo_/" %>
+					<%= link_to image_tag('social_new_logo/linkedin-new.png'), "https://www.linkedin.com/company/kwendoo/" %>
+				</div>
+			</div>
+			<div class="col-sm-6">
+				<div class="p"><div class="title-footer-0">Newsletter Kwendoo</div>
+					<div class="input-group">
+						<%= render 'layouts/newsletter' %>
+					</div>
+			</div></div>
+		</div>
+	</div>
+
+	<div class="container-fluid" id="footer-lign-1">
+		<div class="row-fluid">
+			<div class="col-sm-2">
+				<span class="title-footer-1"><%= t('.about') %></span>
+				<ul>
+					<li><%= link_to t('.about'), main_app.about_path %></li>
+					<li><%= link_to t('.presse'), main_app.presse_path %></li>
+					<li><%=  link_to t('.article_financement'), main_app.article_financement_path%></li>
+					<li><%= link_to t('.contact'), main_app.new_message_path  %></li>
+					<li><%= link_to t('.kwendoo_origin'), main_app.kwendoo_origin_path %></li>
+					<li><%= link_to t('.why_kwendoo'), main_app.why_kwendoo_path %></li>
+					<li><%= link_to t('.values_ethics'), main_app.values_ethics_path %></li>
+					<li><%= link_to t('.faq'), main_app.faq_path %></li>
+				</ul>
+			</div>
+			<div class="col-sm-2">
+				<span class="title-footer-1"><%= t('.quick_links') %></span>
+				<ul>
+					<li><%= link_to t('.how_it_works'), main_app.how_it_works_path %></li>
+					<li><%= link_to t('.new'), main_app.new_project_path %></li>
+					<li><%=  link_to t('.successful'), main_app.successful_path %></li>
+					<li><%=  link_to t('.label'), main_app.labels_path %></li>
+					<li><%= link_to t('.examples'), main_app.examples_path %></li>
+          			<li><%= link_to t('.pourquoi-cagnotte'), main_app.pourquoi_path %></li>
+          			<li><%= link_to 'Notre Top 10 des cadeaux originaux', main_app.top_cadeaux_originaux_path %></li>
+          			<li><%= link_to 'Découvrez dés célébrations uniques', main_app.celebrations_uniques_path %></li>
+          			<li><%= link_to 'Nouvelles destinations pour cette fin d\'annee', main_app.nouvelles_destinations_pour_cette_fin_dannee_path %></li>
+          			<li><%= link_to 'Nouvel an', main_app.nouvel_an_path %></li>
+
+				</ul>
+			</div>
+			<div class="col-sm-2">
+				<span class="title-footer-1"><%= t('.cagnottes_en_ligne') %></span>
+				<ul>
+					<li><%= link_to t('.cadeaucommun'), main_app.cadeaucommun_path %></li>
+					<li><%= link_to t('.cagnottebabyshower'), main_app.cagnottebabyshower_path %></li>
+					<li><%=  link_to t('.compteentreamis'), main_app.compteentreamis_path %></li>
+					<li><%= link_to t('.potdedepart'), main_app.potdedepart_path %></li>
+					<li><%= link_to t('.cagnottehumanitaire'), main_app.cagnottehumanitaire_path %></li>
+					<li><%= link_to t('.cagnottemariage'), main_app.cagnottemariage_path %></li>
+					<li><%= link_to t('.noel'), main_app.cagnottenoel_path %></li>
+					<li><%= link_to t('.cagnotteannive'), main_app.cagnotteannive_path %></li>
+					
+				</ul>
+			</div>
+			<div class="col-sm-2">
+				<span class="title-footer-1"><%= t('.cagnottes_en_ligne') %></span>
+				<ul>
+					
+					<li><%= link_to t('.cagnottesoir'), main_app.cagnottesoir_path %></li>
+					<li><%= link_to t('.cagnotteetrangers'), main_app.cagnotteetrangers_path %></li>
+					<li><%= link_to t('Asie'), main_app.cagnotteasie_path %></li>
+					<li><%= link_to t('Association'), main_app.cagnotteassociation_path %></li>
+					<li><%= link_to t('.suisse'), main_app.cagnottesuisse_path %></li>
+					<li><%= link_to t('.latin_america'), main_app.cagnotteameriquelatine_path %></li>
+					<li><%= link_to t('.cagnotteafrique'), main_app.cagnotteafrique_path %></li>
+				</ul>
+			</div>
+			<div class="col-sm-2">
+				<span class="title-footer-1"><%= t('.secured-site') %></span>
+				<%= image_tag 'geotrust-footer.png', class: 'geotrust' %> 
+				<span class="title-footer-1"><%= t('.secured-payments') %></span>
+				<%= image_tag 'paiement-footer.png', class: 'paiemen' %> 
+			</div>
+		</div>
+	</div>
+
+	<div class="container-fluid" id="footer-lign-2">
+		<div class="row-fluid">
+			<div class="col-sm-1"></div>
+			<div class="col-sm-2"><%=  link_to t('.legal'), main_app.privacy_path%></div>
+			<div class="col-sm-2"><%=  link_to t('.CGU'), image_path('CGU Kwendoo Modifications dec 2021.pdf') %></div>
+			<div class="col-sm-2"><%=  link_to t('Mangopay CGU'), image_path('PSP_MANGOPAY_FR.pdf') %></div>
+			<div class="col-sm-2"><%=  link_to t('.how_does_it_cost'), main_app.price_path %></div>
+			<div class="col-sm-2"><%=  link_to t('.sitemap'), main_app.sitemap_path %></div>
+		</div>
+	</div>
+
+</div>
+
+<div id="cookieConsent">
+	<%=  t('.cookies-content') %>
+		<%=  link_to t('.CGU'), image_path('CGUKwendoo-revues.pdf') %>
+    <!-- <div id="closeCookieConsent">x</div> -->
+    <a href="#cookieConsentModal" role="button" class="openCookieConsentModal"></a><a class="cookieConsentOK">J'accepte</a> <a class="cookieConsentKO" id="cookie_google_analytics">Je refuse</a> <span class="noticeCookieConsent"></div></span>
+</div>
+
+<!-- Modal HTML -->
+<!-- <div id="cookieConsentModal" class="modal fade">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal" aria-hidden="true">&times;</button>
+                <h4 class="modal-title">Respect de votre vie privée</h4>
+            </div>
+            <div class="modal-body">
+				<span class="noticeCookieConsent"> </span>
+
+				<form class="form-horizontal">
+					<div class="form-group">
+						<div class="col-xs-12">
+							<div class="checkbox">
+								<label><input type="checkbox" id="cookie_session" checked> Cookies Session</label>
+							</div>
+						</div>
+						<div class="col-xs-12">
+							<div class="checkbox">
+								<label><input type="checkbox" id="cookie_google_analytics" checked> Cookies Google Analytics</label>
+							</div>
+						</div>
+					</div>
+				</form>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-default" data-dismiss="modal" data-accepte="no">Je refuse</button>
+                <button type="button" class="btn btn-primary" data-dismiss="modal" data-accepte="yes">J'accepte</button>
+            </div>
+        </div>
+    </div>
+</div> -->

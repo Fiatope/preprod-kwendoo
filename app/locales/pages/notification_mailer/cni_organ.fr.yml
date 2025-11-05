@@ -1,0 +1,4 @@
+fr:
+  notification_mailer:
+    cni_organ:
+      subject: Besoin de pièces pour virement

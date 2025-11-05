@@ -1,0 +1,53 @@
+- project = @notification.project
+
+p
+  | Dear #{project.user.display_name},
+
+p
+  | Thank you for your trust in #{Configuration[:company_name]}.
+
+p
+  | Your fundraising campaign "#{project.name}" is now live on www.kwendoo.com.
+  br
+  | You can now share the following link with your contributors:
+  br
+  = link_to project.name, project_url(project)
+
+p
+  | Here are some tips to help make your campaign successful:
+
+p
+  strong Clearly explain your goals
+  br
+  | Contributors need to understand the reason behind your fundraising campaign.
+
+p
+  strong Specify how the funds will be used
+  br
+  | It’s essential to explain how the collected money will be spent.
+
+p
+  strong Follow up with your contributors
+  br
+  | Sending reminders to those who haven’t contributed yet can boost your campaign. Just be mindful—some occasions (like weddings) may require more tact.
+
+p
+  strong Embed a widget on your website
+  br
+  | If your event, cause, or project has a website, you’ll find a code snippet on your campaign page to embed the widget directly on your site.
+
+p
+  strong Share on social media
+  br
+  | Use the social media buttons on your kwendoo campaign page to share your fundraiser on Facebook and Twitter. Don’t stop there—tweet or post messages with the campaign link and encourage others to share too.
+
+p
+  strong Enhance your campaign page
+  br
+  | Add a profile picture to make your page more engaging (go to your campaign page and click “Edit”). If you have a fun or emotional video, include its YouTube or Vimeo link on your campaign edit form. You’ll need to be logged in to make these changes.
+
+p
+  | Now it's your turn. Good luck!
+
+p
+  | The #{Configuration[:company_name]} team

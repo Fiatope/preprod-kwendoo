@@ -1,0 +1,75 @@
+<%= content_for :title, t('.title') %>
+<%= content_for :meta_tags do %>
+  <meta name="description" content="<%= t(".meta_description") %>" />
+<% end %>
+
+<div class="background-full text-center">
+	<div class="filter-black-title flex-container">
+		<div class="background-title flex-item">
+			<h2>Exemples de cagnottes</h2> 
+		</div>
+	</div>
+</div>
+<div class="container">
+	<!--<div class="row">
+		<h1 class="main-title">
+			<%= image_tag "presse_logo.png" %> 
+			EXEMPLES DE CAGNOTTES
+		</h1>
+	</div>-->
+</div>
+
+<div class="discover ">
+	<div class="container text-center exemple">
+		
+		<div class="purplepurple"> 
+			<div class="why-icon">
+				<%= image_tag 'present.svg'%>
+			</div>
+			<div class="discover-title-item">
+				<%= link_to "Cagnotte en ligne pour votre cadeau commun", main_app.cadeaucommun_path %>
+			</div>
+		</div>
+
+		<p></p>
+              
+         
+		
+                 <div class="greengreen"> 
+			<div class="why-icon">
+				<%= image_tag 'babyshower.png'%>
+			</div>
+			<div class="discover-title-item">
+			<li><%= link_to "Cagnotte en ligne pour une baby shower", main_app.cagnottebabyshower_path %>	
+			</div>
+		</div>
+
+		<p></p>
+                
+
+		<div class="yellowyellow"> 
+			<div class="why-icon">
+				<%= image_tag 'fam.svg'%>
+			</div>
+			<div class="discover-title-item">
+				<li><%= link_to "Cagnotte en ligne entre amis", main_app.compteentreamis_path %>
+			</div>
+		</div> 
+
+		<p></p>
+		
+
+
+
+		<div class="redred"> 
+			<div class="why-icon">
+				<%= image_tag 'up-arrow.svg'%>
+			</div>
+			<div class="discover-title-item">
+				<li><%= link_to "Cagnotte en ligne pour un pot de depart", main_app.potdedepart_path %>
+			</div>
+		</div> 
+		
+	</div>
+</div>
+</div>

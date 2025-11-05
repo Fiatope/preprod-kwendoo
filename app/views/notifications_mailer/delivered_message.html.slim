@@ -1,0 +1,13 @@
+- t('notification_mailer.sent_message.content')
+br
+br
+- t('notification_mailer.sent_message.content2') 
+|#{mail_to Configuration[:email_contact]}
+- t('notification_mailer.sent_message.content3')
+- link_to('FAQ', "#{Configuration[:base_url]}/faq")
+|.
+br
+br
+|Bien à vous,
+br
+|L'équipe #{Configuration[:company_name]}

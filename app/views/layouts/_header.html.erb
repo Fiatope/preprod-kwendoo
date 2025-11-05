@@ -1,0 +1,76 @@
+<div class="navbar-wagon">
+
+  <!-- Logo -->
+  <div class="navbar-wagon-brand">
+    <%= link_to image_tag('logo.png', alt: 'Logo Kwendoo', class: 'logo-kwendoo'), root_path %>
+  </div>
+
+  <!-- google analytics -->
+  <!-- Global site tag (gtag.js) - Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=UA-166215451-1">
+  </script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'UA-166215451-1');
+  </script>
+
+  <div class="navbar-wagon-right ">
+    <!-- Different navigation if login or not -->
+    <%= link_to t('.how_it_work'), main_app.how_it_works_path, class: 'navbar-wagon-item navbar-wagon-link hidden-xs' %>
+    <%= link_to t('.public_c'), main_app.discover_path, class: 'navbar-wagon-item navbar-wagon-link hidden-xs' %>
+    <%= link_to 'SMALLBIZZ', main_app.smallbizz_path, class: 'navbar-wagon-item navbar-wagon-link hidden-xs' %>
+    
+    <% if user_signed_in? %>
+
+      <%= link_to t('.start_cagnotte'), main_app.new_project_path, class: 'navbar-wagon-item navbar-wagon-button btn hidden-xs' %>
+
+      <div class="dropdown">
+        <div class="dropdown-toggle" data-toggle="dropdown">
+          <% unless current_user.uploaded_image.url.nil? %>
+            <%= image_tag current_user.uploaded_image.url ,id: "avatar-navbar" %>
+          <% end %>
+          <%= current_user.first_name %> <i class="fa fa-angle-down"></i>
+        </div>
+        <ul class="dropdown-menu dropdown-menu-right navbar-wagon-dropdown-menu">
+          <li><%= link_to t('.my_profile'), main_app.edit_user_path(current_user) %></li>
+          <li><% if I18n.locale == :en %> <%= link_to 'Traduire en FR', [request.path, "locale=fr"].compact.join('?') %> <% else %> <%= link_to 'English version', [request.path, "locale=en"].compact.join('?') %> <% end %>
+          <li role="separator" class="divider"></li>
+          <li><%= link_to t('Mes cagnottes'), main_app.user_projects_path(current_user) %></li>
+          <li><%= link_to t('.how_it_work'), main_app.how_it_works_path, class: 'visible-xs' %></li>
+          <li><%= link_to t('.cagnotte_publiques'), [request.path, "locale=#{I18n.locale}"].compact.join('?'), class: 'visible-xs' %> </li>
+          <li><%= link_to t('.start_cagnotte'), main_app.new_project_path, class: 'visible-xs' %></li>
+          <li role="separator" class="divider"></li>
+          <li><%= link_to t('.sign_out'), main_app.destroy_user_session_url(base_domain_with_https_url_params), method: :delete %></li>
+          <!-- <li><%#= link_to t('.blog'), main_app.blogo_root_path, class: 'navbar-wagon-item navbar-wagon-link' %></li> -->
+        </ul>
+      </div>
+
+    <% else %>
+      <%= link_to t('.start_cagnotte'), main_app.new_project_path, class: 'navbar-wagon-item navbar-wagon-button btn hidden-xs' %>
+
+      <div class="dropdown">
+        <div class="dropdown-toggle" data-toggle="dropdown">
+          <%= image_tag "anonymous-user.png", id: "avatar-navbar" %> Menu <i class="fa fa-angle-down"></i>
+        </div>
+        <ul class="dropdown-menu dropdown-menu-right navbar-wagon-dropdown-menu">
+          <li><%= link_to t('.sign-in'), main_app.new_user_session_url(base_domain_with_https_url_params), class: 'navbar-wagon-item navbar-wagon-link' %>
+          <li><%= link_to t('.sign-up'), main_app.new_user_registration_url(base_domain_with_https_url_params), class: 'navbar-wagon-item navbar-wagon-link' %>
+          <li role="separator" class="divider"></li>
+          <li><% if I18n.locale == :en %> <%= link_to 'Traduire en FR', locale: 'fr' %> <% else %> <%= link_to 'English version', locale: 'en' %> <% end %>
+          <li role="separator" class="divider"></li>
+          <li><%= link_to t('.how_it_work'), main_app.how_it_works_path %></li>
+         <!--  <li><%#= link_to t('.cagnotte_publiques'), main_app.discover_path %> -->
+          <!-- <li><%#= link_to t('.crowdfunding'), main_app.uncover_path %> -->
+          <!-- <li><%#= link_to t('.sign_out'), main_app.destroy_user_session_url(base_domain_with_https_url_params), method: :delete %></li> -->
+          <!-- <li><%#= link_to t('.blog'), main_app.blogo_root_path, class: 'navbar-wagon-item navbar-wagon-link' %></li> -->
+        </ul>
+      </div>  
+
+    <% end %>
+
+  </div>
+  
+</div>

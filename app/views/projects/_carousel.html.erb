@@ -1,0 +1,22 @@
+<div class="jumbo">
+	<div class="carousel-inner">
+		<%= image_tag 'carousel/amis.png', class: 'mySlides filter-image', title: "Les cagnottes en ligne de Kwendoo" %>
+		<%= image_tag 'amis_noel.png', class: 'mySlides filter-image2', title: "Les cagnottes en ligne de Kwendoo" %>
+		<%= image_tag 'amis_boisson.png', class: 'mySlides filter-image3', title: "Les cagnottes en ligne de Kwendoo" %>
+    <div class="carousel-text">
+      <h1 class="titre-force">
+      	Vous rassembler, pour mieux partager !
+      	<%#= t('projects.index.parts.first.titla') %>
+      </h1>
+
+      <h3>
+      	Cagnotte en ligne internationale.
+      	<%#= t('projects.index.parts.first.titlb') %>
+      </h3>
+
+      <br> 
+
+      <%= link_to t('projects.index.parts.first.create_u'), main_app.new_project_path, class: 'btn-medium-green' %>
+    </div>
+	</div>
+</div>

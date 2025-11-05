@@ -1,0 +1,14 @@
+en:
+  shared:
+    payments:
+      form:
+        title: 'Please select a payment method'
+        payment-method:
+          fees: 'Fees:'
+          balanced-creditcard:
+            title: 'Credit / Debit Card'
+          balanced-bankaccount:
+            title: 'Bank Account'
+          mangopay-creditcard:
+            title: 'Credit / Debit Card'
+            info_html: "<small><i class='fa fa-lock'></i> Your payment informations are secured by Mangopay, subsidiary of Crédit Mutuel and are not saved on Kwendoo's servers</small>"

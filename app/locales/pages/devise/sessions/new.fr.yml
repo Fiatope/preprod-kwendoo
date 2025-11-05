@@ -1,0 +1,21 @@
+fr:
+  devise:
+    sessions:
+      new:
+        no_account_html: "Pas encore inscrit sur Kwendoo? S'inscrire"
+        title: "Se connecter"
+        titles:
+          site: 'Se connecter'
+          header: 'Se connecter'
+        links:
+          register: "S'inscrire"
+          forgot_password: "Mot de passe oublié?"
+          new_user_confirmation: "COnfirmer mon compte"
+        form:
+          labels:
+            remember_me: 'Se souvenir de moi'
+          inputs:
+            submit: 'Se connecter'
+            facebook: 'Facebook'
+            xconnect: 'Se connecter avec le Mobile'
+            google: 'Google'

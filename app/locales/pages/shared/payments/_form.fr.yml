@@ -1,0 +1,14 @@
+fr:
+  shared:
+    payments:
+      form:
+        title: ' '
+        payment-method:
+          fees: 'Frais'
+          balanced-creditcard:
+            title: 'Carte de crédit / débit'
+          balanced-bankaccount:
+            title: 'Compte Banque'
+          mangopay-creditcard:
+            title: 'Carte de crédit / débit'
+            info_html: '<small><i class="fa fa-lock"></i> Vos informations de paiement sont sécurisées par Mangopay, filiale du crédit mutuel, et ne sont pas sauvegardées sur les serveurs de Kwendoo</small>'

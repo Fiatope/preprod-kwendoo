@@ -1,0 +1,72 @@
+fr:
+  projects:
+    show:
+      so_far: '&nbsp; collectés sur &nbsp; '
+      anonymous_contribution: "Contributeur anonyme"
+      anonymous: 'anonyme'
+      shares: "Partager"
+      subtitle:
+        all_or_none: "Un projet dans la catégorie %{category_name}, lancé à %{city}, par %{author}"
+        flexible: "Une cagnotte dans la catégorie <span data-tooltip class='has-tip' title='Every Dollar Counts! <br /><br />la cagnotte sera financée que l'objectif soit atteint ou non.'> /span> %{category_name} par %{author} lancé à %{city}"
+      status-bar:
+        goal: 'Objectif: %{value}'
+        total_contributions: '%{value} contributeurs'
+        contribute: 'Contribuer'
+      neighbors_behind_this: 'Ont Contribué'
+      total_contributed: 'Total collecté'
+      display_status:
+        all_or_none:
+          reached_goal: "Cette campagne a atteint son objectif et le projet sera financé le %{date}"
+          not_reached_goal: "Ce projet sera financé seulement si au moins %{goal} est promis avant le %{date}"
+          failed: "Ce projet n' a pas atteint l' objectif de %{goal} avant le %{date} et n'a pas été financé"
+          successful: "Cette campagne a réussi et le projet a été financé le %{date}"
+          waiting_funds: "En attente de confirmation des promesses de contribution pour savoir si le projet sera financé."
+          draft: "Cette campagne est en attente d'approbation et n'est pas encore ouverte aux contributions."
+        flexible:
+          reached_goal: "Cette cagnotte a atteint son objectif"
+          not_reached_goal: "Cette cagnotte n'a pas eu de contributions"
+          successful: "Cette cagnotte a atteint son objectif"
+          waiting_funds: "Cette cagnotte sera financée"
+          request_funds: "Paiement de la cagnotte demandé"
+          fraud_suspiscion: "Cette cagnotte est suspectée de fraude"
+          paid: "Cette cagnotte a été financée" 
+          draft: "Cette cagnotte n'est pas ouverte à contribution."
+      contribute: 'Contribuer'
+      pay: 'Retirer les fonds'
+      mangopay_documents_missing: "Cette cagnotte est financée, mais vous devez mettre en ligne vos documents d'identité avant de retirer les fonds."
+      cotise: 'Cotiser_ou_adhérer'
+      edit: 'Modifier la Cagnotte'
+      share:
+        title: 'Impliquez vos amis et connaissances'
+      no-neighbors: "Pas encore de contributeurs. Soyez le premier!"
+    author:
+      author:
+        about: 'A propos de %{name}'
+      ask_a_question: "Poser une question à l'initiateur"
+      in_partnership_with: 'En Partenariat avec'
+    video_embed:
+      a_project_by_html: "Un projet de %{link} sur"
+    share:
+      twitter-text: "Jettez un coup d'oeil au projet %{name} #%{hash_tag} sur @Kwendoo: %{project_url}"
+      twitter: 'Tweetez'
+      facebook: 'Partagez'
+      email: 'Email'
+      embed: 'Insérer sur votre site'
+    header:
+      subtitle:
+        all_or_none: "Un projet dans la catégorie %{category_name}, lancé à %{city}, par %{author}"
+        flexible: "Une cagnotte dans la catégorie <span data-tooltip class='has-tip' title='Every Dollar Counts! <br /><br />In this type of campaign, the project is funded whether or not the goal is reached.'> </span> %{category_name} par %{author} à %{city}"
+        so_far: '&nbsp; collectés sur &nbsp; ' 
+        reached_goal_small_separator_html: '&nbsp; / &nbsp; '
+        contribute: 'Contribuer'
+      so_far: '&nbsp; collectés sur &nbsp; '
+      contribute: 'contribuer'
+    tabs:
+        about: 'A propos'
+        updates: 'Mises à jour'
+        faqs: 'FAQs'
+        comments: 'Commentaires'
+        contributions: 'Contributeurs'
+        budget: 'Budget'
+        terms: 'Les termes'
+        reports: 'Rapports'

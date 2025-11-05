@@ -1,0 +1,4 @@
+en:
+  notification_mailer:
+    project_expired_with_funds:
+      subject: Project expired!

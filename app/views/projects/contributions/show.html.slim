@@ -1,0 +1,125 @@
+- content_for :title, t('.title')
+/! TrustBox script
+script async="" src="//widget.trustpilot.com/bootstrap/v5/tp.widget.bootstrap.min.js" type="text/javascript" 
+/! End TrustBox script
+- is_waiting_confirmation = @contribution.payment_method == 'balanced-bankaccount' && @contribution.waiting_confirmation?
+
+style[type="text/css" media="print"]
+  | 
+    body > div:not(.contribution-page), header.hero, section.share, .bankaccount > .row > *:not(.print-target) {display:none;}
+    .bankaccount > .row {margin-top: 0;}
+    .contribution-page .bankaccount {padding:0;}
+    img {width: 300px;}
+
+.contribution-page[class="#{'waiting-bankaccount' if is_waiting_confirmation}"]
+  = hero_header_tag @project do
+    .row
+      .large-10.columns.large-centered
+        - if is_waiting_confirmation
+          h3 = t('.one_more_step')
+        - else
+          h3 = t('.thank_you', project_name: @project.name)
+          = render 'shared/payments/success/status'
+
+.row
+  /! TrustBox widget - Review Collector
+  h3 = t ('Soutenez Kwendoo en donnant votre avis sur Trustpilot')
+  .trustpilot-widget data-businessunit-id="56f5ae870000ff00058aa30d" data-locale="fr-FR" data-style-height="52px" data-style-width="100%" data-template-id="56278e9abfbbba0bdcd568bc" 
+    a href="https://fr.trustpilot.com/review/www.kwendoo.com" rel="noopener" target="_blank"  Trustpilot
+/! End TrustBox widget
+
+  /! End TrustBox widget
+
+
+- if @contribution.project.featured
+  //= render 'shared/payments/success/share', i18n_scope: 'projects.contributions.show', tweet_text: t('.twitter-text', value: @contribution.display_value, name: @project.name, project_url: project_url(@project))
+  br
+
+.facebook-box
+  .facebook-like-box
+    .row
+      .col-lg-6
+        .fb-like data-action="like" data-href="https://www.facebook.com/UserKwendoo/" data-layout="standard" data-share="true" data-size="small" data-width="" 
+      .col-lg-6
+        .twitter-link   
+          = link_to image_tag('icon-twitter.png'), "https://twitter.com/intent/tweet?text=www.kwendoo.com", title: 'twitter', class: ''
+    //.fb-like data-href="#{Configuration['facebook_url']}" data-width="324" data-height="70" data-header="false" data-show-border="false" data-colorscheme="dark" data-layout="standard" data-action="like" data-show-faces="true" data-send="true"
+
+  - if is_waiting_confirmation
+    section.bankaccount
+      .row
+        .large-12.columns
+          h3 = t('.bankaccount.title')
+          ol
+            li = t('.bankaccount.steps.first')
+            li = t('.bankaccount.steps.second')
+            li = t('.bankaccount.steps.third')
+
+  - elsif @contribution.state == "confirmed"
+    section.bankaccount
+      .row(style="max-width:62.5em;padding:2.5em;border:1px solid #ddd;")
+        / a.btn.btn-success.right[href="javascript:window.print()" style="margin-top:0.75em;background-color:#31a574;"]
+          i.fa.fa-print
+          = t('.receipt.print_cta')
+        = link_to project_contribution_path(@project, @contribution, format: :pdf), class: 'btn btn-success right', target: '_blank' do
+          i.fa.fa-print
+          = t('.receipt.print_cta')
+        p = t('.receipt.info')
+        .row.print-target
+          em.right
+            = @contribution.confirmed_at.try(:strftime, "%d-%b-%Y %H:%M:%S")
+          = image_tag "kwendoo-logo.svg", width: "400px"
+        .row.print-target(style="margin-top:2em")
+          .large-6.small-6.columns
+            p = t('.receipt.address_html', brand: Configuration[:company_name])
+          .large-6.small-6.columns
+            dl
+              - if @contribution.user.display_name.present?
+                dt = t('.receipt.terms.display_name')
+                dd = @contribution.user.display_name
+              - if @contribution.user.email.present?
+                dt = t('.receipt.terms.email')
+                dd = @contribution.user.email
+              - if address = [@contribution.user.address_number, @contribution.user.address_street, @contribution.user.address_neighborhood].compact.join(" ") && address.present?
+                dt = t('.receipt.terms.address')
+                dd = address
+              - if @contribution.user.address_city.present?
+                dt = t('.receipt.terms.address_city')
+                dd = @contribution.user.address_city
+              - if @contribution.user.address_state.present?
+                dt = t('.receipt.terms.address_state')
+                dd = @contribution.user.address_state
+              - if @contribution.user.address_zip_code.present?
+                dt = t('.receipt.terms.address_zip_code')
+                dd = @contribution.user.address_zip_code
+          .large-12.columns
+            - if @contribution.payment_id
+              h3 = t('.receipt.heading') + " No. " + @contribution.payment_id
+              dl
+                dt = t('.receipt.confirmed_at_label')
+                dd = @contribution.confirmed_at.try(:strftime, "%d-%b-%Y %H:%M:%S")
+            table.table
+              thead.bg-success
+                tr
+                  th = t('.receipt.table.quantity_heading')
+                  th = t('.receipt.table.code_heading')
+                  th = t('.receipt.table.project_heading')
+                  th = t('.receipt.table.description_heading')              
+                  th = t('.receipt.table.unit_heading')
+                  th = t('.receipt.table.total_heading')
+              tbody
+                tr
+                  td 1
+                  td
+                    em = "Contribution ##{@contribution.id}"
+                  td = "#{@contribution.project.name}"
+                  td = "#{truncate((@contribution.short_note || @contribution.project.headline), length: 25)}"
+                  td.text-right = @contribution.display_value
+                tr
+                  td[colspan=4 style="background:#eee;border:none;"]
+                  td.text-right.table-active.bg-dark
+                    strong(style="font-size:120%;") = t('.receipt.table.total_caption')
+                  td.text-right
+                    strong(style="font-size:120%;") = @contribution.display_value
+
+

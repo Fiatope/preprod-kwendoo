@@ -1,0 +1,17 @@
+- @title = t('.titles.site')
+
+.background-full.text-center
+  .filter-black-title.flex-container
+	  .background-title.flex-item
+		  h2 = t('crowdfunding.page_title')
+
+.new-project-page[class="category-#{@project.category.to_s.parameterize}"]
+
+  .row
+    .col-md-offset-2.col-md-8
+      .new-project-box
+        .row
+          .large-10.small-11.columns.large-centered.small-centered
+            = simple_form_for @project, url: wizard_path, method: :put do |f|
+              = render 'step4_fields', f: f
+              = f.submit t('crowdfunding.submit'), class: 'btn btn-medium-green'

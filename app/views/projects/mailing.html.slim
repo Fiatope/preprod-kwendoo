@@ -1,0 +1,189 @@
+.container.mailing
+  .text-center.name.padding-20= @project.name
+
+  ul
+    li
+      |Contenu du mail qui demande de rallonger une cagnotte 
+      span.button= link_to "L'envoyer", url_for(tips: true), data: { confirm: 'Êtes-vous sûr(e) ?'}
+      div style="background-color: white; padding: 10px;"
+        p= "Bonjour " + @project.user.name
+        p= "Votre cagnotte " + @project.name + "se termine dans peu de temps mais continue à recevoir des contributions."
+        p
+          | Souhaitez-vous rallonger cette cménaçableménaçableagnotte de quelques jours ? 
+          br
+          | Si oui, de combien de temps aimeriez-vous qu’on la rallonge ? 
+          br
+          | Bien à vous.
+          br
+          br
+          | L'équipe Kwendoo.
+        
+    
+    li
+      |Contenu du mail qui demande d'envoyer les pièces pour une organisation
+      span.button= link_to "L'envoyer", url_for(cni_organ: true), data: { confirm: 'Êtes-vous sûr(e) ?'}
+      div style="background-color: white; padding: 10px;"
+        p= 'Bonjour ' + @project.user.name
+        p 
+          |Nous vous remercions d’avoir fait confiance à Kwendoo.
+          br
+          p = 'Pour le paiement de votre cagnotte ' + @project.name + ' nous aurons besoin des pièces suivantes :'
+          p
+            | - La preuve d’enregistrement auprès des autorités compétentes ;
+            br
+            | - Les statuts de l’association ;
+            br
+            | - Le RIB (Relevé d’Identité Bancaire) ;
+            br
+            | - Une copie de la pièce d’identité d’un représentant légal.
+            br
+            |Vous pouvez les envoyer par mail à contact@kwendoo.com ou 
+            span.label.label-warning = link_to 'en cliquant ici.', mangopay_authentications_user_path(@project.user), target: '_blank'
+            br
+            br
+            | L'équipe Kwendoo.
+
+
+    li
+      |Contenu du mail qui demande les coordonnées bancaires 
+      span.button= link_to "L'envoyer", url_for(cni: true), data: { confirm: 'Êtes-vous sûr(e) ?'}
+      div style="background-color: white; padding: 10px;"
+        p= 'Bonjour ' + @project.user.name
+        p
+          |Pour vous envoyer les fonds nous avons besoin de votre carte d'identité. Vous pouvez nous l'envoyer 
+          span.label.label-warning= link_to 'en cliquant ici.', mangopay_authentications_user_path(@project.user), target: '_blank', style: 'color: white;'
+          br
+          br
+          | L'équipe Kwendoo.
+
+    li
+      |Contenu du mail qui dit que la pièce d’identité n’est pas lisible 
+      span.button= link_to "L'envoyer", url_for(non_lisible_ID: true), data: { confirm: 'Êtes-vous sûr(e) ?'}
+      div style="background-color: white; padding: 10px;"
+        p= 'Bonjour ' + @project.user.name
+        p 
+          |Votre pièce d'identité n'est pas lisible. Nous vous prions de nous faire parvenir une pièce mieux lisible 
+          span.label.label-warning= link_to 'en cliquant ici.',  mangopay_authentications_user_path(@project.user), target: '_blank', style: 'color: white;'
+          br
+          br
+          | L'équipe Kwendoo.
+    li          
+      | Pour tout problème rencontré au moment de la validation de votre contribution. 
+      | Nous restons disponible pour vous répondre. 
+      |Contenu du mail qui dit que la cagnotte a été payée 
+      span.button= link_to "L'envoyer", url_for(pot_payed: true), data: { confirm: 'Êtes-vous sûr(e) ?'}
+      div style="background-color: white; padding: 10px;"
+        p= 'Bonjour ' + @project.user.name
+        p 
+          | Nous vous remercions d’avoir fait confiance à Kwendoo.
+          br
+          p = "Bonne nouvelle !!! Le paiement de votre cagnotte " + @project.name + ' a été effectué avec succès sur le numéro de compte fourni par vos soins.' 
+          p
+            | L'équipe Kwendoo.
+
+    li
+      |Contenu du mail d'evoi de Trustpilot
+      span.button= link_to "L'envoyer", url_for(contrib_echec: true), data: { confirm: 'Êtes-vous sûr(e) ?'}
+      div style="background-color: white; padding: 10px;"
+        p= 'Bonjour ' + @project.user.name
+        p 
+          | Afin de vous apporter la meilleure qualité de service possible, nous aimerions savoir ce que vous pensez de votre expérience sur notre plateforme.
+          br
+          | Nous vous invitons à évaluer nos services via ce lien : https://fr.trustpilot.com/evaluate/www.kwendoo.com
+          br
+          br
+          | Cela ne vous prendra que quelques secondes. Nous vous remercions pour votre temps.
+          br
+          br
+          | Belle journée !!!
+          br
+          br
+          | L'équipe Kwendoo.
+
+    li
+      |Contenu du mail qui demande de prolonger une cagnotte
+      span.button= link_to "L'envoyer", url_for(cagnot_prolong: true), data: { confirm: 'Êtes-vous sûr(e) ?'}
+      div style="background-color: white; padding: 10px;"
+        p= 'Bonjour ' + @project.user.name
+        p= "Votre cagnotte " + @project.name + "se termine dans peu de temps mais continue à recevoir des contributions."
+        p
+          | Souhaitez-vous rallonger cette cagnotte de quelques jours ? 
+          br
+          | Si oui, de combien de temps aimeriez-vous qu’on la rallonge ? 
+          br
+          | Bien à vous.
+          br
+          br
+          | L'équipe Kwendoo.
+
+
+
+    li
+      |Contenu du mail qui informe sur les cagnottes CAD
+      span.button= link_to "L'envoyer", url_for(cagnot_CAD: true), data: { confirm: 'Êtes-vous sûr(e) ?'}
+      div style="background-color: white; padding: 10px;"
+        p= 'Bonjour ' + @project.user.name
+        p
+          | Nous vous remercions d'avoir fait confiance à Kwendoo.
+          br
+          | Vous avez créé une cagnotte en CAD et nous sommes ravis.
+          br
+          | Toutefois, pour les cagnottes en CAD, nous avons une information à communiquer.
+          br 
+          | En effet, lors du transfert des fonds au Canada une fois la cagnotte terminée, nous soulevons le fait que les banques canadiennes prélèvent des frais exorbitants qui peuvent aller jusqu'à 30 CAD à la réception des fonds de l'étranger.
+          br
+          | En espérant que cette information vous sera utile, n'hésitez pas à nous recontacter au besoin.
+          br
+          br
+          | L'équipe Kwendoo.
+
+    li
+      |Contenu du mail qui demande de reprendre sa contribution à cause d'un soucis technique
+      span.button= link_to "L'envoyer", url_for(contric_echec_tech: true), data: { confirm: 'Êtes-vous sûr(e) ?'}
+      div style="background-color: white; padding: 10px;"
+        p= 'Bonjour ' + @project.user.name
+        p= "Vous avez essayé de faire une contribution à la cagnotte " + @project.name + " sans succès."
+
+        p
+          | L’échec de cette contribution est vraisemblablement dû à un problème technique chez notre prestataire, qui a impacté la validation des paiements sur notre plateforme
+          br
+          | La situation est à présent régularisée et vous pouvez à nouveau participer à votre cagnotte.
+          span.label.label-warning = link_to 'lien du projet', mangopay_authentications_user_path(@project.name), target: '_blank'
+          br
+          | Nous sommes sincèrement navrés pour ce désagrément.
+          br 
+          | N’hésitez pas à nous contacter au besoin.
+          br
+          | Belle journée!
+          br
+          br
+          | L'équipe Kwendoo.
+
+
+    li
+      |Contenu du mail de relance les anciennes cagnottes
+      span.button= link_to "L'envoyer", url_for(relance_anciennes_cagnottes: true), data: { confirm: 'Êtes-vous sûr(e) ?'}
+      div style="background-color: white; padding: 10px;"
+        p= 'Bonjour ' + @project.user.name
+        p= "Nous vous remercions une fois de plus d'avoir fait confiance à kwendoo."
+
+        p
+          | Pour le paiement de votre 
+          span.label.label-warning = link_to 'Cagnotte', project_path(@project), target: '_blank'
+          span , qui a collecté 
+          strong
+            = @project.display_pledged
+          span , nous vous invitons à remplir les informations suivantes dans la partie réservée à cet effet dans votre profil:
+          br
+          br 
+          | - Une copie de votre pièce d'identité (passeport) ;
+          br
+          | - Vos informations bancaires.
+          br
+          br 
+          | Sans retour de votre part dans les 30 jours ouvrables, les fonds seront repris par la Caisse des dépôts en application de la loi.
+          br
+          | Belle journée!
+          br
+          br
+          | L'équipe Kwendoo.

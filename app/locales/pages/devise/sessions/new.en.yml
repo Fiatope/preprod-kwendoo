@@ -1,0 +1,21 @@
+en:
+  devise:
+    sessions:
+      new:
+        title: 'Log in'
+        titles:
+          site: 'Log in'
+          header: 'Log in'
+        no_account_html: "Not with Kwendoo yet? <strong>Sign up</strong>"
+        links:
+          register: "Go join <i class='icon-et-right-circled'></i>"
+          forgot_password: "Did you forget your password?"
+          new_user_confirmation: "Confirm your email"
+        form:
+          labels:
+            remember_me: 'Remember me'
+          inputs:
+            submit: 'Log in'
+            facebook: 'Log in with Facebook'
+            xconnect: 'Log in with Mobile Number'
+            google: 'Log in with Google'

@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="x-ua-compatible" content="ie=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Carte de voeux</title>
+    <style>
+      
+      html {
+       margin: 0;
+       padding: 0;
+      }
+
+      body {
+       margin: 0;
+       padding: 0;
+      }
+
+      .logo {
+        width: 100px;
+        position: relative;
+        left: 50%;
+        top: 50px;
+        margin-left: -50px; // width/2
+      }
+
+      .page {
+        position: relative;
+        page-break-before: always;
+        margin: 0;
+        padding: 0;
+        height: 26.45cm;
+        width: 37.5cm;
+        overflow: hidden;
+        background-color: #fff9ed;
+      }
+
+      table {
+        font-size: 20px;
+        margin-top: 120px;
+        margin-left: 200px;
+        width: 900px;
+      }
+
+      .first {
+        margin-top: 50px;
+      }
+
+      .name {
+        text-align: right;
+      }
+
+      .quote {
+        padding-top: 30px;
+        padding-left: 30px;
+        padding-right: 30px;
+        padding-bottom: 15px;
+        vertical-align: bottom;
+        text-align: justify;
+        text-justify: inter-word;
+      }
+
+      h1 {
+        padding-top: 35px;
+        width: 100%;
+        text-align: center;
+      }
+
+      .page-break:not(:last-child) { display:block; clear:both; page-break-after:always; }
+    </style>
+  </head>
+
+  <body>
+    <% @project.contributions.reject { |c| c.short_note.blank? }.each_slice(4).with_index do |c, i| %>
+      <div class="page">
+        <%= wicked_pdf_image_tag 'kwendoo-logo2.png', class: 'logo' %>
+        <% if i == 0 %>
+          <h1>Carte de voeux</h1>
+        <% end %>
+        <table class="<%= "first" if i == 0 %>">
+          <tbody>
+            <tr>
+              <td class="quote"><%= c[0].try(:short_note) %></td>
+              <td class="quote"><%= c[1].try(:short_note) %></td>
+            </tr>
+            <tr>
+              <td class="name"><%= c[0].try(:user).try(:display_name) %></td>
+              <td class="name"><%= c[1].try(:user).try(:display_name) %></td>
+            </tr>
+
+            <tr>
+              <td class="quote"><%= c[2].try(:short_note) %></td>
+              <td class="quote"><%= c[3].try(:short_note) %></td>
+            </tr>
+            <tr>
+              <td class="name"><%= c[2].try(:user).try(:display_name) %></td>
+              <td class="name"><%= c[3].try(:user).try(:display_name) %></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    <% end %>
+  </body>
+</html>

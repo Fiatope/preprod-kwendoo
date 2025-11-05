@@ -1,0 +1,24 @@
+fr:
+  devise:
+    registrations:
+      new:
+        newsletter: "J'accepte de souscrire à la newsletter et que mes contacts soient utilisés à des fins commerciales et pour une  assistance utilisateur éventuelle."
+        have_account_html: "Déjà utilisateur ? Se connecter"
+        titles:
+          site: "Inscription"
+          header: "S'inscrire"
+          header_contribution: "Renseignez vos informations"
+        links:
+          login: "Se connecter"
+        form:
+          labels:
+            show_password: 'Mot de passe visible'
+            nonprofitauth: "j'atteste que j'ai le droit d'agir au nom de l'association"
+            type: "Vous êtes ?"
+          hint:
+            password_length: '*minimum 6 caractères.'
+          inputs:
+            submit: "S'inscrire sur Kwendoo"
+            submit_contribution: "Valider"
+            facebook: "S'inscire avec Facebook"
+            mdp_contribution: "Créer un Mot de passe pour plus tard"

@@ -1,0 +1,4 @@
+en:
+  notification_mailer:
+    contrib_received_project:
+      subject: New contribution to your project!

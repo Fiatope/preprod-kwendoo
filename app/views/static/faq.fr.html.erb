@@ -1,0 +1,235 @@
+<%= content_for :title, t('.title') %>
+<%= content_for :meta_tags do %>
+  <meta name="description" content="<%= t(".meta_description") %>" />
+<% end %>
+
+<div class="background-full flex-container text-center">
+	<div class="filter-black-title flex-container">
+		<div class="background-title flex-item">
+			<h1 class="banner-text-color">FAQ/Aide</h1>
+		</div>
+	</div>
+</div>
+
+<div class="white">
+	<div class="container faq">
+		<div class="info text-center">
+			Voici quelques réponses aux questions que nous recevons le plus souvent. Cette page est régulièrement mise à jour. Si vous n’y trouvez pas réponse à votre question, contactez nous sur 
+			<a href='http://twitter.com/Kwendoo'> Twitter </a>
+			ou par  
+			<a href='mailto:contact@kwendoo.com'> email </a> 
+		</div>
+		<div class="info-large">
+			<h3 class="text-center">Questions relatives aux cagnottes</h3>
+			<ul style="list-style-type: none;"> 
+				<li>
+					<h4 class="question" id="question1">Qui peut utiliser notre cagnotte en ligne? <i id="1" class="fa fa-caret-down" aria-hidden="true"></i></h4>
+					<div class="answer" id="answer1">
+						<p>La création et la gestion de votre cagnotte est gratuite et ouverte à chacun.</p>
+						<p>Vous devez juste vous assurer que la devise dans laquelle vous souhaitez faire votre collecte est supportée : l'Euro, le Dollar US et le Dollar CA.</p>
+					</div>
+				</li>
+				<li>
+					<h4 class="question" id="question2"> Quels types de cagnotte trouve-t-on sur Kwendoo? <i id="1" class="fa fa-caret-down" aria-hidden="true"></i></h4>
+					<div class="answer" id="answer2">
+						<p>- Des tontines entre membres d'une même communauté.</p>
+						<p>- Des collectes pour projets associatifs.</p>
+						<p>- Des cagnottes d'anniversaire, de mariage.</p>
+						<p>- Des collectes pour diverses autres occasions ou objectifs.</p>
+					</div>
+				</li>
+				<li>
+					<h4 class="question" id="question3">Comment contribuer à une cagnotte? <i id="2" class="fa fa-caret-down" aria-hidden="true"></i></h4>
+					<div class="answer" id="answer3">
+						<p> Il faut être inscrit à Kwendoo pour pouvoir contribuer. </p>
+						<ol>
+							<li>Rendez vous sur le lien envoyé par le créateur de la cagnotte et cliquez sur "contribuer".</li>
+							<li>Choisissez le montant de votre contribution.  </li>
+							<li>Terminez la procédure en rentrant vos informations de carte bleue sur une page sécurisée par notre partenaire Mangopay. Ces informations sont chiffrées et gérées en toute sécurité par notre partenaire qui reçoit votre contribution et la cantonne sur un compte dédié.
+							</li>
+						</ol>
+					</div>
+				</li>
+
+				<li>
+					<h4 class="question" id="question23">Comment contribuer par virement bancaire ? <i id="2" class="fa fa-caret-down" aria-hidden="true"></i></h4>
+					<div class="answer" id="answer23">
+						<p> Pour contribuer par virement bancaire, faites nous un e-mail à contact@kwendoo.com  ou un message whatsap au +33 7 84 37 35 84 avec l’objet contribution par virement bancaire et le contenu je souhaite faire un virement bancaire à la cagnotte…(préciser le nom du projet) à hauteur de…(préciser le montant de votre contribution).</p>
+						<p> Vous recevrez les coordonnées du compte à créditer ainsi qu’une référence bancaire que vous seul pourrez utiliser. </p>
+					</div>
+				</li>
+
+				<li>
+					<h4 class="question" id="question4">Est-il possible de contribuer de façon anonyme? <i id="2" class="fa fa-caret-down" aria-hidden="true"></i></h4>
+					<div class="answer" id="answer4">
+						<p> Il est possible d'effectuer une contribution anonyme et/ou de masquer le montant de votre contribution. Pour cela, cochez les cases correspondantes sur la page de contribution.</p>
+						<p> En revanche l'initiateur de la cagnotte aura lui les informations sur votre identité, et votre contribution, de même que notre plateforme et cela pour des raisons de sécurité et de conformité.</p>
+					</div>
+				</li>
+				<li>
+					<h4 class="question" id="question5">Comment initier une cagnotte ? <i id="2" class="fa fa-caret-down" aria-hidden="true"></i></h4>
+					<div class="answer" id="answer5">
+						<p>Vous avez un évènement, une cause, un projet pour lequel vous souhaitez impliquer une communauté d'amis, la famille, les collègues ou votre association. Deux clics suffisent pour démarrer votre cagnotte. Celle-ci sera validée instantanément.</p>
+						<p>Il vous suffit de remplir le formulaire de création de cagnotte en ligne sécurisée et soumettre votre demande.</p>
+						<p>La cagnotte reste privée par défaut. Lorsque celle-ci est validée par Kwendoo, vous pouvez envoyer le lien à votre communauté. Seule elle a connaissance de l'existence de votre cagnotte. Vous pouvez toujours nous demander de rendre votre cagnotte publique. Il sera alors possible de la trouver sur la page cagnottes publiques.</p>
+					</div>
+				</li>
+				<li>
+					<h4 class="question" id="question6">Comment les contributeurs peuvent-ils accéder à la cagnotte ? <i id="2" class="fa fa-caret-down" aria-hidden="true"></i></h4>
+					<div class="answer" id="answer6">
+						<p>L’URL permettant d’accéder et de contribuer à la cagnotte peut être partagée par mail ou via les réseaux sociaux</p>
+						<p>
+							Si la cagnotte est attachée à un évènement qui a un site ou un blog, L'initiateur peut également insérer un widget de la cagnotte sur un site ou  blog grâce au code HTML fourni sur la page d'administration de la cagnotte.						</p>
+					</div>
+				</li>
+				<li>
+					<h4 class="question" id="question7">Comment présenter sa cagnotte ? <i id="2" class="fa fa-caret-down" aria-hidden="true"></i></h4>
+					<div class="answer" id="answer7">
+						<p>
+							Au moment de la soumission de la cagnotte, un certain nombre d'informations (catégorie de la cagnotte, titre, montant visé si applicable, durée de la collecte, description de l'objectif de la collecte...).
+						</p>
+						<p>
+							Une fois la cagnotte validée, vous pouvez continuer d'en enrichir la description.
+						</p>
+					</div>
+				</li>
+				<li>
+					<h4 class="question" id="question8">Quelles cagnottes ne sont pas éligibles ? <i id="2" class="fa fa-caret-down" aria-hidden="true"></i></h4>
+					<div class="answer" id="answer8">
+						<p>Les cagnottes dont les propos ou la finalité ont un caractère raciste, violent, injurieux, diffamatoire, révisionniste, faisant l'apologie des crimes de guerre, du terrorisme, de la pédophilie, appelant au meurtre ou incitant au suicide, incitant à la discrimination ou à la haine.</p>
+					</div>
+				</li>
+				<li>
+					<h4 class="question" id="question9">Comment informer votre réseau? <i id="2" class="fa fa-caret-down" aria-hidden="true"></i></h4>
+					<div class="answer" id="answer9">
+						<p>Envoyez un mail aux personnes que vous ciblez et relancez-les périodiquement</p>
+						<p>Tout au long de votre collecte, enrichissez votre communication et restez en contact avec vos contributeurs. </p>
+					</div>
+				</li>
+				<li>
+					<h4 class="question" id="question10">Est-il possible de changer les informations de la cagnotte? <i id="2" class="fa fa-caret-down" aria-hidden="true"></i></h4>
+					<div class="answer" id="answer10">
+						<p>Il est possible à tout moment de modifier les informations de sa cagnotte (le titre, le montant cible, la date de fin et les options)</p>
+					</div>
+				</li>
+				<li>
+					<h4 class="question" id="question11">Est-il possible d'annuler une cagnotte ? <i id="2" class="fa fa-caret-down" aria-hidden="true"></i></h4>
+					<p class="answer" id="answer11">
+					Oui, il est possible d'annuler sa cagnotte. Deux options :  </p>
+                                        <ul>
+                                                        <li>
+															les fonds qui ont été collectés jusqu'à la demande d’annulation sont retirés
+                                                        </li>
+                                                        <li>
+															les fonds qui ont été collectés sont remboursés. Les personnes qui ont contribué reçoivent un mail les notifiant de cette annulation. Ces personnes sont automatiquement remboursées.
+                                                        </li>    
+                                        </ul>
+			
+				</li>
+				<li>
+					<h4 class="question" id="question12">Comment recevoir les fonds ? <i id="2" class="fa fa-caret-down" aria-hidden="true"></i></h4>
+					<div class="answer" id="answer12">
+						<p>Vous pourrez retirer les fonds à tout moment. C'est vous qui décidez. Pour cela, en tant que créateur de la cagnotte, vous faites une demande de retrait depuis la page de gestion de votre cagnotte.</p>  
+						<p>Pour collecter les fonds, Vous devrez avoir au préalable fourni: </p>
+						<ul>
+							<li>
+								Pour les personnes physiques le scan de votre pièce d'identité et vos coordonnées bancaires
+							</li>
+							<li>
+								Pour les associations, le scan de la déclaration en préfecture ou par les autorités administratives, les statuts mentionnant l'identité des dirigeants, la pièce d'identité d'un de ces dirigeants et les références bancaires du compte de l'association
+							</li>
+						</ul>
+						<p>Les fonds vous parviendront dans un délai de 72h pour les cagnottes payées en Zone Euro et de 4 jours ouvrables pour les cagnottes en Dollar US ou CAD.</p>
+						<p>
+							Le compte bancaire destinataire des fonds collectés doit être domicilié dans un des pays mentionnés dans la section suivante.
+						</p>
+					</div>
+				</li>
+                                <li> 
+                                        <h4 class="question" id="question13">Dans quels pays peuvent être versés les fonds ? <i id="2" class="fa fa-caret-down" aria-hidden="true"></i></h4>
+                                        <div class="answer" id="answer13">
+                                                <p> Ci-dessous la liste des pays dans lesquels les fonds d'une cagnotte peuvent vous être virés. Des frais inter-bancaires sont à prévoir. Cette liste est revue à jour régulièremet. Rappelez-vous en revanche que les cagnottes sont possibles dans 5 monnaies: l'Euro, le Dollar US et le Dollar CA, la Livre Sterling et le Franc Suisse. Enfin vous devez donc posséder un compte bancaire dans le pays cible </p> 
+                                                
+                                                <p> <b> Europe </b> </p> 
+                                                <p> Autriche, Belgique, France, Allemagne, Irlande, Italie, Luxembourg, Monaco, Pays-Bas, Portugal, Espagne, Suède, Swisse, Royaume-Uni <p>
+                                                <p> <b> Afrique </b> </p>
+                                                <p> Benin, Burkina Faso, Cameroun, Congo (République du COngo), Kenya, Madagascar, Maroc, Rwanda, Senegal, Afrique du Sud, Tanzania, Togo, Tunisie </p>
+                                                <p> <b> Amérique </b> </p> 
+                                                <p> Brésil, Canada, Chili, Costa Rica, Etats-Unis, Honduras, Mexique, Perou, Porto Rico </p>
+                                                <p> <b> Asie </b> </p>  
+                                                <p> Chine, Hong Kong, Inde, Japon, Malaysie, Philippines, Singapore, Corée du Sud, Thailand, Vietnam </p>
+                                                <p> <b> Oceania </b> </p> 
+                                                <p> Australie, Nouvelle Zélande </p>
+                                                <p> <b> Moyen Orient </b> </p> 
+                                                <p> Armenia, Israel, Jordan, Occupied Palestinian Territory, Qatar </p>
+                     
+                                        </div>
+                                </li>   
+				<li>
+					<h4 class="question" id="question14">Ma cagnotte est-elle visible sur le site kwendoo.com ? <i id="2" class="fa fa-caret-down" aria-hidden="true"></i></h4>
+					<div class="answer" id="answer14">
+						<p>Par défaut, vote cagnotte ne sera visible que par les personnes qui en posséderont le lien d'accès. Il s'agit des personnes que vous avez personnellement invité à contribuer. Vous avez aussi la possibilité de rendre votre cagnotte publique. Elle apparaîtra alors sur la page des cagnottes publiques et dans les résultats des moteurs de recherche.</p>
+					</div>
+				</li>
+				<li>
+					<h4 class="question" id="question15">Est-ce qu'il est possible que le lien sur ma cagnotte soit retrouvé sur Google? <i id="2" class="fa fa-caret-down" aria-hidden="true"></i></h4>
+					<div class="answer" id="answer15">
+						<p>Par défaut, nous n'autorisons pas que Google référence votre cagnotte. Le référencement est activé pour les cagnottes publiques</p>
+					</div>
+				</li>
+			</ul>
+
+			<h3 class="text-center"> Questions relatives à votre compte</h3>
+			<ul style="list-style-type: none;">
+				<li>
+					<h4 class="question" id="question16">Accéder à votre profil <i id="2" class="fa fa-caret-down" aria-hidden="true"></i></h4>
+					<div class="answer" id="answer16">
+						<p>Veuillez suivre ce lien https://kwendoo.com/users/nom-utilisateur/edit.
+						</p>
+					</div>
+				</li>
+				<li>
+					<h4 class="question" id="question17">J'ai perdu mon mot de passe, comment faire ? <i id="2" class="fa fa-caret-down" aria-hidden="true"></i></h4>
+					<div class="answer" id="answer17">
+						<p>Il suffit de se rendre <a href="https://www.kwendoo.com/password/new">ici</a> et de suivre les instructions.</p>
+					</div>
+				</li>
+				<li>
+					<h4 class="question" id="question18">Comment désactiver mon compte ? <i id="2" class="fa fa-caret-down" aria-hidden="true"></i></h4>
+					<div class="answer" id="answer18">	
+						<p>Envoyez un mail à contact@kwendoo.com avec l'objet "désactiver mon compte".</p>
+					</div>				
+				</li>
+			</ul>
+
+			<h3 class="text-center">Questions financières</h3>
+			<ul style="list-style-type: none;">
+				<li>
+					<h4 class="question" id="question19">Que représentent les frais de transaction ? <i id="2" class="fa fa-caret-down" aria-hidden="true"></i></h4>
+					<div class="answer" id="answer19">	
+						<p>Kwendoo gère votre cagnotte et collabore pour cela avec un intermédiaire de paiement qui reçoit et stocke votre contribution en toute sécurité et en agrément avec la Banque de France.  </p>
+						<p>Kwendoo prélève donc une commission liée au service délivré.</p>
+						<p>Kwendoo prélève une commission de 3,9% pour les cagnottes en Euro et de 4,5% pour les cagnottes en Dollar US ou CA. Voir la page <a href="https://www.kwendoo.com/price"> tarifs </a>pour plus de précisions </p>
+					</div>
+				</li>
+				<li>
+					<h4 class="question" id="question20">Qui paye les frais de transaction ? <i id="2" class="fa fa-caret-down" aria-hidden="true"></i></h4>
+					<div class="answer" id="answer20">	
+						<p>le contributeur à la cagnotte ne paye pas de frais de transaction. A la fin de la collecte et avant de verser le montant au porteur de la cagnotte, les frais sont prélevés sur le montant total collecté.</p>
+					</div>
+				</li>
+				<li>
+					<h4 class="question" id="question21">Comment je m’assure que l’initiateur du projet utilisera les fonds comme annoncé ? <i id="2" class="fa fa-caret-down" aria-hidden="true"></i></h4>
+					<div class="answer" id="answer21">
+						<p>Kwendoo ne sert que d’intermédiaire entre les porteurs de cagnotte et leurs contributeurs. Il revient donc au contributeur de juger de l'authenticité de la cagnotte qu’il/elle souhaite soutenir. </p>	
+					</div>
+				</li>
+				<li>
+					<h4 class="question" id="question22">Déclaration des sommes collectées et TVA <i id="2" class="fa fa-caret-down" aria-hidden="true"></i></h4>
+					<div class="answer" id="answer22">	
+					<p>La commission appliquée sur les sommes collectées comprend la TVA</p>
+					</div>
+				</li>
+			</ul>
+	</div>
+</div>

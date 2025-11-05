@@ -1,0 +1,11 @@
+fr:
+  facebook_locale: 'fr_FR'
+  site:
+    title: "Cagnotte en ligne gratuite et internationale"
+    meta_title:  "%{title} · %{company_name}"
+    description: "Collecter des fonds de partout dans le Monde et financer tous vos projets grâce à la cagnotte en ligne internationale"
+    keywords: "Cagnotte, International, Collecte, Cadeau, Cotisation, Humanitaire, Financement participatif, Tontine, Diaspora, Mariage, Associatif, Cagnotte mariage, Cagnotte naissance, Cagnotte baptême, Cagnotte anniversaire, Cagnotte en ligne, Cagnotte en ligne gratuite, Cagnotte en ligne internationale, Cagnotte pot de départ, Cagnotte association, Cadeau commun, Cagnotte EVJF, Cagnotte EVG, Cagnotte obsèques, Cagnotte environnement, Cagnotte entraide, Cagnotte en ligne sécurisé, Cagnotte santé"
+    email:
+      contact: 'contact@kwendoo.com'
+    ograph:
+      description: "La solution pour des collectes de fonds internationales."

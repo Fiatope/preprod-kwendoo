@@ -1,0 +1,4 @@
+fr:
+  notification_mailer:
+    cagnot_prolong:
+      subject: Rallonger la durée de votre cagnotte

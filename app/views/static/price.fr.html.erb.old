@@ -1,0 +1,32 @@
+<%= content_for :title, t('.title') %>
+<%= content_for :meta_tags do %>
+  <meta name="description" content="<%= t(".meta_description") %>" />
+<% end %>
+
+<div class="background-full text-center">
+	<div class="filter-black-title flex-container">
+		<div class="background-title flex-item">
+			<h1>Tarifs </h1>
+		</div>
+	</div>
+</div>
+
+<div class="white">
+	<div class="container values">
+		<div class="info text-center cost">
+			<p> La création d'une cagnotte est <strong>gratuite</strong>.</p>
+			<p> Nous appliquons des frais de <span>3,9%</span> pour des cagnottes dont le montant ne dépasse pas 3000 Euros.</p>
+      <p> Pour des cagnottes au dessus de 3000 Euros, les frais sont de 3,4%.</p>
+                        <p> Les frais sont de 4,5% pour des cagnottes en Dollars US et Dollars CAD </p> 
+                        <p> Pour des cagnottes accompagnées par Kwendoo,  nous retenons une commission de 5%.
+			<p> La commission couvre les frais liés à la réception des paiements des contributeurs et au cantonnement sécurisé des fonds de la cagnotte.</p>
+			<p> La part de commission qui revient à Kwendoo est entièrement reversée au fonctionnement de l'Association <a href="https://www.fiatope.com">Fiatope</a>. </p>
+			<h3>Un exemple</h3>
+			<p> La cagnotte "construction d'un centre de santé à Bokin, Burkina" initiée par une association de solidarité internationale en France a récolté <strong>3000€</strong>. Elle a été financée par 44 contributeurs. </p>
+			<p> Le porteur de projet (l'association) disposera de (100%-3,4%)x3000€ = <strong>2898€</strong></p>
+		</div>
+	</div>
+</div>
+
+
+

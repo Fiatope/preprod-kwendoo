@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <title>Reçu fiscal</title>
+    <style>
+      body {
+        margin: 50px;
+      }
+
+      .center {
+        text-align: center;
+      }
+
+      h1 {
+        color: gray;
+        text-transform: uppercase;
+        margin: 0;
+        font-size: 18px;
+      }
+
+      h2 {
+        margin: 0;
+        font-size: 16px;
+      }
+
+      .logo {
+        margin-top: 50px;
+        margin-bottom: 20px;
+        height : 200px;
+        width : 150px;
+      }
+
+      .subject {
+        margin-bottom: 50px;
+      }
+
+      .signature {
+        float: right;
+        padding: 25px 150px 45px 25px;
+      }
+
+      .signature p b {
+        display: inline;
+      }
+
+      .footer {
+        clear: both;
+        font-size: 13px;
+      }
+
+      .address {
+        white-space: pre-line;
+      }
+
+      p b {
+        margin-bottom: 10px;
+        display: inline-block;
+      }
+    </style>
+  </head>
+  <body>
+  
+    <h1 class="center">Recu fiscal pour don</h1>
+    <h2 class="center">(Article 200 du code Général des Impôts)</h2>
+
+    <center> <%= wicked_pdf_image_tag 'https://kwendoo.s3.amazonaws.com/assets/Logo-Kwendoo-Small-e3b314a09ea9d8de7340403428f5a785.png', class: 'logo' %> </center>
+
+    <p>
+    <b><%= @contribution.project.user.name %></b><br>
+      <span class="address"><%= @contribution.project.user.formatted_address %></span>
+    </p>
+
+    <p>
+      Oeuvre ou organisme d'interet général<br/>
+      Humanitaire - Cartitaive
+    </p>
+
+    <p class="subject"><b>Objet:</b> <%= @contribution.project.name %></p>
+
+    <p class="center">N° d'ordre de reçu: -KWENDOO-<%= @contribution.id.to_s.rjust(5, '0') %>-</p>
+
+    <p>
+      <b>Donateur:</b><br/>
+      Numéro de donateur: <%= @contribution.user.id.to_s.rjust(5, '0') %><br/>
+      <%= @contribution.user.name %><br/>
+      <span class="address"><%= @contribution.user.formatted_address %></span>
+    </p>
+
+    <p>
+      <b>Bénéficiaire:</b><br/>
+      <%= @contribution.project.user.name %> reconaît avoir reçu, au titre des versements ouvrant droit à une réduction d'impôt, la somme de: *** <%= @contribution.value %> euros ***
+    </p>
+
+    <table>
+      <tbody>
+        <tr>
+          <td>Date du don:</td><td><%= @contribution.created_at.to_s(:medium) %></td>
+        </tr>
+        <tr>
+          <td>Forme du don:</td><td>Manuel</td>
+        </tr>
+        <tr>
+          <td>Nature du don:</td><td>Numéraire</td>
+        </tr>
+        <tr>
+          <td>Mode de versement:</td><td>Carte bancaire</td>
+        </tr>
+      </tbody>
+    </table>
+    </p>
+
+    <p>
+      <em>Le bénéficiaire certife sur l'honneur que les dons et versements qu'il reçoit ouvrent droit a la réduction d'impôt prévue à l'article 200 du code gneeral des impots</em><br/>
+      <em>Particulier: Vous pouvez réduire 66% de votre don dans la limite de 20% de votre revenu imposable</em>
+    <p>
+
+    <div class="signature">
+      <p>Paris, le <%= Time.now.to_s(:medium) %></p>
+      <p>
+      <b>Eric Njedjou Ntonfo</b><br/>
+      Président Fiatope
+      </p>
+    </div>
+
+    <p class="footer">
+      <em>Conformément à la loi informatique et libértés du 6 janvier 1978, vous disposez d'un droit d'accès, de modifications et de rectifications des données vous concernant. Ces informations sont rservées à l'usage exclustif de Fiatope.</em>
+    </p>
+  </body>
+</html>

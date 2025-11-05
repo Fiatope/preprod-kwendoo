@@ -1,0 +1,26 @@
+= link_to "Mail", new_invitation_path, class: "button btn-block btn-medium-brown with-icon email"
+  /= form_for @invitation do |f|
+
+
+     /= f.label :Nom 
+     /= f.hidden_field :name 
+
+     /= f.label :email 
+     /= f.hidden_field :email
+
+     /= f.label :lien
+     /= f.hidden_field :link   
+
+     /=f.label :objet
+     /= f.hidden_field :subject
+
+     /= f.label :message   
+     /= f.hidden_field :message 
+
+     /= f.hidden_field :type, value: "invitation to contribute"
+
+     /= f.submit "Mail", class: "button btn-block btn-medium-brown with-icon twitter"
+     /= link_to 'Mail', "", class: "button btn-block btn-medium-brown with-icon twitter", :onclick => "$('#form_id').submit()"
+
+     /= redirect_to 'http://rubyonrails.org' 
+     

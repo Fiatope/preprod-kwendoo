@@ -1,0 +1,63 @@
+- content_for :title, @project.name
+
+= render partial: 'layouts/disqus_count'
+
+= render 'projects/meta_tags'
+
+
+
+.project-page
+
+  = render 'projects/shortheader'
+
+  = render 'projects/status_bar'
+
+
+
+  .row.page-main-content
+
+    section.large-9.medium-8.columns.main
+
+      = render 'projects/draft_warning' if @project.draft?
+
+      = render 'projects/rejected_warning' if @project.rejected?
+
+
+
+    .large-8.medium-4.columns
+
+     h5
+      - if @project.is_finalized? && !@project.funds_can_be_withdrawn?
+
+        |Pour pouvoir continuer, veuillez renseigner vos Informations Bancaires
+
+        = link_to t('.iban'), payments_user_path(current_user, project: @project.permalink)
+
+        |  et téléchargez vos pièces d'identité
+
+        = link_to t('.cni'), mangopay_authentications_user_path(current_user, project: @project.permalink)
+
+
+    aside.large-3.medium-4.columns.sidebar
+
+      .call-to-action
+
+        - if @project.online? && !@project.expired?
+
+          = render 'projects/noscript'
+
+
+          /- if current_user && (current_user.organization? || current_user.channel? || current_user.admin?)
+
+          /  = link_to t('.create_match'), new_project_match_url(@project), class: "button with-icon create-match hide-for-small"
+
+        - else
+
+          .alert-box.secondary.status-description
+
+            = display_status(@project)
+
+        - if @project.funds_can_be_withdrawn? && @project.can_push_to_request_funds?
+          button= link_to t('.submit'), request_funds_by_user_project_path(@project), method: :post, style: 'color: white;'
+
+        = render 'projects/author' if browser.device.mobile?

@@ -1,0 +1,33 @@
+- project = @notification.project
+- if @notification.contribution.present?
+  - resource = @notification.contribution
+- else
+  - resource = @notification.match
+
+|Dear #{resource.user.display_name},
+br
+br
+|You tried to contribute to #{link_to(resource.project.name, project_url(resource.project))}. 
+br
+br
+|The payment was unsuccessful because of the folowing error:
+br
+|<strong> Your contribution exceeds the authorized limit </strong> 
+br
+|Please upload the necessary documents in your personal space in order to lift this limit.
+br
+br
+|Your credit card will not be charged.
+br
+br
+|We are sorry for this disagreement and wish you will be able to carry out a new contribution shortly.
+br
+br
+|If you have any questions, please review our #{link_to('FAQ',"#{Configuration[:base_url]}/faq")} or send an email to #{mail_to Configuration[:email_contact]}.
+br
+br
+|Thank you,
+br
+|The #{Configuration[:company_name]} Team
+br
+br

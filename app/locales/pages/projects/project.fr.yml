@@ -1,0 +1,11 @@
+fr:
+  projects:
+    project:
+      get_involved: 'Impliquez-vous!'
+      completed: 'Terminé'
+      viewpro: 'Voir la Cagnotte'
+      soon: 'Bientôt'
+      share:
+        twitter-text: "Jettez un coup d'oeil au projet %{name} #%{hash_tag} que je soutiens sur @Kwendoo"
+        twitter: 'Tweetez'
+        facebook: 'Partagez'

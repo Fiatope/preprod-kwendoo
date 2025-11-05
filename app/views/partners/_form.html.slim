@@ -1,0 +1,23 @@
+= simple_form_for @partner do |f|
+  .row
+    = f.input :name, required: true
+    = f.input :headline, required: true, as: :string
+    = f.input :permalink, required: true, as: :string
+    = f.input :about, required: true
+    = f.input :goal, required: true
+    = f.input :email
+    = f.label 'Affichage du logo de Kwendoo'
+    = f.check_box :logo_kwendoo
+    = f.input :primary_theme_color, label: 'Couleur du thème (Hex code)'
+  .image-uploader
+    = f.input :uploaded_image, as: :file
+    - if @partner.uploaded_image.present?
+      .image-preview
+        = image_tag(@partner.uploaded_image.url, size: '220')
+  .image-uploader
+    = f.input :hero_image, as: :file
+    - if @partner.hero_image.present?
+      .image-preview
+        = image_tag(@partner.hero_image.url, size: '220')
+  = f.submit 'Sauvegarder', class: 'button'
+  .row[style='margin-bottom: 120px;']

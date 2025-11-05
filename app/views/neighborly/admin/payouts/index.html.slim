@@ -1,0 +1,76 @@
+- content_for :title, t('.title')
+.admin
+  .row
+    = render 'neighborly/admin/layouts/menu'
+    section.content.large-12.columns
+      .filters
+        = form_tag main_app.admin_payouts_path, method: :get, class: 'form-horizontal' do |f|
+          .row
+            .large-3.columns
+              = label_tag :by_user_id, t('.user_id')
+              = text_field_tag :by_user_id, params[:by_user_id], class: 'input-small'
+            .large-3.columns
+              = label_tag :between_values, t('.between_values')
+              = text_field_tag 'between_values[start_at]', (params[:between_values][:start_at] if params[:between_values].present?), class: 'input-small'
+              | &nbsp;
+              | &nbsp;
+              = text_field_tag 'between_values[ends_at]', (params[:between_values][:ends_at] if params[:between_values].present?), class: 'input-small'
+            .large-3.columns
+              = label_tag :with_state, t('.by_state')
+              = select_tag :with_state, options_for_select(Contribution.state_names, params[:with_state]), include_blank: true
+            .large-3.columns
+              = label_tag :by_key, t('.key')
+              = text_field_tag :by_key, params[:by_key]
+            .large-6.columns
+              = label_tag :project_name_contains, t('.project')
+              = text_field_tag :project_name_contains, params[:project_name_contains]
+            .large-6.columns
+              = label_tag :user_name_contains, t('.user')
+              = text_field_tag :user_name_contains, params[:user_name_contains], class: 'input-medium'
+            .large-6.columns
+              = label_tag :user_email_contains, t('.user_email')
+              = text_field_tag :user_email_contains, params[:user_email_contains], class: 'input-medium'
+            .large-6.columns.text-left
+              = check_box_tag :credits, :true, params[:credits]
+              = label_tag :credits, t('.credits')
+            .large-6.columns.text-right
+              = submit_tag t('.submit'), class: 'button'
+
+      .row
+        .large-6.columns.text-left
+          = paginate @payouts
+        .large-6.columns.text-right
+          = pluralize_without_number collection.count, t('words.found_singular'), t('words.found_plural')
+          | &nbsp;
+          strong= collection.count
+          | &nbsp;
+          = pluralize_without_number(collection.count, t('words.payout_singular'), t('words.payout_plural')).downcase
+      - if @payouts.empty?
+        = t('.no_payouts')
+      - else
+        table
+          thead
+            tr
+              th= t('.id')
+              th= t('.project')
+              th= t('.user')
+              th= t('.value')
+              th= t('.status')
+              th= t('.result_message')
+              th= t('.key')
+          tbody
+            - @payouts.includes(:project).each do |payout|
+              tr id=payout.id
+                td.key= payout.id
+                td title=payout.project.name
+                  = link_to main_app.project_path(payout.project) do
+                    = image_tag payout.project.display_image, size: '100x100'
+                td title=payout.project.user.display_name
+                  = link_to main_app.user_path(payout.project.user) do
+                    = payout.project.user.display_image_html width: 50, height: 50
+                td.key= payout.value
+                td.key= payout.status
+                td.key= payout.result_message
+                td.key= payout.mangopay_id
+      /= paginate @payouts
+

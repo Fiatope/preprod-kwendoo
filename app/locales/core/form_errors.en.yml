@@ -1,0 +1,10 @@
+en:
+  activerecord:
+    errors:
+      models:
+        project:
+          attributes: 
+            permalink:
+              invalid: This permalink is invalid. Please try another one
+            name:
+              cant_be_numerical: The project name cannot be a number

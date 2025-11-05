@@ -1,0 +1,23 @@
+fr:
+  discover:
+    index:
+      title: 'Participez aux cagnottes publiques'
+      meta_description: 'Retrouvez toutes les cagnottes en ligne publiques de notre communauté et aidez les projets qui vous intéressent.'
+      subtitle: ''
+      localisation: 'Les projets sur la carte'
+      empty: 'pas de projet correspondant à votre recherche.'
+      tags: 'Tags populaires:'
+      near: 'Localisation'
+      category: 'Catégorie'
+      state: 'Etat'
+      filter: 'Statut'
+      showing_results_for: 'Résultats pour: '
+      states:
+        active: 'Actif'
+        recommended: 'Recommendé'
+        expiring: 'Presque fini'
+        recent: 'Récent'
+        successful: 'Réussi'
+        soon: 'Bientôt'
+      localization: 'localisation des projets'
+      channels: 'Nous y étions'

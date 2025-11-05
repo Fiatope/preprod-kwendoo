@@ -1,0 +1,19 @@
+<%= content_for :title, t('.title') %>
+<%= content_for :meta_tags do %>
+  <meta name="description" content="<%= t(".meta_description") %>" />
+<% end %>
+	<div class="background-full flex-container text-center">
+		<div class="background-title flex-item">
+			<h2>Nous contactez</h2>
+		</div>
+	</div>
+
+	<div class="container">
+		<div class="info text-center">
+		        Utilisez ce formulaire pour envoyer un mail aux personnes que vous souhaitez inviter à participer à la cagnotte.
+                        Nous vous laissons choisir le contenu de votre email. Assurez vous que vous y incluez le lien de votre cagnotte (ci-dessous).
+                        Seuls les personnes à qui vous envoyez le lien ont accès à votre page de cagnotte.
+
+		</div>
+		<%= render 'form' %>
+	</div>

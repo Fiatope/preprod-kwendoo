@@ -1,0 +1,8 @@
+.row
+  .large-8.columns.large-centered
+    .status
+      .progress.round
+        span.meter[style="width: #{@project.display_progress}%"]
+      .pledged.text-center
+        - if !@project.recommended
+          = "#{@project.display_pledged} / #{@project.display_goal}"

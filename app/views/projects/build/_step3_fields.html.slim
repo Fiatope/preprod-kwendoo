@@ -1,0 +1,10 @@
+= f.input :how_many_contributors, as: :numeric, label: t('crowdfunding.how_many_contributors')
+= f.input :how_much_contribute, as: :numeric, label: t('crowdfunding.how_much_contribute')
+= f.input :contributors_from_where, as: :string, label: t('crowdfunding.contributors_from_where')
+= f.input :enrollment_strategy, as: :text, label: t('crowdfunding.enrollment_strategy')
+
+hr
+
+- Project::CROWDFUNDING_SOCIAL_NETWORKS.each do |network|
+  = f.input network, as: :string, label: (image_tag("#{network}_30x30.png", style: 'width: 20px') + ' ' + network.capitalize)
+  = f.input "#{network}_followers", as: :numeric, label: t('crowdfunding.followers')

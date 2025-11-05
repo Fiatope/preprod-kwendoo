@@ -1,0 +1,10 @@
+fr:
+  activerecord:
+    errors:
+      models:
+        project:
+          attributes: 
+            permalink:
+              invalid: Ce permalien est invalide. Merci d'en essayer un autre.
+            name:
+              cant_be_numerical: Le nom du projet ne peut pas être un nombre.

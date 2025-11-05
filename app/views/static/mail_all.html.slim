@@ -1,0 +1,13 @@
+.container.mailing
+  ul
+    li
+      |Contenu du mail destiné à TOUS les porteurs de projets
+      = form_for(:email, url: send_all_mails_path, method: :post) do |f| 
+        = f.label :sujet
+        = f.text_field :sujet
+        br
+        = f.label "Corps du text"
+        = f.text_area :message
+        br
+        = f.submit "Envoyer"
+    

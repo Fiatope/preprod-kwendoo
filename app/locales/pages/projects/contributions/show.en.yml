@@ -1,0 +1,70 @@
+en:
+  projects:
+    contributions:
+      touch_payment_new:
+        title: 'Make a Touch payment'
+      touch_payment_initialization:
+        title: 'Confirm the Touch payment'
+      show:
+        pdf:
+          html:
+            slim:
+              title: 'Bill'
+              receipt:
+                address_html: "www.kwendoo.com is a service of Fiatope Non Profit registered in France"
+                print_cta: "Print the Invoice"
+                heading: "Invoice"
+                info: "Your contribution has been confirmed. Please find your invoice below:"
+                card_info: "This contribution has been paide with a %{card_type} credit card"
+                card_last4_info: " ending in %{last4}"
+                transaction_reference_label: "Contribution Reference"
+                confirmed_at_label: "Transaction date"
+                terms:
+                  display_name: "Name"
+                  address_city: "City"
+                  address_state: "Region"
+                  address_zip_code: "Post Code"
+                table:
+                  quantity_heading: "Quantity"
+                  code_heading: "Code"
+                  project_heading: "Project"
+                  description_heading: "Description"
+                  unit_heading: "Unit Price"
+                  total_heading: "Total Price"
+                  total_caption: "TOTAL"
+        title: 'Thank you'
+        thank_you: 'Thank you! %{project_name} is only possible with the support of people like you.'
+        recommended_projects: 'You may like these others projects:'
+        share: 'You can still help %{project_owner_name} by telling others about your contribution!'
+        twitter-text: 'I just contributed %{value} to %{name} on @Neighborly: %{project_url}'
+        facebook: 'Share'
+        twitter: 'Tweet'
+        bankaccount:
+          title: 'You contributed using a new bank account. Please verify your account to complete your contribution.'
+          steps:
+            first: 'We will make two small deposits (each less than $1.00) to this account. Deposits may take 1-2 business days to appear.'
+            second: 'You will receive an email with a link to verify your account using the two deposit amounts.'
+            third: 'Once your account has been verified, your contribution will be processed and automatically reflected in the campaign you contributed to.'
+        receipt:
+          address_html: "www.kwendoo.com is a service of Fiatope Non Profit registered in France"
+          print_cta: "Print the Invoice"
+          heading: "Invoice"
+          info: "Your contribution has been confirmed. Please find your invoice below:"
+          card_info: "This contribution has been paide with a %{card_type} credit card"
+          card_last4_info: " ending in %{last4}"
+          transaction_reference_label: "Contribution Reference"
+          confirmed_at_label: "Transaction date"
+          terms:
+            display_name: "Name"
+            address_city: "City"
+            address_state: "Region"
+            address_zip_code: "Post Code"
+          table:
+            quantity_heading: "Quantity"
+            code_heading: "Code"
+            project_heading: "Project"
+            description_heading: "Description"
+            unit_heading: "Unit Price"
+            total_heading: "Total Price"
+            total_caption: "TOTAL"
+

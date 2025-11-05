@@ -1,0 +1,4 @@
+en:
+  notification_mailer:
+    project_created_user:
+      subject: Your project is now online!

@@ -1,0 +1,9 @@
+en:
+  neighborly:
+    admin:
+      projects:
+        index:
+          wallet_id: Wallet key
+          user_key: User key
+          mailing: Mailing
+          refund: Refund all contributions from %{name}

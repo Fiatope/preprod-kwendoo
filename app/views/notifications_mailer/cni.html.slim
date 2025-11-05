@@ -1,0 +1,17 @@
+p= 'Bonjour ' + @project.user.name
+br
+p
+  |Nous vous remercions d’avoir fait confiance à Kwendoo.
+br
+p = "Pour le paiement de votre cagnotte " + @project.name
+  |Nous avons besoin de vos coordonnées bancaires. 
+  br
+  br
+  |Nous vous invitons à les soumettre en
+  = link_to 'en cliquant ici.', mangopay_authentications_user_url(@project.user), target: '_blank'
+  br
+  br
+  br
+  |Belle journée.
+  br 
+  |L'équipe Kwendoo.

@@ -1,0 +1,25 @@
+.payment
+  h3.title = t('.title')
+
+  section.row.methods
+    - PaymentEngine.all.each do |engine|
+      .columns[class="payment-method-option-#{engine.name}"]
+        label.payment-method-option
+          .left
+            = radio_button_tag :payment_method, engine.name, false, :'data-value-without-fees' => number_to_currency(resource.value, unit: resource.project.currency_sym), :'data-value-with-fees' => number_to_currency(engine.fee_calculator(resource.value).gross_amount,  unit: resource.project.currency_sym)
+            | &nbsp;
+            = image_tag("payments/#{engine.name}.png", alt: engine.name.humanize, class: 'payment-method-option-icon')
+          .left.description
+            h6 = t(".payment-method.#{engine.name}.title")
+            /span = t(".payment-method.#{engine.name}.info_html")
+            span Vos informations de paiement sont sécurisées par Mangopay, filiale du crédit mutuel, et ne sont pas sauvegardées sur les serveurs de Kwendoo.
+
+  .loading
+  /  = image_tag 'logo-icon.png', class: "loader-img"
+  - PaymentEngine.engines.each do |engine|
+      div[id="#{engine.name}-payment" class="payment-method" data-path=engine.payment_path(resource)]
+
+- if @project.partner.present?
+  style
+    = 'h4 {color: #' + @partner.primary_theme_color + '!important ;}'
+    = '.button {background-color: #' + @partner.primary_theme_color + '!important ;}'

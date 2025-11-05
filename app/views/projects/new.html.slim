@@ -1,0 +1,116 @@
+
+- if @partner && @partner.permalink == 'smallbizz'
+  - @title = "Mon SMALLBIZZ"
+- elsif !@partner || (@partner && @partner.permalink != 'smallbizz') 
+  - @title = t('.titles.site')
+
+.background-full.text-center
+  .filter-black-title.flex-container
+	  .background-title.flex-item
+      - if @partner && @partner.permalink == 'smallbizz'
+        h2[style="color:#FFFFFF;"]
+            = "Mon SMALLBIZZ"
+      - elsif !@partner || (@partner && @partner.permalink != 'smallbizz')
+        h2[style="color:#FFFFFF;"]
+          = t('.titles.my_cagnotte')
+
+.new-project-page[class="category-#{@project.category.to_s.parameterize}"]
+
+  - unless browser.device.mobile? || browser.device.tablet?
+    ol.joyride-list[data-joyride]
+      li data-id="joyride-start" data-text=t('.joyride.next') data-options='tipLocation: right; tip_animation: fade;'
+        h5 = t('.joyride.start.title')
+        p = t('.joyride.start.description')
+
+      - joyride = [{id: 'project_category_id',            name: :category},
+                   {id: 'project_name',                   name: :name},
+                   {id: 'project_goal',                   name: :goal},
+                   {id: 'project_duration',               name: :duration},
+                   {id: 'project_headline',               name: :headline},
+                   {id: 'project_about',                  name: :about},
+                   {id: 'project_location',               name: :location},
+                   {id: 'project_organization_type',      name: :organization_type}]
+
+      - for joy in joyride
+        li data-id=joy[:id] data-text=t('.joyride.next')
+          h5 = t(".joyride.#{joy[:name]}.title")
+          p = t(".joyride.#{joy[:name]}.description").html_safe
+
+  .row
+    .col-md-offset-2.col-md-8
+      .new-project-box
+        .row
+          .large-10.small-11.columns.large-centered.small-centered
+            = simple_form_for @project do |f|
+              - if @partner && @partner.permalink == 'smallbizz' 
+                /= @category.inspect
+                /= @category.name_fr
+                /= @category.id
+                
+                = f.input :category_id, collection: Category.array, required: true, input_html: { style: 'margin-bottom: 15px;' }, selected: @category.present? ? @category.id : nil, disabled: true
+                = f.hidden_field :category_id, value: @category.id
+              - elsif !@partner || (@partner && @partner.permalink != 'smallbizz')
+                = f.input :category_id, collection: Category.array, required: true, input_html: { style: 'margin-bottom: 15px;' }
+
+              - if !@partner || (@partner && @partner.permalink != 'smallbizz')
+                = f.input :name, as: :string, maxlength: 100, label: 'Nom de la cagnotte'
+              - elsif @partner && @partner.permalink == 'smallbizz'
+                = f.input :name, as: :string, maxlength: 100, label: 'Nom du SMALLBIZZ'
+
+              = f.input :country, collection: ["Andorra", "United Arab Emirates (the)", "Afghanistan", "Antigua and Barbuda", "Anguilla", "Albania", "Armenia", "Netherlands Antilles", "Angola", "Antarctica", "Argentina", "American Samoa", "Austria", "Australia", "Aruba", "Åland Islands", "Azerbaijan", "Bosnia and Herzegovina", "Barbados", "Bangladesh", "Belgium", "Burkina Faso", "Bulgaria", "Bahrain", "Burundi", "Benin", "Saint Barthélemy", "Bermuda", "Brunei Darussalam", "Bolivia (Plurinational State of)", "Bonaire, Sint Eustatius and Saba", "Brazil", "Bahamas (the)", "Bhutan", "Bouvet Island", "Botswana", "Belarus", "Belize", "Canada", "Cocos (Keeling) Islands (the)", "Congo (the Democratic Republic of the)", "Central African Republic (the)", "Congo (the)", "Switzerland", "Côte d'Ivoire", "Cook Islands (the)", "Chile", "Cameroon", "China", "Colombia", "Costa Rica", "Cuba", "Cabo Verde", "Curaçao", "Christmas Island", "Cyprus", "Czechia", "Germany", "Djibouti", "Denmark", "Dominica", "Dominican Republic (the)", "Algeria", "Ecuador", "Estonia", "Egypt", "Western Sahara", "Eritrea", "Spain", "Ethiopia", "Finland", "Fiji", "Falkland Islands (the) [Malvinas]", "Micronesia (Federated States of)", "Faroe Islands (the)", "France", "Gabon", "United Kingdom of Great Britain and Northern Ireland (the)", "Grenada", "Georgia", "French Guiana", "Guernsey", "Ghana", "Gibraltar", "Greenland", "Gambia (the)", "Guinea", "Guadeloupe", "Equatorial Guinea", "Greece", "South Georgia and the South Sandwich Islands", "Guatemala", "Guam", "Guinea-Bissau", "Guyana", "Hong Kong", "Heard Island and McDonald Islands", "Honduras", "Croatia", "Haiti", "Hungary", "Indonesia", "Ireland", "Israel", "Isle of Man", "India", "British Indian Ocean Territory (the)", "Iraq", "Iran (Islamic Republic of)", "Iceland", "Italy", "Jersey", "Jamaica", "Jordan", "Japan", "Kenya", "Kyrgyzstan", "Cambodia", "Kiribati", "Comoros (the)", "Saint Kitts and Nevis", "Korea (the Democratic People's Republic of)", "Korea (the Republic of)", "Kuwait", "Cayman Islands (the)", "Kazakhstan", "Lao People's Democratic Republic (the)", "Lebanon", "Saint Lucia", "Liechtenstein", "Sri Lanka", "Liberia", "Lesotho", "Lithuania", "Luxembourg", "Latvia", "Libya", "Morocco", "Monaco", "Moldova (the Republic of)", "Montenegro", "Saint Martin (French part)", "Madagascar", "Marshall Islands (the)", "North Macedonia", "Mali", "Myanmar", "Mongolia", "Macao", "Northern Mariana Islands (the)", "Martinique", "Mauritania", "Montserrat", "Malta", "Mauritius", "Maldives", "Malawi", "Mexico", "Malaysia", "Mozambique", "Namibia", "New Caledonia", "Niger (the)", "Norfolk Island", "Nigeria", "Nicaragua", "Netherlands (the)", "Norway", "Nepal", "Nauru", "Niue", "New Zealand", "Oman", "Panama", "Peru", "French Polynesia", "Papua New Guinea", "Philippines (the)", "Pakistan", "Poland", "Saint Pierre and Miquelon", "Pitcairn", "Puerto Rico", "Palestine, State of", "Portugal", "Palau", "Paraguay", "Qatar", "Réunion", "Romania", "Serbia", "Russian Federation (the)", "Rwanda", "Saudi Arabia", "Solomon Islands", "Seychelles", "Sudan (the)", "Sweden", "Singapore", "Saint Helena, Ascension and Tristan da Cunha", "Slovenia", "Svalbard and Jan Mayen", "Slovakia", "Sierra Leone", "San Marino", "Senegal", "Somalia", "Suriname", "South Sudan", "Sao Tome and Principe", "El Salvador", "Sint Maarten (Dutch part)", "Syrian Arab Republic (the)", "Eswatini", "Turks and Caicos Islands (the)", "Chad", "French Southern Territories (the)", "Togo", "Thailand", "Tajikistan", "Tokelau", "Timor-Leste", "Turkmenistan", "Tunisia", "Tonga", "Turkey", "Trinidad and Tobago", "Tuvalu", "Taiwan (Province of China)", "Tanzania, the United Republic of", "Ukraine", "Uganda", "United States Minor Outlying Islands (the)", "United States of America (the)", "Uruguay", "Uzbekistan", "Holy See (the)", "Saint Vincent and the Grenadines", "Venezuela (Bolivarian Republic of)", "Virgin Islands (British)", "Virgin Islands (U.S.)", "Viet Nam", "Vanuatu", "Wallis and Futuna", "Saint Lucia (specific)", "Samoa", "Kosovo", "Yemen", "Mayotte", "Yugoslavia", "South Africa", "Zambia", "Zimbabwe"].sort, prompt: "Sélectionner le pays", label: "Pays", required: true, input_html: { style: 'margin-bottom: 15px;' }
+
+              = f.input :currency, collection: available_currencies, prompt: "Sélectionner la devise de la cagnotte", selected: false, required: true, input_html: { style: 'margin-bottom: 15px;' }
+
+              /p#info_cad.hidden = "Les cagnottes en dollars canadiens sont sujettes à des frais de banque canadiens"
+              .input[class="#{'error' if @project.errors[:goal].present?}"]
+                  - if @partner && @partner.permalink == 'smallbizz'
+                    = f.input :goal, as: :integer, input_html: { min: 500, max: 10000, step: 50, class: 'with-prefix with-postfix' }, label: "Montant visé"
+                  - elsif !@partner || (@partner && @partner.permalink != 'smallbizz') 
+                    = f.input :goal, as: :integer, input_html: { min: 0, step: 50, class: 'with-prefix with-postfix'}, label: "Montant visé"
+
+              - if @project.errors[:goal].present?
+                  small.error = @project.errors[:goal].to_sentence
+
+              - if @partner
+                = f.hidden_field :recommended, value: 'f'
+              - else 
+                = f.input :recommended, as: :boolean
+              
+              = f.input :online_days, as: :integer, input_html: { min: 0}, label: 'Durée de la collecte (nombres de jours)'
+
+              - if @partner
+                = f.hidden_field :partner_id, value: @partner.id
+                = f.hidden_field :campaign_type, value: 'all_or_none'
+                  / = f.hidden_field :featured, value: 'true'
+              - else
+                = f.input :partner, as: :boolean
+                div#input_partner.answer
+                  = f.input :partner_id, collection: Partner.array, selected: '', include_blank: true, required: false
+
+              /= f.input :street_address              
+              
+              = f.input :headline, as: :string, maxlength: 140
+
+              - if !@partner || (@partner && @partner.permalink != 'smallbizz')
+                = f.input :about, label: "Présentez votre cagnotte"
+              - elsif @partner && @partner.permalink == 'smallbizz' 
+                = f.input :about, label: "Présentez votre SMALLBIZZ"
+
+              / = f.input :campaign_type, as: :select, collection: [['All or None', 'all_or_none'], ['Flexible', 'flexible']], include_blank: false
+
+              .location.location-coordinates.pin-img[data-longitude=@project.longitude data-latitude=@project.latitude data-image-url=image_url('pin.png')]
+                = f.input :location, input_html: { class: 'search-cities-with-google', autocomplete: :off }
+                .map-canvas
+
+              /= f.input :organization_type, as: :select, collection: Project.organization_type_array, prompt: :translate, input_html: { required: true }
+
+              - if !@partner
+                = f.input :donation_can_issue_tax_receipt
+
+              /p.terms = t('.accept_terms_html', link: link_to(t('words.terms'), terms_path, target: :blank))
+              p.terms = t('.accept_terms_html', link: link_to(t('words.terms'), image_path('CGU Kwendoo Modifications dec 2021.pdf'), target: :blank))
+              = f.button :submit, class: 'btn btn-medium-green', style: "background-color: ##{@partner.primary_theme_color if @partner}"
+
+- if @partner
+  style
+    = 'label {color: #' + @partner.primary_theme_color + '!important ;}'

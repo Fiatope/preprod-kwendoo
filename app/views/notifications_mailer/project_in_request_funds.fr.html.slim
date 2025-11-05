@@ -1,0 +1,24 @@
+# encoding: utf-8
+- project = @notification.project
+br
+|Nous avons bien reçu votre demande de retrait de fonds pour la cagnotte "#{project.name}". Nous allons traiter votre paiement.
+br
+|#{project.name} - Informations détaillées:
+ul 
+  li = "Montant total récolté: #{project.display_pledged} (#{project.total_contributions} contributions)"
+  li = "Frais Kwendoo: #{number_to_currency (project.pledged - project.net_amount), unit: project.currency_sym}"
+  li = "IBAN de réception des fonds: #{project.user.bank_information.try(:iban)}"
+|
+br
+|Assurez-vous que l'identité de l'IBAN est la même que celle du compte Kwendoo. Rectifiez vos noms et prénoms sur Kwendoo le cas échéant.
+br
+br
+|Nous vous remercions à nouveau de votre confiance.
+br
+br
+|Parlez de Kwendoo autour de vous! Devenez Fan sur Facebook
+br
+br
+|Bien à vous,
+br
+|l'Équipe #{Configuration[:company_name]} 

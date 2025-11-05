@@ -1,0 +1,23 @@
+p= 'Bonjour ' + @project.user.name
+p= "Nous vous remercions une fois de plus d'avoir fait confiance à kwendoo."
+
+p
+  | Pour le paiement de votre 
+  span.label.label-warning = link_to 'Cagnotte', project_url(@project), target: '_blank'
+  span , qui a collecté 
+  strong
+    = @project.display_pledged
+  span , nous vous invitons à remplir les informations suivantes dans la partie réservée à cet effet dans votre profil:
+  br
+  br 
+  | - Une copie de votre pièce d'identité (passeport) ;
+  br
+  | - Vos informations bancaires.
+  br
+  br 
+  | Sans retour de votre part dans les 30 jours ouvrables, les fonds seront repris par la Caisse des dépôts en application de la loi.
+  br
+  | Belle journée!
+  br
+  br
+  | L'équipe Kwendoo.

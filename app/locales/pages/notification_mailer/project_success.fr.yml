@@ -1,0 +1,4 @@
+fr:
+  notification_mailer:
+    project_success:
+      subject: Cagnotte réussie !

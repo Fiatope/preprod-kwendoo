@@ -1,0 +1,4 @@
+fr:
+  notification_mailer:
+    cni:
+      subject: Besoin de vos coordonnées bancaires

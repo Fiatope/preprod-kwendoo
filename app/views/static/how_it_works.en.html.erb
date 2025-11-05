@@ -1,0 +1,194 @@
+<%= content_for :title, t('.title') %>
+<%= content_for :meta_tags do %>
+  <meta name="description" content="<%= t(".meta_description") %>" />
+<% end %>
+
+<div class="background-full text-center">
+	<div class="filter-black-title flex-container">
+		<div class="background-title flex-item">
+			<h1 class="banner-text-color">How it works ?</h1>
+		</div>
+	</div>
+</div>
+
+<div>
+<!--  <div class="row">
+    <h2 class="main-title"><%= image_tag 'undraw_a_propos.png' %> HOW IT WORKS ?</h2>  
+  </div>
+</div>-->
+
+<div class="discover  text-center">
+	
+	<div class="howitworks">
+		<div class="container discover-item">
+			<div class="row">
+				<div class="col-sm-6 col-lg-3 ">
+					<div class="discover-icon">
+						<%= image_tag	"circle.svg" %>
+					</div>
+					<div class="discover-title-item yellowyellow">	
+						1. Create		
+					</div>
+					<div class="discover-description-item">
+						Create and personalize your money pot  for free and easily. 
+					</div>
+				</div>
+				<div class="col-sm-6 col-lg-3 ">
+					<div class="discover-icon">
+						<%= image_tag	"up-arrow.svg" %>
+					</div>
+					<div class="discover-title-item redred">
+						2.Share			
+					</div>
+					<div class="discover-description-item">		
+						Share your money pot with your friends via email, whatsapp, facebook.
+					</div>
+				</div>
+				<div class="col-sm-6 col-lg-3 ">
+					<div class="discover-icon">
+						<%= image_tag	"money.svg" %>
+					</div>
+					<div class="discover-title-item greengreen">
+						3. Collect
+					</div>
+					<div class="discover-description-item">
+						Collect funds securely and watch the pot grow with each new contribution.
+					</div>
+				</div>
+				<div class="col-sm-6 col-lg-3 ">
+					<div class="discover-icon">
+						<%= image_tag	"present.svg" %>
+					</div>
+					<div class="discover-title-item purplepurple">
+						4. Spend 
+					</div>
+					<div class="discover-description-item">
+						Send the funds to the beneficiary or request a bank transfer.
+					</div>
+				</div>
+			</div>
+		</div>
+		<div class="see-more">
+			<%= link_to link_to t(".call_to_action", default: "Get Started"), main_app.new_project_path, class: 'btn-medium-black-border' %>
+			<%= link_to 'Fees', main_app.price_path, class: 'btn-medium-black-border' %>
+		</div>
+	</div>
+
+
+<!-- 	<div class="who">
+		<div class="discover-title">
+			Who can create a cagnotte ?
+		</div>
+		<div class="container discover-item">
+			<div class="row">
+				<div class="col-sm-6">
+					<div class="discover-title-item">
+						Association
+					</div>
+				</div>
+				<div class="col-sm-6">	
+					<div class="discover-title-item">
+						Particular
+					</div>
+				</div>
+			</div>
+		</div>
+	</div> -->
+
+	<div class="occasion">
+		<div class="discover-title">
+			Types of money pots
+		</div>
+		<div class="container discover-item">
+			<div class="row">
+				<div class="col-sm-2 purplepurple">
+					<div class="why-icon">
+						<%= image_tag	"ballon.svg" %>
+					</div>
+					<div class="discover-title-item">
+						Humanitarian
+					</div>
+				</div>
+				<div class="col-sm-2 yellowyellow">
+					<div class="why-icon">
+						<%= image_tag	"cake.svg" %>
+					</div>
+					<div class="discover-title-item">
+						Birthday
+					</div>
+				</div>
+				<div class="col-sm-2 redred">
+					<div class="why-icon">
+						<%= image_tag	"summer.svg" %>
+					</div>
+					<div class="discover-title-item">
+						Travelling
+					</div>
+				</div>
+				<div class="col-sm-2 greengreen">
+					<div class="why-icon">
+						<%= image_tag	"associatif.svg" %>
+					</div>
+					<div class="discover-title-item">
+						Associative
+					</div>
+				</div>
+				<div class="col-sm-2 purplepurple">
+					<div class="why-icon">
+						<%= image_tag	"mariage.svg" %>
+					</div>
+					<div class="discover-title-item">
+						Wedding
+					</div>
+				</div>
+				<div class="col-sm-2 yellowyellow">
+					<div class="why-icon">
+						<%= image_tag	"fam.svg" %>
+					</div>
+					<div class="discover-title-item">
+						Family
+					</div>
+				</div>
+			</div>
+		</div>
+		<div class="see-more">
+			<%= link_to 'view examples', main_app.examples_path, class: 'btn-medium-black-border' %>
+		</div>
+	</div>
+
+	<div class="success">
+		<div class="container">
+			<div class="discover-title">
+				Successful money pot
+			</div>
+			<div class="discover-title-item-black">
+				<p>We accompany you in the success of your cagnotte. </p>
+				<p>Find our <span>Advices</span> and <span>Tricks </span>in our Guide</p>
+			</div>
+
+			<div class="see-more">
+				<%= link_to 'Access the guide', main_app.successful_path, class: 'btn-medium-black-border' %>
+				<%= link_to 'Access the FAQ', main_app.faq_path, class: 'btn-medium-black-border' %>
+			</div>
+		</div>
+	</div>
+
+	<div class="start">
+		<div class="container">
+			<div class="row">
+				<div class="col-xs-12">
+					<%= link_to main_app.new_project_path do %>
+					<div class="discover-title-red">
+						GET STARTED
+					</div>
+					<div class="discover-icon">
+						<%= image_tag	"rocket.svg" %>
+
+					</div>
+					<%end%>
+				</div>
+			</div>
+		</div>
+	</div>
+
+</div>

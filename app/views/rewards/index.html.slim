@@ -1,0 +1,103 @@
+- @rewards.each do |reward|
+  div[id="reward-#{reward.id}" data-update-path=sort_project_reward_path(parent, reward) data-new-project-contribution-path=new_project_contribution_path(parent, reward_id: reward.id) class="reward #{ 'clickable' if parent.online? && !reward.sold_out? && !reward.soon? } #{ 'sortable' if policy(reward).update? } #{ 'soon' if reward.soon? }"]
+    header.title
+      = t('.reward_title', minimum: reward.display_minimum).html_safe
+      - if policy(reward).update?
+        = link_to edit_project_reward_path(parent, reward), data: { element: ".edit-#{reward.id}-reward-form", path: edit_project_reward_path(parent, reward) }, class: 'edit' do
+          i.icon-et-pencil
+
+
+    div[class="edit-#{reward.id}-reward-form text-center" style="padding-top:20px;"]
+    
+
+     - if reward.id == 122
+       = image_tag 'contreparties_Diane/Photo_contrepartie_5_euros.jpg'
+     - if reward.id == 123
+       = image_tag 'contreparties_Diane/Photo_contrepartie_10_euros.jpg'
+     - if reward.id == 124
+       = image_tag 'contreparties_Diane/Photo_contrepartie_15_euros.jpg'
+     - if reward.id == 125
+       = image_tag 'contreparties_Diane/Photo_contrepartie_20_euros.jpg'
+     - if reward.id == 126
+       = image_tag 'contreparties_Diane/Photo_contrepartie_50_euros.jpg'
+     - if reward.id == 127
+       = image_tag 'contreparties_Diane/Photo_contrepartie_150_euros.jpg'
+     - if reward.id == 128
+       = image_tag 'contreparties_Diane/Photo_contrepartie_400_euros.jpg'
+
+
+     - if reward.id == 118
+       = image_tag 'contreparties_BAKEM/contrepartie_150.JPG'
+     - if reward.id == 119
+       = image_tag 'contreparties_BAKEM/contrepartie_250.JPG'
+     - if reward.id == 120
+       = image_tag 'contreparties_BAKEM/contrepartie_500.JPG'
+
+     - if reward.id == 780
+       = image_tag 'contrepartie_chap_chap_food/merci.png'
+     - if reward.id == 781
+       = image_tag 'contrepartie_chap_chap_food/saphir.png'
+     - if reward.id == 782
+       = image_tag 'contrepartie_chap_chap_food/rubis.png'
+     - if reward.id == 783
+       = image_tag 'contrepartie_chap_chap_food/jade.png'
+     - if reward.id == 784
+       = image_tag 'contrepartie_chap_chap_food/grenat.png'
+     - if reward.id == 785
+       = image_tag 'contrepartie_chap_chap_food/diamant_bleu.png'
+    
+    
+
+     
+     - if reward.id == 49
+       = image_tag 'Abcdaire_Bassa.png' 
+     - if reward.id == 50
+       = image_tag 'Dakar2020adicom.png'
+     - if reward.id == 51
+       = image_tag 'Bayard_Afrique.png'
+     - if reward.id == 52
+       = image_tag 'Cartes_JPLA.png'
+     - if reward.id == 53
+       = image_tag 'Livre_visiterlafrique.jpg'
+     - if reward.id == 54
+       = image_tag 'Tote_bags_JPLA.jpg'
+     - if reward.uploaded_image.url.present?
+       = image_tag reward.uploaded_image.url
+     .form-content
+
+    - if reward.maximum_contributions
+      - if reward.sold_out?
+        .sold-out
+          .wrapper
+            h4
+              i.icon-et-cancel-squared
+              br/
+              = t('.sold_out')
+      .maximum-contributions
+        i.icon-et-alert
+        = reward.display_remaining
+
+        - in_time_to_confirm = reward.contributions.with_state('waiting_confirmation').count
+        - if in_time_to_confirm > 0
+          .pending = t('.contributions_to_confirm', count: in_time_to_confirm)
+
+    .title = reward.title
+    / .description = reward.display_description
+    .description = reward.description
+
+    - if reward.days_to_delivery.present?
+      .days-to-delivery
+      p = "#{t('.reward_deliver_time', prevision: reward.display_deliver_prevision)}".html_safe
+
+- if policy(parent).update?
+
+  .reward.new-reward-form
+    .loading.hide
+      = image_tag 'loading.gif'
+    .form-content
+
+  .reward.add-reward
+    = link_to new_project_reward_path(parent), data: { element: '.new-reward-form', path: new_project_reward_path(parent) } do
+      i.icon-et-plus
+      br/
+      = t('.add')

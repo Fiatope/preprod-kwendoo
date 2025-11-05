@@ -1,0 +1,54 @@
+<%= content_for :title, t('.title') %>
+
+<%= content_for :meta_tags do %>
+  <meta name="description" content="<%= t(".meta_description") %>" />
+<% end %>
+
+<div class="cagnottesuisse text-center">
+	<div class="filter-black-title flex-container">
+		<div class="background-title flex-item">
+			<h2>Cagnotte en ligne Suisse</h2></br>
+			<%= link_to t('Créer une cagnotte en ligne'), main_app.new_project_path, class: 'btn-medium-green' %>
+		</div>
+	</div>
+</div>
+
+<div class="white">
+	<div class="container values">
+		<div class="info-large">
+			</br>
+
+      <!-- <div class="why-icon" align="center">
+				<%= image_tag 'up-arrow.svg'%>
+			</div> -->
+
+			<div>
+				<h4 class="text-center">
+					Cagnotte Suisse
+					<br>
+					Créez une cagnotte en ligne en Suisse avec KWENDOO - Convertissez facilement les devises
+				</h4>
+			</div>	
+
+			</br>
+
+			<p align="justify">
+				Brisez les barrières des devises grâce à KWENDOO, la plateforme de cagnotte en ligne gratuite en Suisse. Où que vous soyez dans le monde, créez gratuitement une cagnotte en Euro, en Dollar et convertissez facilement les devises pour recevoir les fonds dans votre compte bancaire suisse.
+			</p>
+
+       </br> 
+
+			<div align="center">
+				<%= image_tag 'new_article_images/Suisse-fr.jpg'%>
+			</div>
+
+			</br> 
+			
+			<h4>Témoignage de Maxime</h4>
+			<p align="justify">
+				Je suis promoteur culturel résident à Bale. Pour lancer la première édition du festival artistique dont je suis le promoteur, j’ai eu recours à une cagnotte en ligne. Mobiliser les amoureux de l’art résidant dans mon canton semblait aisé ; mais pas ceux résidant hors de mon canton et même en dehors de la Suisse. Heureusement j’ai eu recours à Kwendoo, plateforme de cagnotte en ligne gratuite. Ainsi les contributions ont pu être faites de partout. La pluralité des devises (L’Euro, le Franc Suisse et même le Dollar) n’a pas été un frein, car KWENDOO a automatiquement converti les devises, permettant ainsi à la cagnotte de lui être remise. Grâce à cette solution pratique, le festival est aujourd'hui à sa 3e édition.
+			</p>
+			
+		</div>
+	</div>
+</div>

@@ -1,0 +1,16 @@
+en:
+  facebook_locale: 'en_US'
+  site:
+<<<<<<< HEAD
+    title: "International Online Money Pot"
+    meta_title:  "%{title} | Kwendoo"
+=======
+>>>>>>> 733035ccb6fe7fe246546b21c1e11841b1d62bc2
+    title: "Online Money Pot"
+    meta_title:  "%{title} · %{company_name}"
+    description: "Collect funds from every where in the world and fund gifts, events, projects..."
+    keywords: "cagnotte, fundraising, diaspora, projects, events, communities "
+    email:
+      contact: 'contact@kwendoo.com'
+    ograph:
+      description: "Collect funds from every where in the world and fund gifts, events, projects...."

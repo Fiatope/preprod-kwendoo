@@ -1,0 +1,23 @@
+fr:
+  uncover:
+    index:
+      title: 'Découvrez les projets en Crowdfunding'
+      meta_description: 'Retrouvez toutes nos financement participatifs et soutenez les projets qui vous intéressent.'
+      subtitle: ''
+      localisation: 'Les projets sur la carte'
+      empty: 'pas de projet correspondant à votre recherche.'
+      tags: 'Tags populaires:'
+      near: 'Localisation'
+      category: 'Catégorie'
+      state: 'Etat'
+      filter: 'Statut'
+      showing_results_for: 'Résultats pour: '
+      states:
+        active: 'Actif'
+        recommended: 'Recommendé'
+        expiring: 'Presque fini'
+        recent: 'Récent'
+        successful: 'Réussi'
+        soon: 'Bientôt'
+      localization: 'localisation des projets'
+      channels: 'Nous y étions'

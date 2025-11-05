@@ -1,0 +1,153 @@
+fr:
+  static:
+    presse:
+      title: 'La presse'
+      main_title: 'LA PRESSE EN PARLE'
+      title_monde: "Le monde"
+      text_monde : "Le Lorem Ipsum est simplement du faux texte employé dans la composition et la mise en page avant impression. Le Lorem Ipsum est le faux texte standard de l'imprimerie depuis les années 1500, quand un imprimeur anonyme assembla ensemble des morceaux de texte pour réaliser un livre spécimen de polices de texte. Il n'a pas fait que survivre cinq siècles, mais s'est aussi adapté à la bureautique informatique, sans que son contenu n'en soit modifié. Il a été popularisé dans les années 1960 grâce à la vente de feuilles Letraset contenant des passages du Lorem Ipsum, et, plus récemment, par son inclusion dans des applications de mise en page de texte, comme Aldus PageMaker."
+    dons:
+      main_title: "OÙ VONT MES DONS"
+      title_dons_1: "Destination"
+      text_dons_1: "Vos dons contribuent à de nombreuses causes : humanitaire, social, culturel, etc ..."
+      title_dons_2: "Titre"
+      text_dons_2: "Texte à remplir"
+    about:
+      title: 'A propos de Nous'
+      meta_description: 'Découvrez qui nous sommes, ce sur quoi nous travaillons et ce en quoi nous croyons.'
+      title_1: 'Notre savoir faire'
+      p_1: "De grandes multinationales françaises nous confient la réalisation de leurs cagnottes dans le cadre de leurs actions de responsabilité sociale à travers lesquelles ils impliquent leurs salariés.
+Par ailleurs, nous sommes partenaires de nombreux consortiums d’association de solidarité internationale dont les membres utilisent Kwendoo pour leurs actions de collectes de fonds."
+      title_2: 'Notre impact'
+      p_2: "Kwendoo a financé plus de 600 évènements, projets, causes ou urgences en France et aussi dans une vingtaine de pays d’Afrique, d’Amérique latine et d’Asie du Sud-Est pour un impact à ce jour de plus de 300 000 Euros."
+      title_3: 'Nos specificites'
+      p_3: "Kwendoo permet d’effectuer des cagnottes en Euros, Dollars par carte ou virement bancaire dans plus de 60 pays dans le monde, mais également en Francs CFA grâce au Mobile Money dans 8 pays : Mali, Cameroun, Burkina Faso, Côte d’Ivoire, Bénin, Togo, Rwanda, Niger. Le Sénégal et Madagascar sont en intégration."
+      title_4: 'Notre equipe'
+      title_5: 'Qui nous sommes'
+      p_5: "KWENDOO est une plateforme de cagnotte en ligne internationale, qui permet à des groupes, des associations et des communautés de récolter des fonds auprès de personnes éparpillées dans le Monde et ainsi de se mobiliser pour un proche, un collègue ou d’agir solidairement pour des causes environnementales, sociales, culturelles…"
+    faq:
+      title: 'FAQ - Questions Fréquentes'
+      meta_description: 'Vous vous demandez comment fonctionne notre plateforme de cagnotte en ligne ? Découvrez les questions les plus fréquentes ou contactez-nous'
+    privacy:
+      title: "Mentions Légales et Confidentialité"
+      meta_description: 'Kwendoo met tout en oeuvre pour sécuriser vos données et vous donnez une expérience utilisateur parfaite.'
+    terms:
+      title: "Conditions générales d'utilisation"
+      meta_description : "Vous devez prendre connaissance des conditions générales et termes d'utilisation de notre plateforme de cagnotte en ligne pour profiter au maximum de ses fonctionnalités."
+    price:
+      title: "Tarifs"
+      meta_description: "Vous souhaitez créer une cagnotte pour un évènement ou soutenir une bonne cause ? Découvrez tout ce qu’il faut savoir pour le lancement d'une cagnotte en ligne sans frais"
+    how_it_works:
+      title: 'Comment ça marche'
+      meta_description: 'La cagnotte en ligne Kwendoo est facile à utiliser : créez, partagez, collectez puis réaliser vos rêves.'
+    why_kwendoo:
+      title: 'Pourquoi Choisir Kwendoo'
+      meta_description: "Vous voulez lancer une cagnotte en ligne pour anniversaire, naissance ou mariage? Kwendoo vous garantit :sécurité, fiabilité, professionnalisme"
+    values_ethics:
+      title: 'Valeurs et Ethique Kwendoo'
+      meta_description: "Kwendoo prône des valeurs fortes de développement social et solidaire. Les revenus engendrés sont reversés à l'association Fiatope."
+    examples:
+      title: 'Exemples de cagnotte en ligne gratuite et internationale'
+      meta_description: 'Notre cagnotte en ligne vous aide à réaliser tous vos projets : cadeau, mariage, anniversaire, voyage, solidaire, … '
+    kwendoo_origin:
+      title: 'Origine du mot Kwendoo'
+      meta_description: 'D’où vient Kwendoo ? Découvrez la signification qui se cache derrière ce nom. Une cagnotte qui prend tout son sens.'
+    definition:
+      title: "C'est quoi une cagnotte en ligne?"
+      meta_description: "Vous n'avez jamais entendu parler de cagnotte en ligne? Lisez cet article pour tout savoir dessus et comment ça marche."
+    successful:
+      title: 'Réussir sa cagnotte en ligne '
+      meta_description: 'Retrouvez tous nos conseils et nos astuces pour faire de votre cagnotte un succès et que tous vos projets se concrétisent.'
+    compteentreamis:
+      title: 'Cagnotte en ligne entre amis'
+      meta_description: "Pour tous vos projets en commun comme l'achat d'une caméra ou un camping car, choisissez la cagnotte en ligne Kwendoo."
+      parts:
+        first:
+          create_c: "Créer une cagnotte" 
+    cagnottebabyshower:
+      title: 'Cagnotte en ligne baby shower'
+      meta_description: "La cagnotte en ligne Kwendoo vous permet de rassembler toutes vos amis dans l’achat d’un cadeau ou l’organisation d’une baby shower."
+      parts:
+        first:
+          create_c: "Créer une cagnotte"  
+ 
+    cadeaucommun:
+      title: "Cagnotte en ligne cadeau commun"
+      meta_description: 'Pour tous vos cadeaux en commun pour un anniversaire, un pot de départ ou une bar mitzva, choisissez la cagnotte en ligne Kwendoo. '
+      parts:
+        first:
+          create_c: "Créer une cagnotte"
+
+    potdedepart:
+      title: 'Cagnotte en ligne pour un pot de départ'
+      meta_description: 'Un départ dans votre entreprise, ça se célèbre. Créez votre cagnotte en ligne pour pot de départ et réunissez la somme suffisante pour rendre heureux votre nouvel ancien collègue.'
+      parts:
+        first:
+          create_c: "Créer une cagnotte"
+ 
+    cagnottehumanitaire:
+      title: 'Cagnotte en ligne pour voyage humanitaire'
+      meta_description: "Si vous avez pour projets de vous envoler pour un projet humanitaire, n’hésitez pas à demander de l’aide à votre entourage via la cagnotte en ligne humanitaire."
+      parts:
+        first:
+          create_c: "Créer une cagnotte"
+
+    cagnottemariage:
+      title: 'Cagnotte en ligne pour mariage'
+      meta_description: 'Vous êtes sur le point de vous marier ou souhaitez aider une personne de votre entourage dans son mariage : pensez à la cagnotte en ligne spéciale mariage de Kwendoo.'
+      parts:
+        first:
+          create_c: "Créer une cagnotte"
+
+    cagnotteannive:
+      title: 'Cagnotte en ligne anniversaire'
+      meta_description: "Faites la surprise à l’un de vos amis et organisez lui un anniversaire dont il se souviendra toute sa vie grâce à la cagnotte en ligne anniversaire de Kwendoo." 
+      parts:
+        first: 
+          create_c: "Créer une cagnotte"
+
+    cagnottesoir:
+      title: 'Cagnotte en ligne pour soirées'
+      meta_description: "Pour tous types d’évènements que ce soit une reception ou une soirée entre amis, pensez à la cagnotte en ligne pour faire de ce moment un évènement inoubliable." 
+      parts:
+        first: 
+          create_c: "Créer une cagnotte"
+
+    cagnotteetrangers:
+      title: "Créer des cagnottes depuis l’étranger : Etats-Unis et Canada"
+      meta_description: "Envie de créer une cagnotte en ligne en dollar canadien ou US ? Ne cherchez pas plus loin et découvrez notre cagnotte internationale sécurisée." 
+      parts:
+        first: 
+          create_c: "Créer une cagnotte"
+    hirondelle:
+      title: "Hyrondelle de l'avenir : Parrainer un enfant, c’est lui offrir une nouvelle chance de se construire"
+
+    cagnottenoel:
+      title: "Créer des cagnottes en ligne pour des enfants défavorisés"
+
+    cagnotteafrique:
+      title: "Créer des cagnottes depuis l’Afrique : Afrique"
+      meta_description: "Plus besoin de chercher en Europe ou aux USA pour trouver une cagnotte en ligne. Kwendoo vous offre une plateforme sécurisée et conviviale pour vos évènements et projets" 
+      parts:
+        first: 
+          create_c: "Créer une cagnotte"
+
+    partenaires:
+      title: 'Cagnottes partenaires'
+    pourquoi:
+      title: 'Pourquoi choisir une cagnotte en ligne'
+    jobs:
+      title: 'Kwendoo recrute'
+      meta_description: "Kwendoo ouvre ses portes à toute personne désireuse de découvrir ou d'oeuvrer au social à travers des cagnottes en ligne sécurisées en Afrique."
+    apropos:
+      title: "A propos de Kwendoo"
+    start_terms:
+      title: 'Termes'
+      explore_curious: "Juste un coup d'oeil!"
+      explore_projects: "Je souhaite découvrir les projets."
+      submit: "Prochaine Etape!"
+      send_project: "Je voudrais soumettre mon projet."
+    base:
+      title: 'Page statique'
+  messages:
+     new:
+       title: 'Contactez Nous'

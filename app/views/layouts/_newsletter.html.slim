@@ -1,0 +1,4 @@
+= form_with url: main_app.subscribe_newsletter_path, method: 'post', local: true do |form|
+  = form.text_field :email, class: 'form-control', placeholder: 'Votre email'
+  span class="input-group-btn"
+    = form.submit 'OK', class: 'btn btn-primary'

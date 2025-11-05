@@ -1,0 +1,12 @@
+fr:
+  rewards:
+    index:
+      sold_out: "Nous sommes vraiment désolés, ce reward n'est plus disponible!"
+      add: 'Ajouter une recompense'
+      estimated_deliver: "Estimation de livraison: %{prevision}"
+      contributions_to_confirm:
+        one:  "1 contribution à temps pour être confirmée."
+        other: "%{count} contributions à temps pour être confirmées."
+      reward_title: "A partir de %{minimum}"
+      contact: 'Contact'
+      reward_deliver_time: "Estimation de Livraison: %{prevision}"

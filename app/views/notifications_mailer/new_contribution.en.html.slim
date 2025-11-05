@@ -1,0 +1,23 @@
+h1 New Contribution Received
+
+p Hello #{@project.user.name},
+
+p
+  | You have received a new contribution to your project 
+  strong #{@project.name}.
+
+p Contribution details:
+ul
+  li Contributor: #{@contribution.user.name}
+  li
+    | Amount: 
+    strong #{number_to_currency(@contribution.value, precision: 0, unit: @contribution.currency_sym)}
+  li
+    | Date: 
+    strong #{l(@contribution.created_at.to_date, format: :long)}
+
+p Thank you for using our platform!
+
+|Best regards,
+br
+|The #{Configuration[:company_name]} Team

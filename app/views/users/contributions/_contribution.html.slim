@@ -1,0 +1,11 @@
+tr
+  td = link_to "KWENDOO-C#{contribution.id}", edit_project_contribution_path(project_id: contribution.project, id: contribution.id)
+  td = link_to contribution.project.name, edit_project_contribution_path(project_id: contribution.project, id: contribution.id)
+  td = link_to contribution.display_value, edit_project_contribution_path(project_id: contribution.project, id: contribution.id)
+  td = link_to (contribution.payment_method == "mangopay-creditcard" ? t(".credit_card") : (contribution.payment_method || "-")), edit_project_contribution_path(project_id: contribution.project, id: contribution.id)
+  td = link_to (contribution.created_at.strftime("%d %B %Y - %H:%M")), edit_project_contribution_path(project_id: contribution.project, id: contribution.id)
+  td
+    = link_to project_contribution_path(contribution.project, contribution, format: :pdf), class: 'button', target: '_blank' do
+      i.fa.fa-print
+      = t('projects.contributions.show.receipt.print_cta')
+    = link_to t(:recu_fiscal), tax_receipt_user_contribution_path(id: contribution.id, format: :pdf), class: 'button' if contribution.project.donation_can_issue_tax_receipt

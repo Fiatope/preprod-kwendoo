@@ -1,0 +1,109 @@
+<%= content_for :title, t('.title') %>
+<%= content_for :meta_tags do %>
+  <meta name="description" content="Découvrez tout ce qui est à savoir sur Fiatope, son impact, son savoir-faire et ce qui le différencie des autres plateformes" />
+<% end %>
+
+<div class="background-full flex-container text-center">
+  <div class="filter-black-title flex-container">
+    <div class="background-title flex-item">
+      <h2>Qui sommes-nous ? <%#= t('.title')%> </h2>
+    </div>
+  </div>
+</div> 
+
+
+<div class="white">
+  <div class="container">
+    <div class="info-large">
+      <ul style="list-style-type: none;">
+        <li style="margin-bottom: 15px;">
+          <strong>À PROPOS DE NOUS</strong>
+          <br>
+          Kwendoo, une plateforme de cagnotte en ligne internationale, permet aux groupes, aux associations et aux communautés de collecter des fonds à travers le monde pour soutenir des proches, des collègues ou agir solidairement pour des causes environnementales, sociales et culturelles.
+        </li>
+
+        <li style="margin-bottom: 15px;">
+          <strong>NOTRE IMPACT</strong>
+          <br>
+          Avec plus de 600 événements, projets, causes et urgences financés en France, en Afrique, en Amérique latine et en Asie du Sud-Est, Kwendoo a généré un impact de plus de 300 000 euros jusqu'à présent.
+        </li>
+
+        <li style="margin-bottom: 15px;">
+          <strong>NOS SPÉCIFICITÉS</strong>
+          <br>
+          Kwendoo permet de créer des cagnottes en euros, dollars par carte ou virement bancaire dans plus de 60 pays à travers le monde. De plus, grâce au Mobile Money, il est possible de collecter des fonds en Francs CFA dans 8 pays : Mali, Cameroun, Burkina Faso, Côte d'Ivoire, Bénin, Togo, Rwanda, Niger et Senegal. L'intégration est en cours pour Madagascar.
+        </li>
+
+        <li style="margin-bottom: 15px;">
+          <strong>NOTRE EXPERTISE</strong>
+          <br>
+          Nous travaillons avec de grandes multinationales françaises pour la réalisation de leurs cagnottes dans le cadre de leurs actions de responsabilité sociale impliquant leurs salariés. De plus, nous sommes partenaires de nombreux consortiums d'associations de solidarité internationale qui utilisent Kwendoo pour leurs collectes de fonds.
+        </li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+
+
+<div class="container">
+  <div class="row">
+    <div class="col-lg-12 text-center">
+      <h4 class="second-title text-center"><%= t('.title_4').upcase %></h4>
+    </div>  
+  </div>
+
+  <div class="row">
+    <div class="col-lg-4 col-md-6 col-12 mt-4 pt-2">
+      <div class="team text-center rounded p-3 py-4">
+        <%= image_tag "photos_de_profile_team/Éric.jpeg", alt: '', style: "width: 250px; height: 250px; border-radius: 50%;" %>
+        <div class="">
+          <h4 class="">Éric NTONFO</h4>
+          <p class="">Fondateur & Manager</p>
+        </div>
+      </div>
+    </div><!--end col-->
+          
+    <div class="col-lg-4 col-md-6 col-12 mt-4 pt-2">
+      <div class="team text-center rounded p-3 py-4">
+        <%= image_tag "photos_de_profile_team/Dominique.jpeg", alt: '', style: "width: 250px; height: 250px; border-radius: 50%;" %>
+        <div class="">
+          <h4 class="">Dominique NGUEDIME</h4>
+          <p class="">Chargé de paiement et relation client</p>
+        </div>
+      </div>
+    </div><!--end col-->
+          
+    <div class="col-lg-4 col-md-6 col-12 mt-4 pt-2">
+      <div class="team text-center rounded p-3 py-4">
+        <%= image_tag "photos_de_profile_team/Brandon.jpeg", alt: '', style: "width: 250px; height: 250px; border-radius: 50%;" %>
+        <div class="">
+          <h4 class="">Brandon SITEDDJEYA</h4>
+          <p class="">IT & Développeur web</p>
+        </div>
+      </div>
+    </div><!--end col-->
+  </div>
+
+  <div class="row">
+    <div class="col-lg-4 col-md-6 col-12 mt-4 pt-2">
+      <div class="team text-center rounded p-3 py-4">
+        <%= image_tag "photos_de_profile_team/Francel.jpeg", alt: '', style: "width: 250px; height: 250px; border-radius: 50%;" %>
+        <div class="">
+            <h4 class="">Francel AMAMOO</h4>
+            <p class="">Développeur Backend</p>
+        </div>
+      </div>
+    </div><!--end col-->
+
+    <div class="col-lg-4 col-md-6 col-12 mt-4 pt-2">
+        <div class="team text-center rounded p-3 py-4">
+          <%= image_tag "photos_de_profile_team/Raphaelle.jpeg", alt: '', style: "width: 250px; height: 250px; border-radius: 50%;" %>
+          <div class="">
+              <h4 class="">Raphaelle AWANA</h4>
+              <p class="">Chargé de communication et de projet</p>
+          </div>
+        </div>
+    </div><!--end col-->
+  </div><!--end row-->
+</div>

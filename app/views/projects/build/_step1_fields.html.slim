@@ -1,0 +1,18 @@
+= f.input :name, as: :string, maxlength: 100, label: t('crowdfunding.title')
+= f.input :about, label: t('crowdfunding.about')
+
+= f.input :category_id, collection: Category.array, selected: @project.category_id, required: true
+
+= f.label :currency
+= f.select :currency, available_currencies
+
+= f.label :goal, t('crowdfunding.goal')
+= f.number_field :goal
+
+= f.input :online_days, as: :integer 
+
+.location.location-coordinates.pin-img[data-longitude=@project.longitude data-latitude=@project.latitude data-image-url=image_url('pin.png')]
+  = f.input :location, input_html: { class: 'search-cities-with-google', autocomplete: :off }, label: t('crowdfunding.location')
+  .map-canvas
+
+= f.input :donation_can_issue_tax_receipt
